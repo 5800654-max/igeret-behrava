@@ -284,3 +284,20 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   show(-1);
 })();
 
+
+/* Tomchei Temimim: the principal forwards the thank-you video to his grade-8 educator, with his own words */
+(function(){
+  var w=document.getElementById("tt-words"); if(!w) return;
+  var n=document.getElementById("tt-name"), wa=document.getElementById("tt-wa"), cp=document.getElementById("tt-copy");
+  var URL="https://igeret-behrava.vercel.app/tomech-toda";
+  function text(){
+    var name=n.value.trim(), mine=w.value.trim();
+    return (name?name+", ":"")+"שלום וברכה!\n"+
+      "תודה מכל הלב על ההשתתפות במפגש \"תומך תמימים\", ועל השותפות המלאה בבניית התוכנית.\n"+
+      (mine?"\n"+mine+"\n":"")+
+      "\nהרשת הכינה עבורך סרטון תודה קצר: "+URL;
+  }
+  function upd(){ var t=text(); wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
+  w.addEventListener("input",upd); n.addEventListener("input",upd); upd();
+  wa.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח'", (n.value.trim()||"")+(w.value.trim()?" | "+w.value.trim():"")); });
+})();

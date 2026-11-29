@@ -182,7 +182,12 @@
         <p><strong>מה הלאה:</strong> עד סוף כסלו, המחנך שלכם יפנה אליכם לפגישה. אחריה יגיעו מערכי שיעור לכיתה וסרטוני הסברה להורים, לפי הנושאים שהמחנכים בחרו, ובהמשך ערבי הורים.</p>
         <video controls playsinline preload="none" poster="/vayeshev/media/tomech-toda.jpg" style="width:100%;max-width:300px;border-radius:12px;display:block;margin:8px auto"><source src="/vayeshev/media/tomech-toda.mp4" type="video/mp4"></video>
         <p class="act" style="margin:0">בקשה אחת: הכנו למחנך שלכם סרטון תודה קצר. העבירו אותו אליו בעצמכם, עם מילה טובה משלכם. חשוב לנו שהתודה תגיע דווקא מכם.</p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="wabtn" data-link="תומך תמימים: תודה למחנך" href="https://wa.me/?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%95%D7%91%D7%A8%D7%9B%D7%94%2C%0A%D7%A8%D7%A6%D7%99%D7%AA%D7%99%20%D7%9C%D7%95%D7%9E%D7%A8%20%D7%9C%D7%9A%20%D7%AA%D7%95%D7%93%D7%94%20%D7%9E%D7%9B%D7%9C%20%D7%94%D7%9C%D7%91%20%D7%A2%D7%9C%20%D7%94%D7%94%D7%A9%D7%AA%D7%AA%D7%A4%D7%95%D7%AA%20%D7%91%D7%9E%D7%A4%D7%92%D7%A9%20%22%D7%AA%D7%95%D7%9E%D7%9A%20%D7%AA%D7%9E%D7%99%D7%9E%D7%99%D7%9D%22%2C%20%D7%95%D7%A2%D7%9C%20%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA%20%D7%91%D7%91%D7%A0%D7%99%D7%99%D7%AA%20%D7%94%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA.%0A%D7%94%D7%A8%D7%A9%D7%AA%20%D7%94%D7%9B%D7%99%D7%A0%D7%94%20%D7%A2%D7%91%D7%95%D7%A8%D7%9A%20%D7%A1%D7%A8%D7%98%D7%95%D7%9F%20%D7%AA%D7%95%D7%93%D7%94%20%D7%A7%D7%A6%D7%A8%3A%20https%3A//igeret-behrava.vercel.app/vayeshev/media/tomech-toda.mp4%0A%0A" target="_blank" rel="noopener">לשלוח למחנך בוואטסאפ</a></div></div></div>
+        <div class="panel" id="tt-fwd" style="gap:8px">
+          <div><label class="q" for="tt-name">שם המחנך (לא חובה)</label><input id="tt-name" maxlength="60" placeholder="למשל: ר' יוסף"></div>
+          <div><label class="q" for="tt-words">כמה מילים משלך</label><textarea id="tt-words" maxlength="500" rows="3" placeholder="למשל: ראיתי כמה אתה משקיע בתלמידים, ואני גאה שאתה חלק מהתוכנית."></textarea></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="wabtn" id="tt-wa" data-link="תומך תמימים: תודה למחנך" href="https://wa.me/" target="_blank" rel="noopener">לשלוח למחנך בוואטסאפ</a><button type="button" class="cpbtn" id="tt-copy" data-copytext="">להעתיק את ההודעה</button></div>
+          <p class="muted" style="font-size:.88rem;margin:0">הווצאפ שלכם ייפתח עם ההודעה והקישור לסרטון. בוחרים את המחנך מאנשי הקשר, ושולחים.</p>
+        </div></div></div>
     </div>
     <p class="pending">ממתין: ידיעות ותמונות מ"שופרא דשופרא"</p>
     <p class="muted" style="font-size:.9rem">עוד ידיעות ותמונות מהמוסדות: <a href="https://bit.ly/שופרא" target="_blank" rel="noopener" data-link="שופרא דשופרא" style="color:var(--brand);font-weight:700">"שופרא דשופרא" ←</a></p>
@@ -533,6 +538,23 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   show(-1);
 })();
 
+
+/* Tomchei Temimim: the principal forwards the thank-you video to his grade-8 educator, with his own words */
+(function(){
+  var w=document.getElementById("tt-words"); if(!w) return;
+  var n=document.getElementById("tt-name"), wa=document.getElementById("tt-wa"), cp=document.getElementById("tt-copy");
+  var URL="https://igeret-behrava.vercel.app/tomech-toda";
+  function text(){
+    var name=n.value.trim(), mine=w.value.trim();
+    return (name?name+", ":"")+"שלום וברכה!\n"+
+      "תודה מכל הלב על ההשתתפות במפגש \"תומך תמימים\", ועל השותפות המלאה בבניית התוכנית.\n"+
+      (mine?"\n"+mine+"\n":"")+
+      "\nהרשת הכינה עבורך סרטון תודה קצר: "+URL;
+  }
+  function upd(){ var t=text(); wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
+  w.addEventListener("input",upd); n.addEventListener("input",upd); upd();
+  wa.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח'", (n.value.trim()||"")+(w.value.trim()?" | "+w.value.trim():"")); });
+})();
 
 /* In the background: a sheaf of eight stalks that is also a menorah.
    Each "continue" lights one more candle (mosif v'holech) and binds one more stalk;
