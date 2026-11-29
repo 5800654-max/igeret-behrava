@@ -129,6 +129,23 @@
         <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="sendnow" data-link="משרד: הדרכה רוחבית גברים" href="https://forms.gle/V8Ksks9vvNWZ9urs9" target="_blank" rel="noopener">לבקשת הדרכה (צוות גברים)</a><a class="cpbtn" data-link="משרד: הדרכה רוחבית נשים" href="https://forms.gle/uC1jdjmfuQoQXDvu7" target="_blank" rel="noopener" style="text-decoration:none">צוות נשים</a></div></div></div>
       <div class="light"><span class="place">כיתות א'</span><div><h3>השתלמות העברית לכיתות א' של המשרד: לא נדרשת אצלנו</h3><p>בגיליון המשרד מופיעה השתלמות למלמדי כיתות א'. <strong>מוסדות הרשת לא צריכים להירשם אליה</strong>: המלמדים שלנו משתלמים בהשתלמות הייעודית של הרשת.</p><p class="act" style="margin:0">אם המפקח יפנה אליכם בנושא: עדכנו אותו שהמלמדים בכיתות א' משתתפים בהשתלמות של רשת אהלי יוסף יצחק.</p><p class="pending">לאמת: השם המדויק של השתלמות הרשת</p></div></div>
       <div class="light"><span class="place">סייעת רפואית</span><div><h3>יש אצלכם תלמיד שצריך סייעת רפואית?</h3><p>תלמידים בחינוך הרגיל עם צרכים רפואיים זכאים, לפי קריטריונים, לתומך חינוך לצורך רפואי. מגישים דרך הרשות המקומית, בימי שני בין 8:00 ל-15:00. הוועדה מתכנסת פעם בחודש, ולכן כדאי להגיש מוקדם. לבירור סטטוס: מוקד ‎*6552, שלוחה 3. <a href="https://pob.education.gov.il/students/physician-assistant/" target="_blank" rel="noopener" data-link="משרד: סייעת רפואית" style="color:var(--brand);font-weight:700">לדף המשרד ←</a></p>
+        <div class="panel" id="alergia" style="gap:8px;border-right:4px solid #c8102e">
+          <p class="eyebrow" style="color:#c8102e">ובהזדמנות זו: תלמיד עם אלרגיה מסכנת חיים</p>
+          <p style="margin:0">אם במוסד לומד תלמיד עם אלרגיה מסכנת חיים, <strong>בין אם יש לו סייעת צמודה ובין אם לא</strong>, חשוב לוודא:</p>
+          <ul style="margin:0;padding-inline-start:20px;display:grid;gap:4px">
+            <li>יש בכיתה <strong>מזרק אפיפן בתוקף</strong>, במקום ידוע לכל אנשי הצוות.</li>
+            <li><strong>כל אנשי הצוות</strong> שבאים במגע עם התלמיד יודעים להשתמש בו.</li>
+            <li>תלוי בכיתה <strong>שלט</strong> שמכריז על האלרגיה ועל מה שאסור להכניס לכיתה.</li>
+          </ul>
+          <p class="q" style="margin:4px 0 0">יוצרים את השלט כאן: רק ממלאים, ומדפיסים</p>
+          <div class="formrow">
+            <div><label class="q" for="al-what">אלרגיה ל…</label><input id="al-what" maxlength="60" placeholder="למשל: בוטנים ואגוזים"></div>
+            <div><label class="q" for="al-ban">חל איסור מוחלט להכניס לכיתה…</label><input id="al-ban" maxlength="120" placeholder="למשל: בוטנים, אגוזים, במבה וכל מוצר שמכיל אותם"></div>
+            <div><label class="q" for="al-place">איפה נמצא האפיפן (לא חובה)</label><input id="al-place" maxlength="60" placeholder="למשל: בארון המורה, במדף העליון"></div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="sendnow" id="al-print" data-link="אלרגיה: שלט" href="/shelet-alergia" target="_blank" rel="noopener">🖨️ לשלט מוכן להדפסה</a><a class="wabtn" id="al-wa" data-link="אלרגיה: לרכז ההכלה" href="https://wa.me/" target="_blank" rel="noopener">לשלוח לרכז ההכלה וההשתלבות</a><button type="button" class="cpbtn" id="al-copy" data-copytext="">להעתיק את ההודעה</button></div>
+          <p class="muted" style="font-size:.88rem;margin:0">ההודעה לרכז ההכלה וההשתלבות כוללת את כל ההנחיות ואת הקישור לשלט, להמשך טיפול.</p>
+        </div>
         <div class="panel" style="gap:8px">
           <p class="eyebrow">כמה שאלות קצרות, כדי שנוכל לעזור</p>
           <div class="formrow">
@@ -559,6 +576,33 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   n.addEventListener("change",upd); upd();
   wa.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח'", n.value||"(לא נבחר)"); });
   cp.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח': העתקה", n.value||"(לא נבחר)"); });
+})();
+
+/* Life-threatening allergy: a printable class sign, and a message to the inclusion coordinator */
+(function(){
+  var w=document.getElementById("al-what"); if(!w) return;
+  var b=document.getElementById("al-ban"), pl=document.getElementById("al-place"),
+      pr=document.getElementById("al-print"), wa=document.getElementById("al-wa"), cp=document.getElementById("al-copy");
+  function link(abs){
+    var q=new URLSearchParams(); if(w.value.trim()) q.set("a",w.value.trim()); if(b.value.trim()) q.set("b",b.value.trim()); if(pl.value.trim()) q.set("p",pl.value.trim());
+    var s=q.toString(); return (abs?"https://igeret-behrava.vercel.app":"")+"/shelet-alergia"+(s?"?"+s:"");
+  }
+  function text(){
+    var a=w.value.trim();
+    return "שלום וברכה,\n"+
+      "לטיפולך, להמשך טיפול: תלמיד במוסד עם אלרגיה מסכנת חיים"+(a?" ל"+a:"")+".\n\n"+
+      "בין אם יש לו סייעת צמודה ובין אם לא, נא לוודא:\n"+
+      "1. בכיתה יש מזרק אפיפן בתוקף, במקום ידוע לכל אנשי הצוות"+(pl.value.trim()?" ("+pl.value.trim()+")":"")+".\n"+
+      "2. כל אנשי הצוות שבאים במגע עם התלמיד יודעים להשתמש בו.\n"+
+      "3. תלוי בכיתה שלט שמכריז על האלרגיה ועל מה שאסור להכניס לכיתה.\n\n"+
+      "השלט מוכן להדפסה כאן: "+link(true)+"\n\n"+
+      "אשמח לעדכון כשהכל מוסדר. תודה!";
+  }
+  function upd(){ pr.href=link(false); var t=text(); wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
+  [w,b,pl].forEach(function(e){ e.addEventListener("input",upd); }); upd();
+  function T(k){ if(window.__track) window.__track(k, (w.value.trim()||"")+(b.value.trim()?" | "+b.value.trim():"")); }
+  pr.addEventListener("click",function(){ T("אלרגיה: שלט"); });
+  wa.addEventListener("click",function(){ T("אלרגיה: לרכז ההכלה"); });
 })();
 
 /* In the background: a sheaf of eight stalks that is also a menorah.

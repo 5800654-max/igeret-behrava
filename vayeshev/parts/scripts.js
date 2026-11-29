@@ -306,3 +306,30 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   wa.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח'", n.value||"(לא נבחר)"); });
   cp.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח': העתקה", n.value||"(לא נבחר)"); });
 })();
+
+/* Life-threatening allergy: a printable class sign, and a message to the inclusion coordinator */
+(function(){
+  var w=document.getElementById("al-what"); if(!w) return;
+  var b=document.getElementById("al-ban"), pl=document.getElementById("al-place"),
+      pr=document.getElementById("al-print"), wa=document.getElementById("al-wa"), cp=document.getElementById("al-copy");
+  function link(abs){
+    var q=new URLSearchParams(); if(w.value.trim()) q.set("a",w.value.trim()); if(b.value.trim()) q.set("b",b.value.trim()); if(pl.value.trim()) q.set("p",pl.value.trim());
+    var s=q.toString(); return (abs?"https://igeret-behrava.vercel.app":"")+"/shelet-alergia"+(s?"?"+s:"");
+  }
+  function text(){
+    var a=w.value.trim();
+    return "שלום וברכה,\n"+
+      "לטיפולך, להמשך טיפול: תלמיד במוסד עם אלרגיה מסכנת חיים"+(a?" ל"+a:"")+".\n\n"+
+      "בין אם יש לו סייעת צמודה ובין אם לא, נא לוודא:\n"+
+      "1. בכיתה יש מזרק אפיפן בתוקף, במקום ידוע לכל אנשי הצוות"+(pl.value.trim()?" ("+pl.value.trim()+")":"")+".\n"+
+      "2. כל אנשי הצוות שבאים במגע עם התלמיד יודעים להשתמש בו.\n"+
+      "3. תלוי בכיתה שלט שמכריז על האלרגיה ועל מה שאסור להכניס לכיתה.\n\n"+
+      "השלט מוכן להדפסה כאן: "+link(true)+"\n\n"+
+      "אשמח לעדכון כשהכל מוסדר. תודה!";
+  }
+  function upd(){ pr.href=link(false); var t=text(); wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
+  [w,b,pl].forEach(function(e){ e.addEventListener("input",upd); }); upd();
+  function T(k){ if(window.__track) window.__track(k, (w.value.trim()||"")+(b.value.trim()?" | "+b.value.trim():"")); }
+  pr.addEventListener("click",function(){ T("אלרגיה: שלט"); });
+  wa.addEventListener("click",function(){ T("אלרגיה: לרכז ההכלה"); });
+})();

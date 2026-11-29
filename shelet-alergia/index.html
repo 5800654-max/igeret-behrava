@@ -1,0 +1,40 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>שלט אלרגיה לכיתה</title>
+<meta property="og:title" content="שלט לכיתה: תלמיד עם אלרגיה מסכנת חיים">
+<meta property="og:description" content="שלט מוכן להדפסה ולתלייה בכיתה">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#eceaf3;font-family:Rubik,Arial,sans-serif;color:#1d1640;display:flex;flex-direction:column;align-items:center;gap:14px;padding:16px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.bar button{font:inherit;font-weight:700;border:none;border-radius:999px;padding:11px 22px;background:#2a1d63;color:#fff;cursor:pointer}
+.sheet{width:100%;max-width:760px;aspect-ratio:210/297;background:#fff;border:14px solid #c8102e;border-radius:8px;padding:6% 7%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.warn{font-size:clamp(2rem,7vw,4.2rem);font-weight:900;color:#c8102e;margin:0;line-height:1.1}
+.ic{font-size:clamp(3rem,12vw,7rem);line-height:1}
+.l1{font-size:clamp(1.2rem,4vw,2.2rem);font-weight:700;margin:0;line-height:1.4}
+.al{color:#c8102e;font-weight:900}
+.ban{background:#c8102e;color:#fff;border-radius:14px;padding:4% 5%;font-size:clamp(1.2rem,4.2vw,2.3rem);font-weight:900;line-height:1.35;width:100%}
+.ep{font-size:clamp(1rem,3vw,1.6rem);font-weight:700;margin:0;line-height:1.4}
+.ft{display:flex;align-items:center;gap:10px;font-size:.9rem;color:#5a5378}
+.ft img{height:44px}
+.empty{color:#999}
+@media print{body{background:#fff;padding:0}.bar{display:none}.sheet{max-width:none;width:100%;height:100vh;aspect-ratio:auto;border-radius:0}@page{size:A4;margin:0}}
+</style></head><body>
+<div class="bar"><button type="button" onclick="print()">🖨️ להדפסה</button></div>
+<div class="sheet">
+  <p class="warn">שימו לב!</p>
+  <div class="ic" aria-hidden="true">⚠️</div>
+  <p class="l1">בכיתה זו לומד תלמיד עם<br>אלרגיה מסכנת חיים ל<span class="al" id="a"></span></p>
+  <div class="ban">חל איסור מוחלט להכניס לכיתה<br><span id="b"></span></div>
+  <p class="ep" id="ep"></p>
+  <div class="ft"><span><b style="color:#2a1d63">רשת חינוך חב"ד</b> · תודה על שמירת בריאותו של כל תלמיד</span></div>
+</div>
+<script>
+var q=new URLSearchParams(location.search);
+function put(id,v,ph){var e=document.getElementById(id);e.textContent=v||ph;if(!v)e.classList.add("empty");}
+put("a",q.get("a"),"...");
+put("b",q.get("b"),"...");
+var p=q.get("p");document.getElementById("ep").textContent=p?"מזרק אפיפן נמצא: "+p:"";
+</script>
+</body></html>
