@@ -285,19 +285,24 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
 })();
 
 
-/* Tomchei Temimim: the principal forwards the thank-you video to his grade-8 educator, with his own words */
+/* Tomchei Temimim: the principal picks his grade-8 educator; the thank-you message is ready */
 (function(){
-  var w=document.getElementById("tt-words"); if(!w) return;
-  var n=document.getElementById("tt-name"), wa=document.getElementById("tt-wa"), cp=document.getElementById("tt-copy");
+  var n=document.getElementById("tt-name"); if(!n) return;
+  var wa=document.getElementById("tt-wa"), cp=document.getElementById("tt-copy"), pv=document.getElementById("tt-preview");
   var URL="https://igeret-behrava.vercel.app/tomech-toda";
+  // educator name -> institution (filled from the meeting's participants list)
+  var EDU=[];
+  EDU.forEach(function(e){ var o=document.createElement("option"); o.value=e[0]; o.textContent=e[0]+(e[1]?" ("+e[1]+")":""); n.appendChild(o); });
   function text(){
-    var name=n.value.trim(), mine=w.value.trim();
-    return (name?name+", ":"")+"שלום וברכה!\n"+
-      "תודה מכל הלב על ההשתתפות במפגש \"תומך תמימים\", ועל השותפות המלאה בבניית התוכנית.\n"+
-      (mine?"\n"+mine+"\n":"")+
-      "\nהרשת הכינה עבורך סרטון תודה קצר: "+URL;
+    var name=n.value;
+    return (name?"לכבוד "+name+",\n":"")+"שלום וברכה!\n\n"+
+      "רציתי לומר לך תודה מכל הלב. טרחת, הגעת למפגש \"תומך תמימים\", והיית שותף פעיל ומלא בבניית התוכנית.\n"+
+      "זה לא מובן מאליו, ואני גאה שאתה חלק ממנה.\n\n"+
+      "הרשת הכינה עבורך סרטון תודה קצר: "+URL+"\n\n"+
+      "\"תומך תמימים\" יוצא לדרך, בזכותך. יישר כוח!";
   }
-  function upd(){ var t=text(); wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
-  w.addEventListener("input",upd); n.addEventListener("input",upd); upd();
-  wa.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח'", (n.value.trim()||"")+(w.value.trim()?" | "+w.value.trim():"")); });
+  function upd(){ var t=text(); pv.textContent=t; wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
+  n.addEventListener("change",upd); upd();
+  wa.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח'", n.value||"(לא נבחר)"); });
+  cp.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח': העתקה", n.value||"(לא נבחר)"); });
 })();
