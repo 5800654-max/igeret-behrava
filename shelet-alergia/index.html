@@ -19,16 +19,20 @@ body{margin:0;background:#eceaf3;font-family:Rubik,Arial,sans-serif;color:#1d164
 .ft{display:flex;align-items:center;gap:10px;font-size:.9rem;color:#5a5378}
 .ft img{height:44px}
 .empty{color:#999}
+.top{width:100%;display:flex;justify-content:space-between;align-items:flex-start}
+.bh{font-size:10pt;font-weight:500}
+.lg{height:clamp(56px,11vw,96px)}
 @media print{body{background:#fff;padding:0}.bar{display:none}.sheet{max-width:none;width:100%;height:100vh;aspect-ratio:auto;border-radius:0}@page{size:A4;margin:0}}
 </style></head><body>
 <div class="bar"><button type="button" onclick="print()">🖨️ להדפסה</button></div>
 <div class="sheet">
+  <div class="top"><span class="bh">ב"ה</span><img class="lg" src="/shelet-alergia/logo.png" alt="רשת חינוך חב&quot;ד"></div>
   <p class="warn">שימו לב!</p>
   <div class="ic" aria-hidden="true">⚠️</div>
   <p class="l1">בכיתה זו לומד תלמיד עם<br>אלרגיה מסכנת חיים ל<span class="al" id="a"></span></p>
   <div class="ban">חל איסור מוחלט להכניס לכיתה<br><span id="b"></span></div>
   <p class="ep" id="ep"></p>
-  <div class="ft"><span><b style="color:#2a1d63">רשת חינוך חב"ד</b> · תודה על שמירת בריאותו של כל תלמיד</span></div>
+  <div class="ft"><span>תודה על שמירת בריאותו של כל תלמיד</span></div>
 </div>
 <script>
 var q=new URLSearchParams(location.search);
