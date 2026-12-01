@@ -347,19 +347,15 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   wa.addEventListener("click",function(){ T("אלרגיה: לרכז ההכלה"); });
 })();
 
-/* Registration campaign: the principal asks to join; the request goes to the sheet and straight to Rabbi Kritchevsky */
+/* Registration campaign: the principal asks to join; the request stays in our system (the tracking sheet) */
 (function(){
   var btn=document.getElementById("rs-send"); if(!btn) return;
-  var KRI_PHONE="972529398216", KRI_MAIL="office@reshetch.org.il";
   function v(id){ return document.getElementById(id).value.trim(); }
   btn.addEventListener("click",function(){
     var inst=v("rs-inst"), name=v("rs-name"), ph=v("rs-phone"), note=v("rs-note");
     var st=document.getElementById("rs-status");
     if(!inst||!name){ st.textContent="נא לבחור מוסד ולכתוב שם."; return; }
     if(window.__track) window.__track("קמפיין רישום", inst+" | "+name+" | "+ph+(note?" | "+note:""));
-    var msg="שלום הרב אליהו קריצ'בסקי,\nאנחנו רוצים להצטרף לקמפיין הרישום של אגף הבנים של החינוך היסודי.\n\nמוסד: "+inst+"\nשם: "+name+(ph?"\nטלפון: "+ph:"")+(note?"\nמה חשוב לנו להדגיש: "+note:"")+"\n\nנשמח שתחזור אלינו. תודה!";
-    document.getElementById("rs-wa").href="https://wa.me/"+KRI_PHONE+"?text="+encodeURIComponent(msg);
-    document.getElementById("rs-mail").href="mailto:"+KRI_MAIL+"?subject="+encodeURIComponent("קמפיין רישום: "+inst)+"&body="+encodeURIComponent(msg);
     st.textContent="";
     btn.disabled=true; btn.textContent="✓ הפנייה התקבלה";
     var d=document.getElementById("rs-done"); d.hidden=false; d.style.display="grid";
