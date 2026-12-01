@@ -45,7 +45,8 @@ var q=new URLSearchParams(location.search);
 function put(id,v,ph){var e=document.getElementById(id);e.textContent=v||ph;if(!v)e.classList.add("empty");}
 var k=q.get("k");if(k)document.getElementById("k").textContent="כיתה "+k;else document.getElementById("kw").remove();
 put("a",q.get("a"),"...");put("b",q.get("b"),"...");put("b2",q.get("b"),"...");
-var sg=document.getElementById("sig"),mode=q.get("s")||"m",m=q.get("m")||"",t=q.get("t")||"",inst=q.get("i")||"";
+var sg=document.getElementById("sig"),mode=q.get("s")||"m",m=(q.get("m")||"").trim(),t=q.get("t")||"",inst=q.get("i")||"";
+if(m&&!/^(הרב|הר"ר|הרה"ת|ר')\s/.test(m)) m="הרב "+m;
 function line(n,role){var b=document.createElement("b");b.textContent=n;sg.appendChild(b);var r=document.createElement("span");r.className="role";r.textContent=role;sg.appendChild(r);}
 if((mode==="m"||mode==="b")&&m) line(m,"מנהל "+(inst?inst:"המוסד"));
 if((mode==="t"||mode==="b")&&t) line(t,"מחנך הכיתה");
