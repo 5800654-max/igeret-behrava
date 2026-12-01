@@ -357,7 +357,7 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
     var st=document.getElementById("rs-status");
     if(!inst||!name){ st.textContent="נא לבחור מוסד ולכתוב שם."; return; }
     if(window.__track) window.__track("קמפיין רישום", inst+" | "+name+" | "+ph+(note?" | "+note:""));
-    var msg="שלום הרב אליהו קריצ'בסקי,\nאנחנו רוצים להצטרף לקמפיין הרישום של האגף לחינוך יסודי - בנים.\n\nמוסד: "+inst+"\nשם: "+name+(ph?"\nטלפון: "+ph:"")+(note?"\nמה חשוב לנו להדגיש: "+note:"")+"\n\nנשמח שתחזור אלינו. תודה!";
+    var msg="שלום הרב אליהו קריצ'בסקי,\nאנחנו רוצים להצטרף לקמפיין הרישום של אגף הבנים של החינוך היסודי.\n\nמוסד: "+inst+"\nשם: "+name+(ph?"\nטלפון: "+ph:"")+(note?"\nמה חשוב לנו להדגיש: "+note:"")+"\n\nנשמח שתחזור אלינו. תודה!";
     document.getElementById("rs-wa").href="https://wa.me/"+KRI_PHONE+"?text="+encodeURIComponent(msg);
     document.getElementById("rs-mail").href="mailto:"+KRI_MAIL+"?subject="+encodeURIComponent("קמפיין רישום: "+inst)+"&body="+encodeURIComponent(msg);
     st.textContent="";

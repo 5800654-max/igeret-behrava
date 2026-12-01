@@ -231,7 +231,7 @@
     </div>
     <div class="panel" id="rishum" data-track="קמפיין רישום" style="gap:10px;background:linear-gradient(150deg,#594e93,#2a1d63);border:none;color:#fff">
       <p style="font-family:var(--display);font-weight:900;font-size:1.3rem;color:#ff8f4f;margin:0">📣 קמפיין רישום: האגף בונה אותו איתכם</p>
-      <p style="margin:0">האגף לחינוך יסודי - בנים יוצא בקמפיין רישום, על <strong>פלטפורמה מיוחדת ומזמינה</strong>. אנחנו מזמינים אתכם לפנות אלינו, ונקים עבור המוסד שלכם את הפלטפורמה המתקדמת ביותר שקיימת היום.</p>
+      <p style="margin:0">אגף הבנים של החינוך היסודי יוצא בקמפיין רישום, על <strong>פלטפורמה מיוחדת ומזמינה</strong>. אנחנו מזמינים אתכם לפנות אלינו, ונקים עבור המוסד שלכם את הפלטפורמה המתקדמת ביותר שקיימת היום.</p>
       <p style="margin:0"><strong>אנחנו מבטיחים</strong> ללוות, לתמוך ולהביא את כל המעטפת. <strong>אתם מביאים</strong> את הפרטים של המוסד, משתפים איתנו ומדייקים יחד את המסרים. ובעזרת ה', נגביר את הרישום, ובגדול.</p>
       <div class="panel" style="gap:8px;color:var(--ink)">
         <p class="eyebrow">פנייה לקמפיין הרישום</p>
@@ -672,7 +672,7 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
     var st=document.getElementById("rs-status");
     if(!inst||!name){ st.textContent="נא לבחור מוסד ולכתוב שם."; return; }
     if(window.__track) window.__track("קמפיין רישום", inst+" | "+name+" | "+ph+(note?" | "+note:""));
-    var msg="שלום הרב אליהו קריצ'בסקי,\nאנחנו רוצים להצטרף לקמפיין הרישום של האגף לחינוך יסודי - בנים.\n\nמוסד: "+inst+"\nשם: "+name+(ph?"\nטלפון: "+ph:"")+(note?"\nמה חשוב לנו להדגיש: "+note:"")+"\n\nנשמח שתחזור אלינו. תודה!";
+    var msg="שלום הרב אליהו קריצ'בסקי,\nאנחנו רוצים להצטרף לקמפיין הרישום של אגף הבנים של החינוך היסודי.\n\nמוסד: "+inst+"\nשם: "+name+(ph?"\nטלפון: "+ph:"")+(note?"\nמה חשוב לנו להדגיש: "+note:"")+"\n\nנשמח שתחזור אלינו. תודה!";
     document.getElementById("rs-wa").href="https://wa.me/"+KRI_PHONE+"?text="+encodeURIComponent(msg);
     document.getElementById("rs-mail").href="mailto:"+KRI_MAIL+"?subject="+encodeURIComponent("קמפיין רישום: "+inst)+"&body="+encodeURIComponent(msg);
     st.textContent="";
