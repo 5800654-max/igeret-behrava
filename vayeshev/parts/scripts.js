@@ -311,10 +311,16 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
 (function(){
   var w=document.getElementById("al-what"); if(!w) return;
   var b=document.getElementById("al-ban"), pl=document.getElementById("al-place"),
+      kc=document.getElementById("al-class"), mg=document.getElementById("al-mgr"), tc=document.getElementById("al-teach"), lt=document.getElementById("al-letter"),
       pr=document.getElementById("al-print"), wa=document.getElementById("al-wa"), cp=document.getElementById("al-copy");
   function link(abs){
     var q=new URLSearchParams(); if(w.value.trim()) q.set("a",w.value.trim()); if(b.value.trim()) q.set("b",b.value.trim()); if(pl.value.trim()) q.set("p",pl.value.trim());
     var s=q.toString(); return (abs?"https://igeret-behrava.vercel.app":"")+"/shelet-alergia"+(s?"?"+s:"");
+  }
+  function letter(abs){
+    var q=new URLSearchParams(); if(w.value.trim()) q.set("a",w.value.trim()); if(b.value.trim()) q.set("b",b.value.trim());
+    if(kc.value.trim()) q.set("k",kc.value.trim()); if(mg.value.trim()) q.set("m",mg.value.trim()); if(tc.value.trim()) q.set("t",tc.value.trim());
+    var s=q.toString(); return (abs?"https://igeret-behrava.vercel.app":"")+"/michtav-alergia"+(s?"?"+s:"");
   }
   function text(){
     var a=w.value.trim();
@@ -324,11 +330,13 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
       "1. בכיתה יש מזרק אפיפן בתוקף, במקום ידוע לכל אנשי הצוות"+(pl.value.trim()?" ("+pl.value.trim()+")":"")+".\n"+
       "2. כל אנשי הצוות שבאים במגע עם התלמיד יודעים להשתמש בו.\n"+
       "3. תלוי בכיתה שלט שמכריז על האלרגיה ועל מה שאסור להכניס לכיתה.\n\n"+
-      "השלט מוכן להדפסה כאן: "+link(true)+"\n\n"+
+      "השלט מוכן להדפסה כאן: "+link(true)+"\n"+
+      "ומכתב להורי הכיתה: "+letter(true)+"\n\n"+
       "אשמח לעדכון כשהכל מוסדר. תודה!";
   }
-  function upd(){ pr.href=link(false); var t=text(); wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
-  [w,b,pl].forEach(function(e){ e.addEventListener("input",upd); }); upd();
+  function upd(){ pr.href=link(false); lt.href=letter(false); var t=text(); wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
+  [w,b,pl,kc,mg,tc].forEach(function(e){ e.addEventListener("input",upd); }); upd();
+  lt.addEventListener("click",function(){ if(window.__track) window.__track("אלרגיה: מכתב להורים", (kc.value.trim()||"")+" | "+(w.value.trim()||"")); });
   function T(k){ if(window.__track) window.__track(k, (w.value.trim()||"")+(b.value.trim()?" | "+b.value.trim():"")); }
   pr.addEventListener("click",function(){ T("אלרגיה: שלט"); });
   wa.addEventListener("click",function(){ T("אלרגיה: לרכז ההכלה"); });
