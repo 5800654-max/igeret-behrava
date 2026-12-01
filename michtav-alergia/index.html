@@ -20,7 +20,7 @@ p{margin:0;font-size:clamp(.95rem,2.6vw,1.2rem);line-height:1.7}
 .verse{text-align:center;margin:0;font-weight:900;color:#2a1d63;font-size:clamp(1.6rem,5.4vw,2.8rem);line-height:1.2}.verse small{display:block;font-size:.4em;font-weight:500;color:#5a5378;margin-top:4px}
 .arv{text-align:center;font-weight:900;color:#2a1d63;font-size:clamp(1.05rem,3vw,1.5rem);margin-top:auto}
 .arv small{display:block;font-size:.55em;font-weight:500;color:#5a5378}
-.sig{display:grid;gap:2px;margin-top:auto}.sig b{font-size:clamp(1rem,2.8vw,1.25rem)}
+.sig{display:grid;gap:2px;margin-top:auto}.sig .role{color:#5a5378;font-size:clamp(.85rem,2.2vw,1rem);margin-bottom:6px}.sig b{font-size:clamp(1rem,2.8vw,1.25rem)}
 .empty{color:#aaa}
 @media print{body{background:#fff;padding:0}.bar{display:none}.sheet{max-width:none;width:100%;height:100vh;aspect-ratio:auto;border-radius:0;box-shadow:none}@page{size:A4;margin:0}}
 </style></head><body>
@@ -38,14 +38,19 @@ p{margin:0;font-size:clamp(.95rem,2.6vw,1.2rem);line-height:1.7}
   </div>
   <p>ההתחשבות הקטנה של כל אחד ואחת מכם בארוחת הבוקר היא זו שמאפשרת לחבר שלנו ללמוד <strong>בביטחון ובשמחה</strong>.</p>
   <p>תודה מראש על שיתוף הפעולה!</p>
-  <div class="sig"><span>בברכה ובהערכה,</span><b id="m"></b><span id="t"></span></div>
+  <div class="sig" id="sig"><span>בברכה ובהערכה,</span></div>
 </div>
 <script>
 var q=new URLSearchParams(location.search);
 function put(id,v,ph){var e=document.getElementById(id);e.textContent=v||ph;if(!v)e.classList.add("empty");}
 var k=q.get("k");if(k)document.getElementById("k").textContent="כיתה "+k;else document.getElementById("kw").remove();
-put("a",q.get("a"),"...");put("b",q.get("b"),"...");put("b2",q.get("b"),"...");put("m",q.get("m"),"מנהל המוסד");
-var t=q.get("t");document.getElementById("t").textContent=t?"ו"+t+", מחנך הכיתה":"";
+put("a",q.get("a"),"...");put("b",q.get("b"),"...");put("b2",q.get("b"),"...");
+var sg=document.getElementById("sig"),mode=q.get("s")||"m",m=q.get("m")||"",t=q.get("t")||"",inst=q.get("i")||"";
+function line(n,role){var b=document.createElement("b");b.textContent=n;sg.appendChild(b);var r=document.createElement("span");r.className="role";r.textContent=role;sg.appendChild(r);}
+if((mode==="m"||mode==="b")&&m) line(m,"מנהל "+(inst?inst:"המוסד"));
+if((mode==="t"||mode==="b")&&t) line(t,"מחנך הכיתה");
+if(sg.children.length===1) line(m||t||"הנהלת המוסד",m?"מנהל המוסד":(t?"מחנך הכיתה":""));
+
 function gem(n){var o=[[400,"ת"],[300,"ש"],[200,"ר"],[100,"ק"],[90,"צ"],[80,"פ"],[70,"ע"],[60,"ס"],[50,"נ"],[40,"מ"],[30,"ל"],[20,"כ"],[10,"י"],[9,"ט"],[8,"ח"],[7,"ז"],[6,"ו"],[5,"ה"],[4,"ד"],[3,"ג"],[2,"ב"],[1,"א"]],r="";
   n=n%1000;while(n>0){if(n===15){r+="טו";break}if(n===16){r+="טז";break}for(var i=0;i<o.length;i++){if(n>=o[i][0]){r+=o[i][1];n-=o[i][0];break}}}
   return r.length>1?r.slice(0,-1)+'"'+r.slice(-1):r+"'";}

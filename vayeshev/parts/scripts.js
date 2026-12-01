@@ -311,15 +311,20 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
 (function(){
   var w=document.getElementById("al-what"); if(!w) return;
   var b=document.getElementById("al-ban"), pl=document.getElementById("al-place"),
-      kc=document.getElementById("al-class"), mg=document.getElementById("al-mgr"), tc=document.getElementById("al-teach"), lt=document.getElementById("al-letter"),
+      kc=document.getElementById("al-class"), mg=document.getElementById("al-mgr"), ai=document.getElementById("al-inst"), tc=document.getElementById("al-teach"), lt=document.getElementById("al-letter"),
       pr=document.getElementById("al-print"), wa=document.getElementById("al-wa"), cp=document.getElementById("al-copy");
   function link(abs){
     var q=new URLSearchParams(); if(w.value.trim()) q.set("a",w.value.trim()); if(b.value.trim()) q.set("b",b.value.trim()); if(pl.value.trim()) q.set("p",pl.value.trim());
     var s=q.toString(); return (abs?"https://igeret-behrava.vercel.app":"")+"/shelet-alergia"+(s?"?"+s:"");
   }
+  var PRIN={"אור מנחם צפת": "מרדכי ידגר", "ת\"ת טבריה": "עמרי בן עקיבא", "ת\"ת מגדל העמק": "מנחם מענדל דונין", "ת\"ת נוף הגליל": "מנחם מענדל כהן", "ת\"ת עפולה": "מנחם אדלר", "צבאות מנחם חיפה והקריות": "משה אסולין", "אהלי יוסף יצחק עתלית": "ערן דישון", "בני מנחם חדרה": "מנחם מענדל סטזגובסקי", "ת\"ת חריש": "ראובן זאיאנץ", "דברי מנחם נתניה": "אייל עזרתי", "בית חינוך כפר סבא": "יהודה בלוי", "בית חינוך רעננה": "יוסף יצחק ונקרט", "אור מנחם עמנואל": "לוי כהן", "אהלי מנחם תל אביב": "שניאור זלמן אהרון", "בני מנחם חולון": "יהושע שמעוני", "בני מנחם בני ברק": "שלום זלמנוביץ", "ת\"ת כפר חב\"ד": "זאב רויטמן", "אור שמחה כפר חב\"ד": "שמעון ידגר", "בית חינוך גני איילון": "יוסף יצחק עמוס", "ת\"ת חב\"ד ליובאוויטש לוד": "מנחם ישעיהו", "נער ישראל ירושלים": "אלון יהודה סמולר", "אהלי מנחם ביתר עילית": "דב סגל", "תפארת מנחם ביתר עילית": "שלמה חנניה ממן", "תפארת שמואל בית שמש": "יחיאל יהודה קופצ'יק", "פאר מנחם אלעד": "ניר צוקרמן", "תורת מנחם תל ציון": "ישעיהו אלפרוביץ", "ת\"ת רחובות": "אמיר הרץ", "בית חינוך נס ציונה": "ראובן שכטר", "בית חינוך אשדוד": "פנחס מנדלזון", "ת\"ת קרית מלאכי": "", "בני מנחם קרית מלאכי": "שניאור ניסים", "אהלי מנחם קרית גת": "טוביה חבקין", "אור מנחם אשקלון": "שניאור זלמן ועקנין", "בית ישראל נתיבות": "אושרי בוגלר", "אור מנחם אופקים": "לוי אוריאן", "אור מנחם ערד": "דוד יצחק טירנואר", "נחלת הר חב\"ד": "אהרן מנגמי", "מרכז חינוכי חסידותי": "נפתלי רוט"};
+  Object.keys(PRIN).forEach(function(i){ ai.add(new Option(i,i)); });
+  ai.addEventListener("change",function(){ var n=PRIN[ai.value]; mg.value=n?"הרב "+n:""; upd(); });
+  function sig(){ var r=document.querySelector('input[name="al-sig"]:checked'); return r?r.value:"m"; }
+  [].slice.call(document.querySelectorAll('input[name="al-sig"]')).forEach(function(r){ r.addEventListener("change",function(){ upd(); }); });
   function letter(abs){
     var q=new URLSearchParams(); if(w.value.trim()) q.set("a",w.value.trim()); if(b.value.trim()) q.set("b",b.value.trim());
-    if(kc.value.trim()) q.set("k",kc.value.trim()); if(mg.value.trim()) q.set("m",mg.value.trim()); if(tc.value.trim()) q.set("t",tc.value.trim());
+    if(kc.value.trim()) q.set("k",kc.value.trim()); if(mg.value.trim()) q.set("m",mg.value.trim()); if(tc.value.trim()) q.set("t",tc.value.trim()); q.set("s",sig()); if(ai.value) q.set("i",ai.value);
     var s=q.toString(); return (abs?"https://igeret-behrava.vercel.app":"")+"/michtav-alergia"+(s?"?"+s:"");
   }
   function text(){
@@ -336,7 +341,7 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   }
   function upd(){ pr.href=link(false); lt.href=letter(false); var t=text(); wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
   [w,b,pl,kc,mg,tc].forEach(function(e){ e.addEventListener("input",upd); }); upd();
-  lt.addEventListener("click",function(){ if(window.__track) window.__track("אלרגיה: מכתב להורים", (kc.value.trim()||"")+" | "+(w.value.trim()||"")); });
+  lt.addEventListener("click",function(){ if(window.__track) window.__track("אלרגיה: מכתב להורים", (ai.value||"")+" | "+(kc.value.trim()||"")+" | "+(w.value.trim()||"")); });
   function T(k){ if(window.__track) window.__track(k, (w.value.trim()||"")+(b.value.trim()?" | "+b.value.trim():"")); }
   pr.addEventListener("click",function(){ T("אלרגיה: שלט"); });
   wa.addEventListener("click",function(){ T("אלרגיה: לרכז ההכלה"); });

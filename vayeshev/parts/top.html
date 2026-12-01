@@ -156,8 +156,15 @@
           <p class="q" style="margin:6px 0 0">ומכתב להורי הכיתה: בקשה להתחשבות, לכבוד ולמתן מקום</p>
           <div class="formrow">
             <div><label class="q" for="al-class">כיתה</label><input id="al-class" maxlength="20" placeholder="למשל: ג' 2"></div>
-            <div><label class="q" for="al-mgr">שם המנהל</label><input id="al-mgr" maxlength="60" placeholder="למשל: הרב ישראל ישראלי"></div>
-            <div><label class="q" for="al-teach">שם המחנך (לא חובה)</label><input id="al-teach" maxlength="60"></div>
+            <div><label class="q" for="al-inst">מוסד</label><select id="al-inst"><option value="">בחרו מוסד…</option></select></div>
+            <div><label class="q" for="al-mgr">שם המנהל</label><input id="al-mgr" maxlength="60" placeholder="מתמלא לפי המוסד"></div>
+            <div><label class="q" for="al-teach">שם המחנך</label><input id="al-teach" maxlength="60" placeholder="למשל: ר' משה כהן"></div>
+          </div>
+          <div role="radiogroup" aria-label="מי חותם על המכתב" style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">
+            <span class="q" style="margin:0">מי חותם:</span>
+            <label><input type="radio" name="al-sig" value="m" checked> המנהל</label>
+            <label><input type="radio" name="al-sig" value="t"> המחנך</label>
+            <label><input type="radio" name="al-sig" value="b"> שניהם</label>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="sendnow" id="al-letter" data-link="אלרגיה: מכתב להורים" href="/michtav-alergia" target="_blank" rel="noopener">✉️ למכתב להורים, מוכן להדפסה</a></div>
           <p class="muted" style="font-size:.88rem;margin:0">שם התלמיד לא מופיע במכתב ולא בשלט, כדי לשמור על פרטיותו ועל כבודו.</p>
