@@ -2,7 +2,7 @@
 (function(){
   var $=function(id){return document.getElementById(id)};
   var T=function(what,d){ if(window.__track) window.__track(what,d||""); };
-  ["אור מנחם צפת","ת\"ת טבריה","ת\"ת מגדל העמק","ת\"ת נוף הגליל","ת\"ת עפולה","צבאות מנחם חיפה והקריות","אהלי יוסף יצחק עתלית","בני מנחם חדרה","ת\"ת חריש","דברי מנחם נתניה","בית חינוך כפר סבא","בית חינוך רעננה","אור מנחם עמנואל","אהלי מנחם תל אביב","בני מנחם חולון","בני מנחם בני ברק","ת\"ת כפר חב\"ד","אור שמחה כפר חב\"ד","בית חינוך גני איילון","ת\"ת חב\"ד ליובאוויטש לוד","נער ישראל ירושלים","אהלי מנחם ביתר עילית","תפארת מנחם ביתר עילית","תפארת שמואל בית שמש","פאר מנחם אלעד","תורת מנחם תל ציון","ת\"ת רחובות","בית חינוך נס ציונה","בית חינוך אשדוד","ת\"ת קרית מלאכי","בני מנחם קרית מלאכי","אהלי מנחם קרית גת","אור מנחם אשקלון","בית ישראל נתיבות","אור מנחם אופקים","אור מנחם ערד"].forEach(function(i){ $("r-who").add(new Option(i,i)); $("y-inst").add(new Option(i,i)); if(i!=="אור מנחם ערד" && $("rk-inst")) $("rk-inst").add(new Option(i,i)); });
+  ["אור מנחם צפת","ת\"ת טבריה","ת\"ת מגדל העמק","ת\"ת נוף הגליל","ת\"ת עפולה","צבאות מנחם חיפה והקריות","אהלי יוסף יצחק עתלית","בני מנחם חדרה","ת\"ת חריש","דברי מנחם נתניה","בית חינוך כפר סבא","בית חינוך רעננה","אור מנחם עמנואל","אהלי מנחם תל אביב","בני מנחם חולון","בני מנחם בני ברק","ת\"ת כפר חב\"ד","אור שמחה כפר חב\"ד","בית חינוך גני איילון","ת\"ת חב\"ד ליובאוויטש לוד","נער ישראל ירושלים","אהלי מנחם ביתר עילית","תפארת מנחם ביתר עילית","תפארת שמואל בית שמש","פאר מנחם אלעד","תורת מנחם תל ציון","ת\"ת רחובות","בית חינוך נס ציונה","בית חינוך אשדוד","ת\"ת קרית מלאכי","בני מנחם קרית מלאכי","אהלי מנחם קרית גת","אור מנחם אשקלון","בית ישראל נתיבות","אור מנחם אופקים","אור מנחם ערד"].forEach(function(i){ $("r-who").add(new Option(i,i)); $("y-inst").add(new Option(i,i)); if($("rs-inst")) $("rs-inst").add(new Option(i,i)); if(i!=="אור מנחם ערד" && $("rk-inst")) $("rk-inst").add(new Option(i,i)); });
   function say(id,t){ var e=$(id); if(e) e.textContent=t; }
   function wire(btn,check,ok){
     $(btn).addEventListener("click",function(){
@@ -332,4 +332,23 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   function T(k){ if(window.__track) window.__track(k, (w.value.trim()||"")+(b.value.trim()?" | "+b.value.trim():"")); }
   pr.addEventListener("click",function(){ T("אלרגיה: שלט"); });
   wa.addEventListener("click",function(){ T("אלרגיה: לרכז ההכלה"); });
+})();
+
+/* Registration campaign: the principal asks to join; the request goes to the sheet and straight to Rabbi Kritchevsky */
+(function(){
+  var btn=document.getElementById("rs-send"); if(!btn) return;
+  var KRI_PHONE="__KRI_PHONE__", KRI_MAIL="__KRI_MAIL__";
+  function v(id){ return document.getElementById(id).value.trim(); }
+  btn.addEventListener("click",function(){
+    var inst=v("rs-inst"), name=v("rs-name"), ph=v("rs-phone"), note=v("rs-note");
+    var st=document.getElementById("rs-status");
+    if(!inst||!name){ st.textContent="נא לבחור מוסד ולכתוב שם."; return; }
+    if(window.__track) window.__track("קמפיין רישום", inst+" | "+name+" | "+ph+(note?" | "+note:""));
+    var msg="שלום הרב קריצ'בסקי,\nאנחנו רוצים להצטרף לקמפיין הרישום של האגף לחינוך יסודי - בנים.\n\nמוסד: "+inst+"\nשם: "+name+(ph?"\nטלפון: "+ph:"")+(note?"\nמה חשוב לנו להדגיש: "+note:"")+"\n\nנשמח שתחזור אלינו. תודה!";
+    document.getElementById("rs-wa").href="https://wa.me/"+KRI_PHONE+"?text="+encodeURIComponent(msg);
+    document.getElementById("rs-mail").href="mailto:"+KRI_MAIL+"?subject="+encodeURIComponent("קמפיין רישום: "+inst)+"&body="+encodeURIComponent(msg);
+    st.textContent="";
+    btn.disabled=true; btn.textContent="✓ הפנייה התקבלה";
+    var d=document.getElementById("rs-done"); d.hidden=false; d.style.display="grid";
+  });
 })();

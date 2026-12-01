@@ -607,6 +607,27 @@ input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1
           <p class="muted" style="font-size:.88rem;margin:0">הווצאפ שלכם ייפתח עם ההודעה והקישור לסרטון. בוחרים את המחנך מאנשי הקשר, ושולחים.</p>
         </div></div></div>
     </div>
+    <div class="panel" id="rishum" data-track="קמפיין רישום" style="gap:10px;background:linear-gradient(150deg,#594e93,#2a1d63);border:none;color:#fff">
+      <p style="font-family:var(--display);font-weight:900;font-size:1.3rem;color:#ff8f4f;margin:0">📣 קמפיין רישום: האגף בונה אותו איתכם</p>
+      <p style="margin:0">האגף לחינוך יסודי - בנים יוצא בקמפיין רישום, על <strong>פלטפורמה מיוחדת ומזמינה</strong>. אנחנו מזמינים אתכם לפנות אלינו, ונקים עבור המוסד שלכם את הפלטפורמה המתקדמת ביותר שקיימת היום.</p>
+      <p style="margin:0"><strong>אנחנו מבטיחים</strong> ללוות, לתמוך ולהביא את כל המעטפת. <strong>אתם מביאים</strong> את הפרטים של המוסד, משתפים איתנו ומדייקים יחד את המסרים. ובעזרת ה', נגביר את הרישום, ובגדול.</p>
+      <div class="panel" style="gap:8px;color:var(--ink)">
+        <p class="eyebrow">פנייה לקמפיין הרישום</p>
+        <div class="formrow">
+          <div><label class="q" for="rs-inst">מוסד</label><select id="rs-inst"><option value="">בחרו מוסד…</option></select></div>
+          <div><label class="q" for="rs-name">שם הפונה</label><input id="rs-name" maxlength="60"></div>
+          <div><label class="q" for="rs-phone">טלפון</label><input id="rs-phone" inputmode="tel" maxlength="20"></div>
+        </div>
+        <div><label class="q" for="rs-note">מה חשוב לכם להדגיש? (לא חובה)</label><textarea id="rs-note" maxlength="500" rows="2" placeholder="למשל: הכיתות החדשות, תוכנית הלימוד, האווירה"></textarea></div>
+        <div><button type="button" class="sendnow" id="rs-send">אני רוצה להצטרף לקמפיין</button></div>
+        <p class="status" id="rs-status"></p>
+        <div id="rs-done" hidden style="display:grid;gap:8px">
+          <p style="margin:0;font-weight:700;color:var(--brand)">תודה רבה! אנחנו מעריכים מאוד את הרצון להגביר את הרישום ולהרחיב את המוסד.</p>
+          <p style="margin:0">הפנייה שלכם מועברת ישירות לרב קריצ'בסקי, שילווה אתכם בקמפיין. כדי שיחזור אליכם מהר, שלחו לו את הפרטים גם בוואטסאפ או במייל:</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="wabtn" id="rs-wa" data-link="קמפיין רישום: וואטסאפ לקריצבסקי" href="https://wa.me/" target="_blank" rel="noopener">לשלוח לרב קריצ'בסקי בוואטסאפ</a><a class="cpbtn" id="rs-mail" data-link="קמפיין רישום: מייל לקריצבסקי" href="mailto:" style="text-decoration:none">✉️ במייל</a></div>
+        </div>
+      </div>
+    </div>
     <p class="pending">ממתין: ידיעות ותמונות מ"שופרא דשופרא"</p>
     <p class="muted" style="font-size:.9rem">עוד ידיעות ותמונות מהמוסדות: <a href="https://bit.ly/שופרא" target="_blank" rel="noopener" data-link="שופרא דשופרא" style="color:var(--brand);font-weight:700">"שופרא דשופרא" ←</a></p>
   </section>
@@ -674,7 +695,7 @@ input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1
 (function(){
   var $=function(id){return document.getElementById(id)};
   var T=function(what,d){ if(window.__track) window.__track(what,d||""); };
-  ["אור מנחם צפת","ת\"ת טבריה","ת\"ת מגדל העמק","ת\"ת נוף הגליל","ת\"ת עפולה","צבאות מנחם חיפה והקריות","אהלי יוסף יצחק עתלית","בני מנחם חדרה","ת\"ת חריש","דברי מנחם נתניה","בית חינוך כפר סבא","בית חינוך רעננה","אור מנחם עמנואל","אהלי מנחם תל אביב","בני מנחם חולון","בני מנחם בני ברק","ת\"ת כפר חב\"ד","אור שמחה כפר חב\"ד","בית חינוך גני איילון","ת\"ת חב\"ד ליובאוויטש לוד","נער ישראל ירושלים","אהלי מנחם ביתר עילית","תפארת מנחם ביתר עילית","תפארת שמואל בית שמש","פאר מנחם אלעד","תורת מנחם תל ציון","ת\"ת רחובות","בית חינוך נס ציונה","בית חינוך אשדוד","ת\"ת קרית מלאכי","בני מנחם קרית מלאכי","אהלי מנחם קרית גת","אור מנחם אשקלון","בית ישראל נתיבות","אור מנחם אופקים","אור מנחם ערד"].forEach(function(i){ $("r-who").add(new Option(i,i)); $("y-inst").add(new Option(i,i)); if(i!=="אור מנחם ערד" && $("rk-inst")) $("rk-inst").add(new Option(i,i)); });
+  ["אור מנחם צפת","ת\"ת טבריה","ת\"ת מגדל העמק","ת\"ת נוף הגליל","ת\"ת עפולה","צבאות מנחם חיפה והקריות","אהלי יוסף יצחק עתלית","בני מנחם חדרה","ת\"ת חריש","דברי מנחם נתניה","בית חינוך כפר סבא","בית חינוך רעננה","אור מנחם עמנואל","אהלי מנחם תל אביב","בני מנחם חולון","בני מנחם בני ברק","ת\"ת כפר חב\"ד","אור שמחה כפר חב\"ד","בית חינוך גני איילון","ת\"ת חב\"ד ליובאוויטש לוד","נער ישראל ירושלים","אהלי מנחם ביתר עילית","תפארת מנחם ביתר עילית","תפארת שמואל בית שמש","פאר מנחם אלעד","תורת מנחם תל ציון","ת\"ת רחובות","בית חינוך נס ציונה","בית חינוך אשדוד","ת\"ת קרית מלאכי","בני מנחם קרית מלאכי","אהלי מנחם קרית גת","אור מנחם אשקלון","בית ישראל נתיבות","אור מנחם אופקים","אור מנחם ערד"].forEach(function(i){ $("r-who").add(new Option(i,i)); $("y-inst").add(new Option(i,i)); if($("rs-inst")) $("rs-inst").add(new Option(i,i)); if(i!=="אור מנחם ערד" && $("rk-inst")) $("rk-inst").add(new Option(i,i)); });
   function say(id,t){ var e=$(id); if(e) e.textContent=t; }
   function wire(btn,check,ok){
     $(btn).addEventListener("click",function(){
@@ -1004,6 +1025,25 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   function T(k){ if(window.__track) window.__track(k, (w.value.trim()||"")+(b.value.trim()?" | "+b.value.trim():"")); }
   pr.addEventListener("click",function(){ T("אלרגיה: שלט"); });
   wa.addEventListener("click",function(){ T("אלרגיה: לרכז ההכלה"); });
+})();
+
+/* Registration campaign: the principal asks to join; the request goes to the sheet and straight to Rabbi Kritchevsky */
+(function(){
+  var btn=document.getElementById("rs-send"); if(!btn) return;
+  var KRI_PHONE="__KRI_PHONE__", KRI_MAIL="__KRI_MAIL__";
+  function v(id){ return document.getElementById(id).value.trim(); }
+  btn.addEventListener("click",function(){
+    var inst=v("rs-inst"), name=v("rs-name"), ph=v("rs-phone"), note=v("rs-note");
+    var st=document.getElementById("rs-status");
+    if(!inst||!name){ st.textContent="נא לבחור מוסד ולכתוב שם."; return; }
+    if(window.__track) window.__track("קמפיין רישום", inst+" | "+name+" | "+ph+(note?" | "+note:""));
+    var msg="שלום הרב קריצ'בסקי,\nאנחנו רוצים להצטרף לקמפיין הרישום של האגף לחינוך יסודי - בנים.\n\nמוסד: "+inst+"\nשם: "+name+(ph?"\nטלפון: "+ph:"")+(note?"\nמה חשוב לנו להדגיש: "+note:"")+"\n\nנשמח שתחזור אלינו. תודה!";
+    document.getElementById("rs-wa").href="https://wa.me/"+KRI_PHONE+"?text="+encodeURIComponent(msg);
+    document.getElementById("rs-mail").href="mailto:"+KRI_MAIL+"?subject="+encodeURIComponent("קמפיין רישום: "+inst)+"&body="+encodeURIComponent(msg);
+    st.textContent="";
+    btn.disabled=true; btn.textContent="✓ הפנייה התקבלה";
+    var d=document.getElementById("rs-done"); d.hidden=false; d.style.display="grid";
+  });
 })();
 
 /* In the background: a sheaf of eight stalks that is also a menorah.
