@@ -361,3 +361,60 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
     var d=document.getElementById("rs-done"); d.hidden=false; d.style.display="grid";
   });
 })();
+
+/* Surprise folds: a peek, a count, "גם אתה כאן" for the reader, and a candle lit for each one opened */
+(function(){
+  var folds=[].slice.call(document.querySelectorAll("details.surprise")); if(!folds.length) return;
+  var N=folds.length, lit={};
+  folds.forEach(function(d,i){
+    var sm=d.querySelector("summary"), title=sm.textContent.replace("⌄","").trim();
+    var items=d.querySelectorAll(".wb"), n=items.length;
+    var first=items[0]?items[0].textContent.replace(/\s+/g," ").trim():"";
+    sm.innerHTML='<span class="sp-t"></span><span class="sp-peek"></span><span class="sp-go">לגלות 🎁</span>';
+    sm.querySelector(".sp-t").textContent=title;
+    if(n>1){ var b=document.createElement("span"); b.className="sp-n"; b.textContent=n+" "+(d.dataset.unit||"פריטים"); sm.querySelector(".sp-t").appendChild(b); }
+    sm.querySelector(".sp-peek").textContent=first;
+    d.dataset.i=i;
+    if(d.open){ lit[i]=1; sm.querySelector(".sp-go").textContent="🕯️ נדלק"; }
+    d.addEventListener("toggle",function(){
+      if(!d.open) return;
+      sm.querySelector(".sp-go").textContent="🕯️ נדלק";
+      if(lit[i]) return; lit[i]=1;
+      burst(sm); toast();
+      if(window.__track) window.__track("פתח הפתעה", title);
+    });
+  });
+  function burst(el){
+    var marks=["✨","✦","🕯️","⭐","✨","✦"];
+    marks.forEach(function(m,k){
+      var s=document.createElement("span"); s.className="sp-burst"; s.textContent=m;
+      var a=(k/marks.length)*Math.PI*2; s.style.setProperty("--dx",Math.round(Math.cos(a)*70)+"px"); s.style.setProperty("--dy",Math.round(Math.sin(a)*40-10)+"px");
+      s.style.left="50%"; s.style.top="40%"; el.appendChild(s); setTimeout(function(){ s.remove(); },950);
+    });
+  }
+  var tb=null, tt=null;
+  function toast(){
+    var c=Object.keys(lit).length;
+    if(!tb){ tb=document.createElement("div"); tb.className="sp-toast"; tb.setAttribute("role","status"); document.body.appendChild(tb); }
+    var cs=""; for(var k=0;k<N;k++) cs+=(k<c?"🕯️":"·");
+    tb.innerHTML=""; var a=document.createElement("span"); a.className="cs"; a.textContent=cs; var b=document.createElement("span");
+    b.textContent=c>=N?"כל ההפתעות נדלקו! יישר כוח":"הדלקת "+c+" מתוך "+N+" הפתעות";
+    tb.appendChild(a); tb.appendChild(b);
+    tb.classList.add("on"); clearTimeout(tt); tt=setTimeout(function(){ tb.classList.remove("on"); },2600);
+  }
+  // "גם אתה כאן": the identified reader is mentioned inside
+  function mark(){
+    var who={}; try{ who=typeof window.__who==="function"?window.__who():(window.__who||{}); }catch(e){}
+    var n=String(who.n||who.name||"").replace(/^הרב\s+/,"").replace(/[׳']/g,"'").trim(); var t=n.split(/\s+/); if(t.length<2) return;
+    var short=t[0]+" "+t[t.length-1];
+    folds.forEach(function(d){
+      if(d.querySelector(".sp-me")) return;
+      var tx=d.textContent.replace(/[׳']/g,"'");
+      if(tx.indexOf(n)>-1 || tx.indexOf(short)>-1){
+        var b=document.createElement("span"); b.className="sp-me"; b.textContent="✨ גם אתה כאן";
+        d.querySelector(".sp-t").appendChild(b);
+      }
+    });
+  }
+  mark(); addEventListener("igme",mark); addEventListener("load",mark); setTimeout(mark,1200);
+})();
