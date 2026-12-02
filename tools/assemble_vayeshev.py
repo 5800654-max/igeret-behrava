@@ -174,6 +174,7 @@ input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1
 .panel.riddle .cpbtn{color:#fff;border-color:rgba(255,255,255,.6)}
 .kitrow{gap:10px}
 .kitrow .kt{flex:1 1 100%}
+.heard{gap:8px;margin-top:16px;border-right:4px solid var(--orange)}
 .res-box{margin-top:18px;border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:14px;background:#faf9fd}
 .res{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:start}
 .res img{width:120px;height:120px;object-fit:cover;border-radius:12px;display:block;box-shadow:0 1px 6px rgba(0,0,0,.12)}

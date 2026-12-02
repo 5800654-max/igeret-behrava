@@ -371,6 +371,7 @@ input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1
 .panel.riddle .cpbtn{color:#fff;border-color:rgba(255,255,255,.6)}
 .kitrow{gap:10px}
 .kitrow .kt{flex:1 1 100%}
+.heard{gap:8px;margin-top:16px;border-right:4px solid var(--orange)}
 .res-box{margin-top:18px;border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:14px;background:#faf9fd}
 .res{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:start}
 .res img{width:120px;height:120px;object-fit:cover;border-radius:12px;display:block;box-shadow:0 1px 6px rgba(0,0,0,.12)}
@@ -450,13 +451,34 @@ input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1
       <div><button type="button" class="sendnow" id="p-send">שליחה</button></div>
       <p class="status" id="p-status"></p>
     </div>
-    <details class="mini-fold" data-track="שמענו אתכם">
-      <summary>שמענו אתכם: איזו מתנה אחת תיתנו השנה לצוות ⌄</summary>
-      <p class="wb">"מפגשים אישיים קבועים עם המורים… להעצים כל מורה במיוחדות שלו" <span class="muted">(הרב אמיר הרץ, רחובות)</span></p>
-      <p class="wb">"הגברת תחושת השליחות ומתן כלים כיצד להתמודד ולתעדף משימות" <span class="muted">(מנדי אלבז, ת"ת רחובות)</span></p>
-      <p class="wb">"תשומת לב למחנכים" <span class="muted">(אביב נאון, בית חינוך אשדוד)</span></p>
-      <p class="muted kn">ומה ביקשתם מאיתנו? הדרכה וליווי למנהל, וחשיבה משותפת על מינוי רכזים. שמענו, ואנחנו חוזרים לכל אחד מכם באופן אישי.</p>
-    </details>
+    <div class="panel heard" id="heard" data-track="שמענו אתכם">
+      <p class="eyebrow" style="margin:0">שמענו אתכם · קראנו כל מילה</p>
+      <h3 style="margin:0">מה כתבתם לנו בשבוע שעבר</h3>
+      <details class="mini-fold" open>
+        <summary>🎁 איזו מתנה אחת תיתנו השנה לצוות ⌄</summary>
+        <p class="wb">"להגיע בצורה קבועה ושיטתית למפגשים אישיים עם המורים, ולהעצים כל מורה במיוחדות שלו" <span class="muted">(הרב אמיר הרץ, רחובות)</span></p>
+        <p class="wb">"זמן אישי, 'כוס קפה' עם המנהל" <span class="muted">(הרב יהושע שמעוני, חולון)</span></p>
+        <p class="wb">"משהו שיעצים את ה'ונפלינו' ואת גאוות היחידה" <span class="muted">(הרב פנחס פיזם, חיפה והקריות)</span></p>
+        <p class="wb">"אחרי חנוכה יהיו לכל המלמדים מחשב ומקרן בכיתה" <span class="muted">(הרב ישעיהו אלפרוביץ, תל ציון)</span></p>
+        <p class="wb">"הגברת תחושת השליחות ומתן כלים כיצד להתמודד ולתעדף משימות" <span class="muted">(מנדי אלבז, ת"ת רחובות)</span></p>
+        <p class="wb">"תשומת לב למחנכים" <span class="muted">(אביב נאון, בית חינוך אשדוד)</span></p>
+      </details>
+      <details class="mini-fold">
+        <summary>📸 "אורייתא" בעיניכם ⌄</summary>
+        <p class="wb">"פשוט 'אוצר בלום'. האווירה במשפחת הת"ת הייתה, ועדיין, מיוחדת במינה, כולם סביב העניין" <span class="muted">(הרב שמעון ידגר, כפר חב"ד)</span></p>
+        <p class="wb">"השטח צהל ושמח. האותיות שנתלו בכניסה וכנס הפתיחה הכניסו את כולם ברגע אחד לאווירה מיוחדת וחסידית" <span class="muted">(הרב פנחס פיזם, חיפה והקריות)</span></p>
+        <p class="wb">"בעיקר לימוד התניא בעל פה כבש את החצר" <span class="muted">(הרב ישעיהו אלפרוביץ, תל ציון)</span></p>
+        <p class="wb">"תוכן מרתק. שמעתי מצוות המורים שהיה מיוחד מאוד בכיתות" <span class="muted">(הרב יוסף יצחק עמוס, גני איילון לוד)</span></p>
+        <p class="muted kn">המשובים עוברים לרב שמעון לוין, הרכז הארצי. תודה!</p>
+      </details>
+      <details class="mini-fold">
+        <summary>🤝 דיבוק חברים בפועל ⌄</summary>
+        <p class="wb"><strong>מזל טוב לרב טוביה חבקין:</strong> הרב אמיר הרץ, הרב שניאור זלמן אהרון, הרב יהושע שמעוני, הרב ישעיהו אלפרוביץ והרב יוסף יצחק עמוס בירכו על קיר הברכות. "בניין עדי עד!"</p>
+        <p class="wb"><strong>תודה לרכזי "נרות להאיר":</strong> מנהלים שלחו לרכזים שלהם תודה אישית, בוואטסאפ, ישר מהאיגרת. יישר כוח!</p>
+        <p class="wb"><strong>עוד שיבולות לאלומה:</strong> אנשי יד ימין חדשים הצטרפו ומקבלים את האיגרת במקביל למנהל: הרב אלעד שם טוב (נתניה), הרב מענדי הרצל (תל אביב) וחנה שירה מרנץ (צפת).</p>
+      </details>
+      <p class="muted kn" style="margin:0">ומה ביקשתם מאיתנו? הדרכה וליווי למנהל, וחשיבה משותפת על מינוי רכזים. שמענו, ואנחנו חוזרים לכל אחד מכם באופן אישי.</p>
+    </div>
   </section>
 
   <p class="bridge"><span class="st">נר שני</span>↓ שמחים יחד</p>
