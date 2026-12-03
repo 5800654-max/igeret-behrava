@@ -385,6 +385,14 @@ details.surprise[open]>*:not(summary){animation:sp-in .45s ease both}
 .sp-toast.on{transform:translate(-50%,0);opacity:1}
 .sp-toast .cs{letter-spacing:2px}.sp-toast span{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){details.surprise,details.surprise .sp-go::after,details.surprise .sp-me,details.surprise>summary::before,details.surprise>summary::after{animation:none}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  #nichum{background:#221d38 !important;border-right-color:#8f88b0 !important}
+  details.surprise{background:linear-gradient(#1f1a36,#1f1a36) padding-box,linear-gradient(120deg,#ffcf6b,#ff8f4f,#b48cff,#4eabbc,#ffcf6b) border-box;background-size:100% 100%,300% 300%}
+  details.surprise[open]{background:linear-gradient(#262040,#262040) padding-box,linear-gradient(120deg,#ffcf6b,#ff8f4f) border-box}
+  details.surprise .sp-t{color:#e6defc}
+  details.surprise[open]>summary .sp-go{background:linear-gradient(135deg,#4a3d1c,#5a4220);color:#ffe9b8}
+  .res-box{background:#1f1a36}
+}}
 .heard{gap:8px;margin-top:16px;border-right:4px solid var(--orange)}
 .res-box{margin-top:18px;border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:14px;background:#faf9fd}
 .res{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:start}
