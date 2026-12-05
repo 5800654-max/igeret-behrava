@@ -968,7 +968,10 @@ function initWall(){
   $("b-wall").hidden=false;
   var lb=document.querySelector('label[for="b-to"]'); if(lb) lb.textContent="כתבו ברכה: היא תופיע על קיר הברכות, ואפשר גם לשלוח אותה בווצאפ";
   $("b-help").textContent="את קיר הברכות רואים רק מנהלי האגף.";
+  var seenB={};
   function add(to,text,name){
+    var key=[to,String(name||"").replace(/^הרב\s+/,""),String(text||"")].join("|").replace(/\s+/g," ").replace(/[\u200e\u200f]/g,"").trim();
+    if(seenB[key]) return; seenB[key]=1;
     walls.forEach(function(w){ if(w.dataset.to!==to) return;
       var p=document.createElement("p"); p.className="wb"; p.textContent='"'+text+'"';
       var s=document.createElement("span"); s.className="muted"; s.textContent=" (הרב "+String(name||"").replace(/^הרב\s+/,"")+")"; p.appendChild(s);
