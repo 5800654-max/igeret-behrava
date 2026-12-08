@@ -421,3 +421,34 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   }
   mark(); addEventListener("igme",mark); addEventListener("load",mark); setTimeout(mark,1200);
 })();
+
+/* Checklist (Miketz): fixed items + the principal's own items (stored only in this browser) */
+(function(){
+  var box=document.getElementById("checklist"); if(!box) return;
+  var KEY="ig-miketz-cl", st={}; try{ st=JSON.parse(localStorage.getItem(KEY)||"{}"); }catch(e){}
+  if(!st.__mine) st.__mine=[];
+  var out=document.getElementById("cl-status"), mine=document.getElementById("cl-mine"), inp=document.getElementById("cl-new");
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} }
+  function upd(){ var all=box.querySelectorAll("input[type=checkbox]"), n=0; all.forEach(function(b){ if(b.checked) n++; });
+    out.textContent=n?("✓ "+n+" מתוך "+all.length+(n===all.length?": התוכנית מוכנה! 🌾":"")):""; }
+  box.querySelectorAll("input[data-cl]").forEach(function(b){
+    var k=b.getAttribute("data-cl"); if(st[k]) b.checked=true;
+    b.addEventListener("change",function(){ st[k]=b.checked; save(); if(b.checked && window.__track) window.__track("צ'ק ליסט", k); upd(); });
+  });
+  function draw(){ mine.innerHTML="";
+    st.__mine.forEach(function(it,i){
+      var l=document.createElement("label"); l.className="cl-i mine";
+      var c=document.createElement("input"); c.type="checkbox"; c.checked=!!it.d;
+      c.addEventListener("change",function(){ it.d=c.checked; save(); upd(); });
+      var sp=document.createElement("span"); sp.textContent=it.t;
+      var x=document.createElement("button"); x.type="button"; x.className="cl-x"; x.setAttribute("aria-label","מחיקת הנושא"); x.textContent="✕";
+      x.addEventListener("click",function(e){ e.preventDefault(); st.__mine.splice(i,1); save(); draw(); });
+      l.appendChild(c); l.appendChild(sp); l.appendChild(x); mine.appendChild(l);
+    }); upd(); }
+  function add(){ var v=(inp.value||"").trim(); if(!v) { inp.focus(); return; }
+    st.__mine.push({t:v,d:false}); inp.value=""; save(); draw();
+    if(window.__track) window.__track("צ'ק ליסט: הוסיף נושא", ""); }
+  document.getElementById("cl-addbtn").addEventListener("click",add);
+  inp.addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); add(); } });
+  draw();
+})();

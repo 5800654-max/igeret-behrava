@@ -251,6 +251,14 @@ details.surprise[open]>*:not(summary){animation:sp-in .45s ease both}
 .gr-light{opacity:0;transition:opacity 1.2s}
 .gr-light.on{opacity:1}
 @media (prefers-reduced-motion: reduce){.mn-st.on .mn-fl{animation:none}}
+.cl-i{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.cl-i input{width:20px;height:20px;flex:0 0 20px;margin-top:3px;accent-color:var(--orange)}
+.light .cl-i{flex-direction:row}
+.cl-add{display:flex;gap:8px;flex-wrap:wrap}
+.light .cl-add{flex-direction:row}
+.cl-add input{flex:1 1 200px;min-width:0}
+.cl-x{margin-inline-start:auto;background:none;border:0;color:var(--muted);font-size:1rem;cursor:pointer;padding:0 4px}
+.cl-btn{font:inherit;font-weight:700;border:1.5px solid var(--orange);color:var(--orange);background:transparent;border-radius:12px;padding:8px 14px;cursor:pointer}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)

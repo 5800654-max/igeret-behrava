@@ -448,6 +448,14 @@ details.surprise[open]>*:not(summary){animation:sp-in .45s ease both}
 .gr-light{opacity:0;transition:opacity 1.2s}
 .gr-light.on{opacity:1}
 @media (prefers-reduced-motion: reduce){.mn-st.on .mn-fl{animation:none}}
+.cl-i{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.55}
+.cl-i input{width:20px;height:20px;flex:0 0 20px;margin-top:3px;accent-color:var(--orange)}
+.light .cl-i{flex-direction:row}
+.cl-add{display:flex;gap:8px;flex-wrap:wrap}
+.light .cl-add{flex-direction:row}
+.cl-add input{flex:1 1 200px;min-width:0}
+.cl-x{margin-inline-start:auto;background:none;border:0;color:var(--muted);font-size:1rem;cursor:pointer;padding:0 4px}
+.cl-btn{font:inherit;font-weight:700;border:1.5px solid var(--orange);color:var(--orange);background:transparent;border-radius:12px;padding:8px 14px;cursor:pointer}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 </style>
 <div class="climb" aria-hidden="true"><span id="climb"></span></div>
@@ -493,6 +501,22 @@ details.surprise[open]>*:not(summary){animation:sp-in .45s ease both}
       <div class="qk hard" role="listitem"><span class="n">איש נבון וחכם</span><p>תוכנית צריכה אדם שמוביל אותה. לא הכל על המנהל: מינוי נכון הוא חצי מהתוכנית.</p></div>
     </div>
     <p><strong>ושבת פרשת מקץ היא "זאת חנוכה":</strong> היום השמיני, שבו כל שמונת הנרות דולקים יחד. שמונה ימים של הוספה, אחד אחרי השני, נאספים לאור אחד שלם. כך גם תוכנית: צעד ועוד צעד, עד שהכל מאיר.</p>
+    <div class="panel cl" id="checklist" data-track="צ'ק ליסט" style="gap:8px;border-right:4px solid var(--orange)">
+      <p class="eyebrow" style="margin:0">מהחלום לתוכנית · צ'ק ליסט לחזרה מחנוכה</p>
+      <h3 style="margin:0">יוסף לא רק פתר חלום: הוא כתב רשימת משימות</h3>
+      <p style="margin:0">ששה דברים קטנים, שכדאי לסמן עד סוף המחצית:</p>
+      <label class="cl-i"><input type="checkbox" data-cl="פגישות אישיות"> <span><strong>פגישה אישית עם כל מלמד</strong> אחרי ימי החופשה, ולו"ז פגישות עד סוף המחצית. ותשומת לב מיוחדת למלמדים החדשים.</span></label>
+      <label class="cl-i"><input type="checkbox" data-cl="לו&quot;ז סגירת מחצית"> <span><strong>לו"ז לסגירת המחצית:</strong> ישיבות, סגירת הערכות התלמידים, והיערכות לתעודות.</span></label>
+      <label class="cl-i"><input type="checkbox" data-cl="הערכת מלמדים"> <span><strong>הערכת מלמדים:</strong> משבצות צפייה כבר במחצית א'. מי מעריך, ובאיזה אופן.</span></label>
+      <label class="cl-i"><input type="checkbox" data-cl="מיפוי תלמידים"> <span><strong>מיפוי התלמידים</strong> לקראת סוף המחצית, ותוכנית אישית לכל מי שצריך תשומת לב מיוחדת.</span></label>
+      <label class="cl-i"><input type="checkbox" data-cl="תכנון רישום"> <span><strong>מתחילים לתכנן את הרישום</strong> לשנה הבאה: לו"ז, מפגשים וערבי חשיפה. ואנחנו כאן איתכם, בקמפיין הרישום של האגף.</span></label>
+      <label class="cl-i"><input type="checkbox" data-cl="עתודות ניהול"> <span><strong>"איש נבון וחכם":</strong> מי במוסד יכול להוביל איתך? זה הזמן לזהות את עתודות הניהול.</span></label>
+      <div id="cl-mine" style="display:grid;gap:8px"></div>
+      <div class="cl-add"><input id="cl-new" maxlength="140" placeholder="נושא משלך, למשל: שיחה עם רכז החינוך החברתי" aria-label="הוספת נושא משלך"><button type="button" class="cl-btn" id="cl-addbtn">+ הוספת נושא</button></div>
+      <p class="muted" style="margin:0;font-size:.85rem">הנושאים שתוסיף נשמרים רק אצלך, בדפדפן שלך.</p>
+      <p class="status" id="cl-status" style="margin:0"></p>
+      <p class="muted" style="margin:0;font-size:.85rem">בהשראת הצ'ק ליסט החודשי למנהלות ולמנהלים של מכון אבני ראשה.</p>
+    </div>
     <div class="panel poll" id="poll">
       <p class="eyebrow">שאלת השבוע · התשובות היפות יתפרסמו באיגרת הבאה</p>
       <div><label class="q" for="p-gift">איזה חלום שלך למוסד תהפוך השבוע לצעד ראשון בתוכנית?</label>
@@ -1104,6 +1128,37 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
     });
   }
   mark(); addEventListener("igme",mark); addEventListener("load",mark); setTimeout(mark,1200);
+})();
+
+/* Checklist (Miketz): fixed items + the principal's own items (stored only in this browser) */
+(function(){
+  var box=document.getElementById("checklist"); if(!box) return;
+  var KEY="ig-miketz-cl", st={}; try{ st=JSON.parse(localStorage.getItem(KEY)||"{}"); }catch(e){}
+  if(!st.__mine) st.__mine=[];
+  var out=document.getElementById("cl-status"), mine=document.getElementById("cl-mine"), inp=document.getElementById("cl-new");
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} }
+  function upd(){ var all=box.querySelectorAll("input[type=checkbox]"), n=0; all.forEach(function(b){ if(b.checked) n++; });
+    out.textContent=n?("✓ "+n+" מתוך "+all.length+(n===all.length?": התוכנית מוכנה! 🌾":"")):""; }
+  box.querySelectorAll("input[data-cl]").forEach(function(b){
+    var k=b.getAttribute("data-cl"); if(st[k]) b.checked=true;
+    b.addEventListener("change",function(){ st[k]=b.checked; save(); if(b.checked && window.__track) window.__track("צ'ק ליסט", k); upd(); });
+  });
+  function draw(){ mine.innerHTML="";
+    st.__mine.forEach(function(it,i){
+      var l=document.createElement("label"); l.className="cl-i mine";
+      var c=document.createElement("input"); c.type="checkbox"; c.checked=!!it.d;
+      c.addEventListener("change",function(){ it.d=c.checked; save(); upd(); });
+      var sp=document.createElement("span"); sp.textContent=it.t;
+      var x=document.createElement("button"); x.type="button"; x.className="cl-x"; x.setAttribute("aria-label","מחיקת הנושא"); x.textContent="✕";
+      x.addEventListener("click",function(e){ e.preventDefault(); st.__mine.splice(i,1); save(); draw(); });
+      l.appendChild(c); l.appendChild(sp); l.appendChild(x); mine.appendChild(l);
+    }); upd(); }
+  function add(){ var v=(inp.value||"").trim(); if(!v) { inp.focus(); return; }
+    st.__mine.push({t:v,d:false}); inp.value=""; save(); draw();
+    if(window.__track) window.__track("צ'ק ליסט: הוסיף נושא", ""); }
+  document.getElementById("cl-addbtn").addEventListener("click",add);
+  inp.addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); add(); } });
+  draw();
 })();
 
 /* In the background: Joseph's storehouses. Each "continue" fills one more granary with grain:
