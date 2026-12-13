@@ -485,6 +485,15 @@ html.sheet-on{overflow:hidden}
 .dl-yn .dl-o{align-items:center;justify-content:center}
 .dl-yn .dl-o b{font-size:1.2em;margin:0}
 .dl-me{display:flex;gap:8px;align-items:center;font-size:.9em;color:var(--muted)}
+.dd{gap:12px;border:2px solid var(--brand)}
+.dd-h{margin:0;font-size:1.5em}
+.dd-grid{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:16px;align-items:start}
+.dd-grid img{width:100%;height:auto;border-radius:12px;display:block}
+.dd-grid p{margin:0 0 .6em}
+.dd-todo-h{font-weight:700;margin-top:.4em}
+.dd-todo{margin:0;padding-inline-start:1.3em}
+.dd-todo li{margin:.2em 0}
+@media (max-width:600px){.dd-grid{grid-template-columns:1fr}.dd-grid img{max-width:300px;margin:0 auto}}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 </style>
 <div class="climb" aria-hidden="true"><span id="climb"></span></div>
@@ -501,6 +510,23 @@ html.sheet-on{overflow:hidden}
     <p class="greet" id="greet" hidden></p>
     <h1>לָגֶשֶׁת <em>מִקָּרוֹב</em></h1>
     <p class="rtime" id="rtime">🤝 גרסה קצרה: כ-<b id="rmin">3</b> דקות. ובסוף, כרטיסים למי שרוצה עוד.</p>
+  </section>
+
+  <section class="panel dd" id="didan" data-track="דידן נצח">
+    <p class="eyebrow">ה' טבת · 40 שנה · מחר</p>
+    <h2 class="dd-h">דידן נצח 📖</h2>
+    <div class="dd-grid">
+      <img src="/vayigash/media/didan.jpg" alt="חוגגים בשטורעם מיוחד בדידן נצח - ה' טבת, 40 שנה" loading="lazy" width="800" height="1132">
+      <div>
+        <p>בה' טבת תשמ"ז, לפני 40 שנה בדיוק, ניצחו הספרים. הספרייה של הרבי הריי"צ נשארה בבית חיינו, ומאז היום הזה הוא יום של שמחה, של ספרים ושל לימוד.</p>
+        <p><strong>תלמידי הרשת חוגגים יחד, ב"שטורעם" מיוחד, ומשתתפים בצורה פעילה במשדר מרתק.</strong> התוכנית מתאימה לכנס מרכזי במוסד או להתוועדות כיתתית.</p>
+        <p class="dd-todo-h">הקבצים כבר אצלכם. נשארו רק שני דברים:</p>
+        <ol class="dd-todo">
+          <li>להפעיל את המצגת</li>
+          <li>להדפיס מראש את נספח היצירה, עותק לכל תלמיד</li>
+        </ol>
+      </div>
+    </div>
   </section>
 
   <section id="vayigash" data-track="פרשת השבוע">
@@ -534,7 +560,7 @@ html.sheet-on{overflow:hidden}
 
   <section class="panel" id="daka" data-track="השבוע בדקה" style="gap:10px">
     <p class="eyebrow" style="margin:0">השבוע בדקה · מה לפנינו</p>
-    <div class="dk"><span class="dk-d">ה' טבת<small>מחר, יום שלישי</small></span><p><strong>40 שנה ל"דידן נצח".</strong> תוכנית ומשדר לציון היום, לכנס מרכזי או להתוועדות כיתתית, מגיעים אליכם מהרשת. כדאי להדפיס מראש את נספח היצירה לכל תלמיד.</p></div>
+    <div class="dk"><span class="dk-d">ה' טבת<small>מחר, יום שלישי</small></span><p><strong>40 שנה ל"דידן נצח".</strong> משדר ותוכנית לכל המוסד (פרטים <a href="#didan">למעלה</a>).</p></div>
     <div class="dk"><span class="dk-d">ז' טבת<small>יום חמישי</small></span><p><strong>מפגש מנהלי גוש דן והשפלה</strong> במרכז הסימולציות של המרכז הרפואי שמיר (אסף הרופא): "סימולציה ככלי לימודי". למנהלי האזור. ההרשמה נסגרת מחר, ה' טבת, בשעה 15:00, במרחב מפגשי המנהלים, בלשונית "האזור שלי".</p></div>
     <div class="dk"><span class="dk-d">י"ב טבת<small>יום שלישי</small></span><p><strong>ימי ההדרכה לרכזי "נרות להאיר"</strong> מתחילים: שלושה ימים. תאמו עם הרכז, ודאגו לו לממלא מקום.</p></div>
     <div class="dk"><span class="dk-d">י"ד טבת<small>יום חמישי</small></span><p><strong>מפגש המנהלים הארצי.</strong> מחכים לראות את כולכם.</p></div>

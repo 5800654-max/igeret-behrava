@@ -307,6 +307,15 @@ html.sheet-on{overflow:hidden}
 .dl-yn .dl-o{align-items:center;justify-content:center}
 .dl-yn .dl-o b{font-size:1.2em;margin:0}
 .dl-me{display:flex;gap:8px;align-items:center;font-size:.9em;color:var(--muted)}
+.dd{gap:12px;border:2px solid var(--brand)}
+.dd-h{margin:0;font-size:1.5em}
+.dd-grid{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:16px;align-items:start}
+.dd-grid img{width:100%;height:auto;border-radius:12px;display:block}
+.dd-grid p{margin:0 0 .6em}
+.dd-todo-h{font-weight:700;margin-top:.4em}
+.dd-todo{margin:0;padding-inline-start:1.3em}
+.dd-todo li{margin:.2em 0}
+@media (max-width:600px){.dd-grid{grid-template-columns:1fr}.dd-grid img{max-width:300px;margin:0 auto}}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)
