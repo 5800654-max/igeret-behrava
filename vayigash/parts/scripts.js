@@ -51,8 +51,9 @@
   document.querySelectorAll("#react a").forEach(function(b){ b.addEventListener("click",function(e){ e.preventDefault();
     b.setAttribute("aria-pressed", b.getAttribute("aria-pressed")==="true"?"false":"true"); }) });
   wire("p-send",function(){ var c=document.querySelector('input[name="dl"]:checked'), a=$("p-gift").value.trim();
-    if(!c){ say("p-status","בחרו מה ר' משה עושה."); return null; }
-    return {what:"דילמה ניהולית", d:"פרק 1 | בחירה: "+c.value+" | למה: "+(a||"-")+" | "+($("dl-name").checked?"בשמי":"בעילום שם")}; },["p-status","ההחלטה נקלטה. באיגרת הבאה: מה הרוב בחר, ומה קרה לר' משה."]);
+    if(!c){ say("p-status","בחרו כן או לא."); return null; }
+    if(!a){ say("p-status","כתבו בקצרה למה. הנימוק הוא העיקר."); return null; }
+    return {what:"דילמה ניהולית", d:"פרק 1 | בחירה: "+c.value+" | למה: "+(a||"-")+" | "+($("dl-name").checked?"בשמי":"בעילום שם")}; },["p-status","ההחלטה נקלטה. באיגרת הבאה: איך התחלקו התשובות, ופרט חדש בסיפור."]);
   // Blessing: opens the reader's WhatsApp with the text ready; they pick the person. Logged too.
   function blessText(){ var to=$("b-to").value, t=$("b-text").value.trim();
     return "מזל טוב "+to.replace(/^הרב /,"לרב ")+"!\n"+t+"\n\n(ברכה מאיגרת \"בהרחבה\")"; }

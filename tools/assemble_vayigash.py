@@ -303,6 +303,9 @@ html.sheet-on{overflow:hidden}
 .dl-o input,.dl-me input{width:auto;flex:none;margin-top:.3em;accent-color:var(--brand)}
 .dl-o span{display:block;background:none;border:0;padding:0;color:var(--ink)}
 .dl-o b{display:inline-block;margin-inline-end:6px;color:var(--brand)}
+.dl-yn{grid-template-columns:1fr 1fr}
+.dl-yn .dl-o{align-items:center;justify-content:center}
+.dl-yn .dl-o b{font-size:1.2em;margin:0}
 .dl-me{display:flex;gap:8px;align-items:center;font-size:.9em;color:var(--muted)}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """

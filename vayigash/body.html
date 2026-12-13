@@ -24,19 +24,18 @@
   <section class="panel dl" id="dilema" data-track="דילמה ניהולית">
     <p class="eyebrow">דילמה ניהולית · סיפור מתגלגל · פרק 1</p>
     <h2 class="dl-h">ישיבת הצוות החדשה</h2>
-    <p class="dl-how">בכל שבוע אתם מחליטים מה המנהל עושה, ובאיגרת הבאה נראה מה הרוב בחר ואיך הסיפור ממשיך. הסיפור מבוסס על מצבים אמיתיים מהשטח, בשינוי פרטים.</p>
+    <p class="dl-how">אין כאן תשובה נכונה. כל שבוע נוסיף פרט אחד לסיפור ונבדוק אם ההחלטה משתנה. באיגרת הבאה: איך התחלקו התשובות, והנימוק החזק ביותר של כל צד. הסיפור מבוסס על מצבים אמיתיים מהשטח, בשינוי פרטים.</p>
     <div class="dl-story">
-      <p>ר' משה מנהל ת"ת. הוא מרגיש שהצוות שלו עובד יפה, אבל כל אחד לבד. אז הוא מחליט: <strong>במקום ישיבה פעם בחודש, ישיבת צוות קצרה בכל שבוע</strong>, אחרי הלימודים. ההודעה יוצאת בקבוצת הצוות.</p>
-      <p>למחרת ניגשים אליו שני שלוחי חינוך ותיקים, מהטובים במוסד: <em>"אנחנו מחויבים לתלמידים, אבל עוד שעה בכל שבוע, בלי שום תגמול? זה לא הוגן."</em></p>
-      <p>בחדר המורים כולם שקטים, ומחכים לראות מה יקרה.</p>
+      <p>ר' משה מנהל ת"ת. הוא מרגיש שהצוות שלו עובד יפה, אבל כל אחד לבד. עד היום, כמו במוסדות רבים, ישיבות צוות התקיימו רק כשהיה צורך. השבוע הוא מחליט: <strong>מעכשיו, ישיבת צוות קבועה בכל שבוע</strong>, אחרי הלימודים. ההודעה יוצאת בקבוצת הצוות.</p>
+      <p>למחרת ניגשים אליו שני שלוחי חינוך ותיקים, מהטובים במוסד: <em>"אנחנו מחויבים לתלמידים ולמוסד. אבל ישיבה קבועה בכל שבוע היא לא חלק מהעבודה שלנו. עד היום נפגשנו כשהיה צורך, ועכשיו נוסף פתאום משהו חדש שלא סוכם איתנו."</em></p>
+      <p>ר' משה בטוח שהישיבה תקדם את הצוות ואת התלמידים. מצד שני, הוא רוצה שכל איש צוות ירגיש שמכבדים אותו ואת מה שמגיע לו. בחדר המורים כולם מחכים לראות מה יקרה.</p>
     </div>
-    <fieldset class="dl-opts">
-      <legend class="q">מה ר' משה עושה?</legend>
-      <label class="dl-o"><input type="radio" name="dl" value="א"><span><b>א</b>עומד על ההחלטה: "זה חלק מהשליחות". הישיבה מתקיימת כמתוכנן.</span></label>
-      <label class="dl-o"><input type="radio" name="dl" value="ב"><span><b>ב</b>משהה את ההחלטה, ונפגש עם כל אחד מהשניים לשיחה אישית לפני שהוא קובע.</span></label>
-      <label class="dl-o"><input type="radio" name="dl" value="ג"><span><b>ג</b>משנה את המתכונת: ישיבה קצרה יותר, פעם בשבועיים, או בתוך שעות העבודה.</span></label>
+    <fieldset class="dl-opts dl-yn">
+      <legend class="q">האם ר' משה מקיים את הישיבה השבועית כפי שהודיע?</legend>
+      <label class="dl-o"><input type="radio" name="dl" value="כן"><span><b>כן</b></span></label>
+      <label class="dl-o"><input type="radio" name="dl" value="לא"><span><b>לא</b></span></label>
     </fieldset>
-    <div><label class="q" for="p-gift">ולמה? משפט אחד מספיק</label>
+    <div><label class="q" for="p-gift">ולמה? מה הכי מכריע אצלך?</label>
       <textarea id="p-gift" maxlength="600" rows="2"></textarea></div>
     <label class="dl-me"><input type="checkbox" id="dl-name"> אפשר לצטט אותי בשמי (בלי סימון, הציטוט יופיע בעילום שם)</label>
     <div><button type="button" class="sendnow" id="p-send">ההחלטה שלי</button></div>
@@ -299,8 +298,9 @@
   document.querySelectorAll("#react a").forEach(function(b){ b.addEventListener("click",function(e){ e.preventDefault();
     b.setAttribute("aria-pressed", b.getAttribute("aria-pressed")==="true"?"false":"true"); }) });
   wire("p-send",function(){ var c=document.querySelector('input[name="dl"]:checked'), a=$("p-gift").value.trim();
-    if(!c){ say("p-status","בחרו מה ר' משה עושה."); return null; }
-    return {what:"דילמה ניהולית", d:"פרק 1 | בחירה: "+c.value+" | למה: "+(a||"-")+" | "+($("dl-name").checked?"בשמי":"בעילום שם")}; },["p-status","ההחלטה נקלטה. באיגרת הבאה: מה הרוב בחר, ומה קרה לר' משה."]);
+    if(!c){ say("p-status","בחרו כן או לא."); return null; }
+    if(!a){ say("p-status","כתבו בקצרה למה. הנימוק הוא העיקר."); return null; }
+    return {what:"דילמה ניהולית", d:"פרק 1 | בחירה: "+c.value+" | למה: "+(a||"-")+" | "+($("dl-name").checked?"בשמי":"בעילום שם")}; },["p-status","ההחלטה נקלטה. באיגרת הבאה: איך התחלקו התשובות, ופרט חדש בסיפור."]);
   // Blessing: opens the reader's WhatsApp with the text ready; they pick the person. Logged too.
   function blessText(){ var to=$("b-to").value, t=$("b-text").value.trim();
     return "מזל טוב "+to.replace(/^הרב /,"לרב ")+"!\n"+t+"\n\n(ברכה מאיגרת \"בהרחבה\")"; }
