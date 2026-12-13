@@ -316,6 +316,11 @@ html.sheet-on{overflow:hidden}
 .dd-todo{margin:0;padding-inline-start:1.3em}
 .dd-todo li{margin:.2em 0}
 @media (max-width:600px){.dd-grid{grid-template-columns:1fr}.dd-grid img{max-width:300px;margin:0 auto}}
+.dd-campus{border-top:1px solid var(--line);padding-top:12px}
+.dd-campus p{margin:0 0 .5em}
+.dd-c-h{font-weight:700;font-size:1.08em}
+.dd-more summary{cursor:pointer;color:var(--brand);font-weight:700}
+.dd-more img{width:100%;height:auto;border-radius:10px;margin-top:8px;display:block}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)
