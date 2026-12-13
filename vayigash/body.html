@@ -19,13 +19,28 @@
     <p class="verse">"וַיִּגַּשׁ אֵלָיו יְהוּדָה... כִּי עַבְדְּךָ עָרַב אֶת הַנַּעַר"<small>בראשית מד, יח–לב</small></p>
     <p>יהודה לא שלח שליח ולא כתב מכתב. <strong>הוא ניגש.</strong> ומה נתן לו את הכוח לעמוד מול השליט של מצרים? משפט אחד: "עבדך ערב את הנער". הוא לקח אחריות אישית על ילד אחד.</p>
     <p>כזה הוא המנהל: לא מנהל מרחוק, אלא <strong>ניגש</strong>. לשליח חינוך שמתקשה, לתלמיד שצריך מבט, להורה שמחכה לשיחה. ערבות אישית, מקרוב.</p>
-    <div class="panel poll" id="poll">
-      <p class="eyebrow">שאלת השבוע · התשובות היפות יתפרסמו באיגרת הבאה</p>
-      <div><label class="q" for="p-gift">על איזה "נער" במוסד תיקח השבוע ערבות אישית, ואיך תיגש אליו?</label>
-        <textarea id="p-gift" maxlength="600" rows="2"></textarea></div>
-      <div><button type="button" class="sendnow" id="p-send">שליחה</button></div>
-      <p class="status" id="p-status"></p>
+  </section>
+
+  <section class="panel dl" id="dilema" data-track="דילמה ניהולית">
+    <p class="eyebrow">דילמה ניהולית · סיפור מתגלגל · פרק 1</p>
+    <h2 class="dl-h">ישיבת הצוות החדשה</h2>
+    <p class="dl-how">בכל שבוע אתם מחליטים מה המנהל עושה, ובאיגרת הבאה נראה מה הרוב בחר ואיך הסיפור ממשיך. הסיפור מבוסס על מצבים אמיתיים מהשטח, בשינוי פרטים.</p>
+    <div class="dl-story">
+      <p>ר' משה מנהל ת"ת. הוא מרגיש שהצוות שלו עובד יפה, אבל כל אחד לבד. אז הוא מחליט: <strong>במקום ישיבה פעם בחודש, ישיבת צוות קצרה בכל שבוע</strong>, אחרי הלימודים. ההודעה יוצאת בקבוצת הצוות.</p>
+      <p>למחרת ניגשים אליו שני שלוחי חינוך ותיקים, מהטובים במוסד: <em>"אנחנו מחויבים לתלמידים, אבל עוד שעה בכל שבוע, בלי שום תגמול? זה לא הוגן."</em></p>
+      <p>בחדר המורים כולם שקטים, ומחכים לראות מה יקרה.</p>
     </div>
+    <fieldset class="dl-opts">
+      <legend class="q">מה ר' משה עושה?</legend>
+      <label class="dl-o"><input type="radio" name="dl" value="א"><span><b>א</b>עומד על ההחלטה: "זה חלק מהשליחות". הישיבה מתקיימת כמתוכנן.</span></label>
+      <label class="dl-o"><input type="radio" name="dl" value="ב"><span><b>ב</b>משהה את ההחלטה, ונפגש עם כל אחד מהשניים לשיחה אישית לפני שהוא קובע.</span></label>
+      <label class="dl-o"><input type="radio" name="dl" value="ג"><span><b>ג</b>משנה את המתכונת: ישיבה קצרה יותר, פעם בשבועיים, או בתוך שעות העבודה.</span></label>
+    </fieldset>
+    <div><label class="q" for="p-gift">ולמה? משפט אחד מספיק</label>
+      <textarea id="p-gift" maxlength="600" rows="2"></textarea></div>
+    <label class="dl-me"><input type="checkbox" id="dl-name"> אפשר לצטט אותי בשמי (בלי סימון, הציטוט יופיע בעילום שם)</label>
+    <div><button type="button" class="sendnow" id="p-send">ההחלטה שלי</button></div>
+    <p class="status" id="p-status"></p>
   </section>
 
   <section class="panel" id="daka" data-track="השבוע בדקה" style="gap:10px">
@@ -283,9 +298,9 @@
   // Reactions: quiet toggles (track.js logs them)
   document.querySelectorAll("#react a").forEach(function(b){ b.addEventListener("click",function(e){ e.preventDefault();
     b.setAttribute("aria-pressed", b.getAttribute("aria-pressed")==="true"?"false":"true"); }) });
-  wire("p-send",function(){ var a=$("p-gift").value.trim();
-    if(!a){ say("p-status","כתבו את התשובה לפני השליחה."); return null; }
-    return {what:"שאלת השבוע", d:"המתנה לצוות: "+a}; },["p-status","תודה! התשובה הגיעה אלינו."]);
+  wire("p-send",function(){ var c=document.querySelector('input[name="dl"]:checked'), a=$("p-gift").value.trim();
+    if(!c){ say("p-status","בחרו מה ר' משה עושה."); return null; }
+    return {what:"דילמה ניהולית", d:"פרק 1 | בחירה: "+c.value+" | למה: "+(a||"-")+" | "+($("dl-name").checked?"בשמי":"בעילום שם")}; },["p-status","ההחלטה נקלטה. באיגרת הבאה: מה הרוב בחר, ומה קרה לר' משה."]);
   // Blessing: opens the reader's WhatsApp with the text ready; they pick the person. Logged too.
   function blessText(){ var to=$("b-to").value, t=$("b-text").value.trim();
     return "מזל טוב "+to.replace(/^הרב /,"לרב ")+"!\n"+t+"\n\n(ברכה מאיגרת \"בהרחבה\")"; }

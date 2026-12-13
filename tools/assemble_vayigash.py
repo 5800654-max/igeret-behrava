@@ -291,6 +291,19 @@ html.sheet-on{overflow:hidden}
 .card-o .ci,.card-o span{background:none !important;border:0 !important;padding:0 !important;box-shadow:none !important;min-height:0 !important;display:block}
 .card-o .ci{font-size:1.6rem;line-height:1}
 @media (max-width:600px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card-o{padding:12px;min-height:0}.card-o b{font-size:.98rem}.dk{grid-template-columns:5.2em minmax(0,1fr);gap:10px}.dk-d{font-size:1rem}}
+.dl{gap:12px}
+.dl-h{margin:0;font-size:1.35em}
+.dl-how{margin:0;color:var(--muted);font-size:.92em}
+.dl-story{border-inline-start:4px solid var(--teal);padding-inline-start:14px}
+.dl-story p{margin:.4em 0}
+.dl-opts{border:0;margin:0;padding:0;display:grid;gap:8px}
+.dl-opts legend{margin-bottom:8px}
+.dl-o{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;background:var(--surface)}
+.dl-o:has(input:checked){border-color:var(--brand);box-shadow:0 0 0 2px color-mix(in srgb,var(--brand) 25%,transparent)}
+.dl-o input,.dl-me input{width:auto;flex:none;margin-top:.3em;accent-color:var(--brand)}
+.dl-o span{display:block;background:none;border:0;padding:0;color:var(--ink)}
+.dl-o b{display:inline-block;margin-inline-end:6px;color:var(--brand)}
+.dl-me{display:flex;gap:8px;align-items:center;font-size:.9em;color:var(--muted)}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)
