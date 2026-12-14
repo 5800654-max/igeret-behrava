@@ -324,6 +324,8 @@ html.sheet-on{overflow:hidden}
 .dd-btn{display:inline-block;padding:9px 18px;border-radius:999px;background:var(--brand);color:#fff !important;text-decoration:none;font-weight:700}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .dd-btn{color:var(--bg) !important}}
 :root[data-theme="dark"] .dd-btn{color:var(--bg) !important}
+.dk-hot{background:color-mix(in srgb,var(--orange) 10%,transparent);border-radius:12px;padding:8px}
+.dk-hot p{margin:0 0 .45em}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)
