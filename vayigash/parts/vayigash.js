@@ -33,4 +33,12 @@
   document.querySelectorAll('#react a[href="#more"]').forEach(function(a){ a.addEventListener("click",function(e){ e.preventDefault(); }); });
   var row=document.getElementById("gifts-row");
   if(row){ row.textContent=""; ["🤝","📋","🧭","📸","📣","💬"].forEach(function(m,i){ var s=document.createElement("span"); s.textContent=m; s.style.animationDelay=(i*.15)+"s"; row.appendChild(s); }); }
+  // Didan Notzach feedback
+  var ds=document.getElementById("dd-send");
+  if(ds) ds.addEventListener("click",function(){
+    var r=document.querySelector('input[name="dd-r"]:checked'), u=document.getElementById("dd-ui").value.trim(), n=document.getElementById("dd-next").value.trim(), st=document.getElementById("dd-status");
+    if(!r&&!u&&!n){ st.textContent="בחרו איך היה, או כתבו כמה מילים."; return; }
+    if(window.__track) window.__track("משוב דידן נצח","איך היה: "+(r?r.value:"-")+" | ממשק: "+(u||"-")+" | תחום נוסף: "+(n||"-"));
+    this.textContent="נשלח ✓"; this.disabled=true; st.textContent="תודה! המשוב שלכם יעזור לנו לבנות את הבא.";
+  });
 })();

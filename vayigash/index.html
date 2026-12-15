@@ -531,6 +531,14 @@ html.sheet-on{overflow:hidden}
 .ys-k-h{font-weight:700;margin-bottom:4px !important}
 .ys-know ul{margin:0;padding-inline-start:1.2em;display:grid;gap:4px}
 .ys-rk{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:8px}
+.dd-fb{display:grid;gap:8px;background:color-mix(in srgb,var(--brand) 7%,transparent);border-radius:12px;padding:12px}
+.dd-fb .dd-todo-h{margin:0}
+.dd-rate{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.dd-rate label{display:flex;align-items:center;gap:6px;padding:6px 12px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;background:var(--surface)}
+.dd-rate label:has(input:checked){border-color:var(--brand)}
+.dd-rate input{width:auto;margin:0;accent-color:var(--brand)}
+.dd-rate span{background:none;border:0;padding:0;color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 </style>
 <div class="climb" aria-hidden="true"><span id="climb"></span></div>
@@ -556,12 +564,21 @@ html.sheet-on{overflow:hidden}
       <img src="/vayigash/media/didan.jpg" alt="חוגגים בשטורעם מיוחד בדידן נצח - ה' טבת, 40 שנה" loading="lazy" width="800" height="1132">
       <div>
         <p>בה' טבת תשמ"ז, לפני 40 שנה בדיוק, ניצחו הספרים. הספרייה של הרבי הריי"צ נשארה בבית חיינו, ומאז היום הזה הוא יום של שמחה, של ספרים ושל לימוד.</p>
-        <p><strong>תלמידי הרשת חוגגים יחד, ב"שטורעם" מיוחד, ומשתתפים בצורה פעילה במשדר מרתק.</strong> התוכנית מתאימה לכנס מרכזי במוסד או להתוועדות כיתתית.</p>
-        <p class="dd-todo-h">הקבצים כבר אצלכם. נשארו רק שני דברים:</p>
-        <ol class="dd-todo">
-          <li>להפעיל את המצגת</li>
-          <li>להדפיס מראש את נספח היצירה, עותק לכל תלמיד</li>
-        </ol>
+        <p><strong>היום חגגו תלמידי הרשת יחד, ב"שטורעם" מיוחד, והשתתפו בצורה פעילה במשדר מרתק.</strong> עוד לא הספקתם? התוכנית מתאימה גם להתוועדות כיתתית בימים הקרובים.</p>
+        <div class="dd-fb" id="dd-fb">
+          <p class="dd-todo-h">יום הלימודים כבר מאחורינו. איך היה אצלכם?</p>
+          <fieldset class="dd-rate"><legend class="sr">איך עבר היום</legend>
+            <label><input type="radio" name="dd-r" value="מצוין"><span>🌟 מצוין</span></label>
+            <label><input type="radio" name="dd-r" value="טוב"><span>👍 טוב</span></label>
+            <label><input type="radio" name="dd-r" value="צריך שיפור"><span>🛠️ צריך שיפור</span></label>
+          </fieldset>
+          <label class="q" for="dd-ui">איך היה להפעיל את המצגת ואת המשדר? מה עבד, ומה היה קשה?</label>
+          <textarea id="dd-ui" rows="2" maxlength="600"></textarea>
+          <label class="q" for="dd-next">רוצים משהו דומה גם בתחום נוסף? באיזה?</label>
+          <textarea id="dd-next" rows="2" maxlength="400"></textarea>
+          <div><button type="button" class="sendnow" id="dd-send">שליחת משוב</button></div>
+          <p class="status" id="dd-status"></p>
+        </div>
       </div>
     </div>
     <div class="dd-campus">
@@ -1325,6 +1342,14 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
   document.querySelectorAll('#react a[href="#more"]').forEach(function(a){ a.addEventListener("click",function(e){ e.preventDefault(); }); });
   var row=document.getElementById("gifts-row");
   if(row){ row.textContent=""; ["🤝","📋","🧭","📸","📣","💬"].forEach(function(m,i){ var s=document.createElement("span"); s.textContent=m; s.style.animationDelay=(i*.15)+"s"; row.appendChild(s); }); }
+  // Didan Notzach feedback
+  var ds=document.getElementById("dd-send");
+  if(ds) ds.addEventListener("click",function(){
+    var r=document.querySelector('input[name="dd-r"]:checked'), u=document.getElementById("dd-ui").value.trim(), n=document.getElementById("dd-next").value.trim(), st=document.getElementById("dd-status");
+    if(!r&&!u&&!n){ st.textContent="בחרו איך היה, או כתבו כמה מילים."; return; }
+    if(window.__track) window.__track("משוב דידן נצח","איך היה: "+(r?r.value:"-")+" | ממשק: "+(u||"-")+" | תחום נוסף: "+(n||"-"));
+    this.textContent="נשלח ✓"; this.disabled=true; st.textContent="תודה! המשוב שלכם יעזור לנו לבנות את הבא.";
+  });
 })();
 
 /* WhatsApp buttons: on a computer go straight to WhatsApp Web (no "open the app?" page),

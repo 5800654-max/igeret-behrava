@@ -334,6 +334,14 @@ html.sheet-on{overflow:hidden}
 .ys-k-h{font-weight:700;margin-bottom:4px !important}
 .ys-know ul{margin:0;padding-inline-start:1.2em;display:grid;gap:4px}
 .ys-rk{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:8px}
+.dd-fb{display:grid;gap:8px;background:color-mix(in srgb,var(--brand) 7%,transparent);border-radius:12px;padding:12px}
+.dd-fb .dd-todo-h{margin:0}
+.dd-rate{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.dd-rate label{display:flex;align-items:center;gap:6px;padding:6px 12px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;background:var(--surface)}
+.dd-rate label:has(input:checked){border-color:var(--brand)}
+.dd-rate input{width:auto;margin:0;accent-color:var(--brand)}
+.dd-rate span{background:none;border:0;padding:0;color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)
