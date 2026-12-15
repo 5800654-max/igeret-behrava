@@ -333,6 +333,7 @@ html.sheet-on{overflow:hidden}
 .ys-know{background:color-mix(in srgb,var(--teal) 9%,transparent);border-radius:12px;padding:10px 14px}
 .ys-k-h{font-weight:700;margin-bottom:4px !important}
 .ys-know ul{margin:0;padding-inline-start:1.2em;display:grid;gap:4px}
+.ys-rk{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:8px}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)
