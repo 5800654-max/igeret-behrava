@@ -326,6 +326,13 @@ html.sheet-on{overflow:hidden}
 :root[data-theme="dark"] .dd-btn{color:var(--bg) !important}
 .dk-hot{background:color-mix(in srgb,var(--orange) 10%,transparent);border-radius:12px;padding:8px}
 .dk-hot p{margin:0 0 .45em}
+.ys{gap:10px;border:2px solid var(--teal)}
+.ys p{margin:0}
+.ys-h{margin:0;font-size:1.45em}
+.ys-go{font-weight:700;font-size:1.08em;color:var(--brand)}
+.ys-know{background:color-mix(in srgb,var(--teal) 9%,transparent);border-radius:12px;padding:10px 14px}
+.ys-k-h{font-weight:700;margin-bottom:4px !important}
+.ys-know ul{margin:0;padding-inline-start:1.2em;display:grid;gap:4px}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)
