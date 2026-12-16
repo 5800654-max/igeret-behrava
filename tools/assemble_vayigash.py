@@ -344,6 +344,7 @@ html.sheet-on{overflow:hidden}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .ys-ops{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .ys-ops li{padding:6px 12px;border-radius:999px;border:1.5px solid var(--teal);background:var(--surface)}
+#p-gift{min-height:170px;line-height:1.6}@media(min-width:700px){#p-gift{min-height:220px}}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)

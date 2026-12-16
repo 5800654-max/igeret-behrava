@@ -42,3 +42,4 @@
     this.textContent="נשלח ✓"; this.disabled=true; st.textContent="תודה! המשוב שלכם יעזור לנו לבנות את הבא.";
   });
 })();
+(function(){var t=document.getElementById("p-gift");if(!t)return;t.addEventListener("input",function(){t.style.height="auto";t.style.height=Math.min(t.scrollHeight+2,440)+"px";});})();
