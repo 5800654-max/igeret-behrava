@@ -370,6 +370,8 @@ html.sheet-on{overflow:hidden}
 .ba ul{margin:0;padding-inline-start:22px;display:grid;gap:3px}
 .ba-done{margin:10px 0 0;padding:8px 12px;border-radius:10px;border:1.5px solid var(--teal);background:var(--surface)}
 .dl-opts:not(.dl-yn) .dl-o span{display:block}
+.dl-opts:not(.dl-yn) .dl-o b{display:inline;margin:0}
+.dl-recap{padding:8px 12px;border-radius:10px;background:var(--bg);border-inline-start:3px solid var(--teal)}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)
