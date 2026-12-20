@@ -373,7 +373,7 @@ html.sheet-on{overflow:hidden}
 .ak-mine{display:grid;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
 .ak-names{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:6px}
 .ak-n{font:inherit;font-size:.92rem;text-align:start;display:grid;gap:0;padding:8px 10px;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
-.ak-n b{font-weight:700}.ak-n i{font-style:normal;font-size:.82rem;font-weight:700;color:#c2185b}.ak-n i:empty{display:none}.ak-n span{font-size:.85rem;color:var(--muted)}
+.ak-sep{grid-column:1/-1;margin:8px 0 0;font-weight:800;color:var(--brand)}.ak-n b{font-weight:700}.ak-n i{font-style:normal;font-size:.82rem;font-weight:700;color:#c2185b}.ak-n i:empty{display:none}.ak-n span{font-size:.85rem;color:var(--muted)}
 .ak-n.on{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand) inset}
 .ak-show{grid-column:1/-1;display:grid;gap:6px;padding:12px 14px;border-radius:14px;border:2px solid #ffcf6b;background:var(--surface)}
 .ak-show h3{margin:0}
