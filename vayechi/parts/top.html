@@ -44,12 +44,23 @@
     <p>כזה הוא המנהל. הוא לא מחפש צוות של העתקים, אלא רואה בכל שליח חינוך את הכוח שלו, ומברך אותו בדיוק שם. ובשבת הקרובה מסיימים את ספר בראשית, ואומרים יחד: <strong>חזק חזק ונתחזק.</strong> כל אחד מתחזק, וכולנו יחד.</p>
   </section>
 
-  <section class="panel ak" id="brachti" hidden data-track="ברכה אישית">
-    <p class="eyebrow" style="margin:0">"אִישׁ אֲשֶׁר כְּבִרְכָתוֹ" · ברכה אישית</p>
-    <h2 class="ak-h" id="ak-h"></h2>
-    <p class="ak-c" id="ak-c"></p>
-    <p class="ak-t" id="ak-t"></p>
-    <p class="muted kn" style="margin:0">השבוע, כמו יעקב, כתבנו לכל מנהל ברכה משלו.</p>
+  <section class="panel ak" id="brachti" data-track="ברכה אישית">
+    <p class="eyebrow" style="margin:0">"אִישׁ אֲשֶׁר כְּבִרְכָתוֹ" · לכל מנהל ברכה משלו</p>
+    <div class="ak-mine" id="ak-mine" hidden>
+      <h2 class="ak-h" id="ak-h"></h2>
+      <p class="ak-c" id="ak-c"></p>
+      <p class="ak-t" id="ak-t"></p>
+      <button type="button" class="ak-like" data-k="" id="ak-like-mine" aria-pressed="false">🤍 אהבתי</button>
+    </div>
+    <h2 class="ak-h" id="ak-all-h">השבוע, כמו יעקב, כתבנו לכל מנהל ברכה משלו</h2>
+    <p style="margin:0">לחצו על שם, וקראו את הברכה. אהבתם? סמנו ❤️</p>
+    <div class="ak-names" id="ak-names" role="list"></div>
+    <div class="ak-show" id="ak-show" hidden aria-live="polite">
+      <h3 class="ak-h" id="ak-sh-h"></h3>
+      <p class="ak-c" id="ak-sh-c"></p>
+      <p class="ak-t" id="ak-sh-t"></p>
+      <button type="button" class="ak-like" data-k="" id="ak-like-show" aria-pressed="false">🤍 אהבתי</button>
+    </div>
   </section>
 
   <section class="panel heard" id="heard" data-track="שמענו אתכם">
