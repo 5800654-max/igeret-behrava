@@ -370,6 +370,8 @@ html.sheet-on{overflow:hidden}
 .tt,.nl{gap:10px}.tt-h{margin:0}.tt-l{margin:0;padding-inline-start:22px;display:grid;gap:3px}
 .tt-cta{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:8px}.tt-cta p{margin:0}
 .nl-img{width:100%;height:auto;border-radius:14px;display:block}
+.ak{gap:8px;border:2px solid #ffcf6b;background:linear-gradient(160deg,#fff8e6,var(--surface) 60%)}.ak-h{margin:0;color:var(--brand)}.ak-c{margin:0;font-weight:700;color:#8a5a00}.ak-t{margin:0;font-size:1.08rem;line-height:1.75}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ak{background:linear-gradient(160deg,#2b2440,var(--surface) 60%)}:root:not([data-theme="light"]) .ak-c{color:#ffcf6b}}
 .ask-all{gap:8px;border-right:4px solid var(--teal)}
 .ba{display:grid;gap:4px}
 .ba-h{margin:8px 0 0;font-weight:800;color:var(--brand)}
