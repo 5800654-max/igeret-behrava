@@ -364,6 +364,9 @@ html.sheet-on{overflow:hidden}
 @media(max-width:420px){.mf-row{grid-template-columns:1fr}}
 .mf-row select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;width:100%}
 .mf-row input{min-height:44px}
+.mf-tm{margin-top:6px!important}
+.hg{gap:10px}.hg-h{margin:0}.hg-v{width:100%;max-width:320px;height:auto;aspect-ratio:9/16;border-radius:14px;background:#000;display:block;margin:0 auto}
+.hg-acts{display:flex;flex-wrap:wrap;gap:8px}.hg-acts a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
 .ask-all{gap:8px;border-right:4px solid var(--teal)}
 .ba{display:grid;gap:4px}
 .ba-h{margin:8px 0 0;font-weight:800;color:var(--brand)}

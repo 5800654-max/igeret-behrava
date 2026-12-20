@@ -62,6 +62,7 @@ try{var me=JSON.parse(localStorage.getItem("igeret-me")||"{}"),inst=(me.i||"").r
     var w=way(), t=$("mf-time").value, n=$("mf-n").value, st=$("mf-status");
     if(!w){ st.textContent="בחרו איך אתם מגיעים."; return; }
     if(w!=="רכב"&&!t){ st.textContent="כתבו באיזו שעה תגיעו לתחנה, כדי שנדע מתי לאסוף."; $("mf-time").focus(); return; }
+    if(w!=="רכב"&&t>"13:45"){ st.textContent="האיסוף האחרון יוצא מהתחנה ב-13:45. בחרו שעה עד 13:45 (מומלץ עד 13:30)."; $("mf-time").focus(); return; }
     var d=w==="רכב"? "ברכב, ישירות" : "רכבת + איסוף | שעת הגעה לתחנה: "+t+" | אנשים: "+n;
     if(window.__track) window.__track("מפגש ארצי: הגעה", d);
     btn.textContent="נשמר ✓"; btn.disabled=true;
