@@ -570,7 +570,7 @@ html.sheet-on{overflow:hidden}
 .ak-mine{display:grid;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
 .ak-names{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:6px}
 .ak-n{font:inherit;font-size:.92rem;text-align:start;display:grid;gap:0;padding:8px 10px;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
-.ak-n b{font-weight:700}.ak-n span{font-size:.85rem;color:var(--muted)}
+.ak-n b{font-weight:700}.ak-n i{font-style:normal;font-size:.82rem;font-weight:700;color:#c2185b}.ak-n i:empty{display:none}.ak-n span{font-size:.85rem;color:var(--muted)}
 .ak-n.on{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand) inset}
 .ak-show{grid-column:1/-1;display:grid;gap:6px;padding:12px 14px;border-radius:14px;border:2px solid #ffcf6b;background:var(--surface)}
 .ak-show h3{margin:0}
@@ -1521,12 +1521,17 @@ try{var me=JSON.parse(localStorage.getItem("igeret-me")||"{}"),inst=(me.i||"").r
   var box=document.getElementById("brachti"); if(!box) return;
   var $=function(id){return document.getElementById(id)};
   var T=function(w,d){ if(window.__track) window.__track(w,d||""); };
+  var LIKES_URL=""; // the like-counter web app (tools/likes-apps-script.gs), …/exec
+  var C={}, base={};
   var liked={}; try{ liked=JSON.parse(localStorage.getItem("igeret-ak-likes")||"{}")||{}; }catch(e){}
   function who(k){ return P[k]+" · "+CITY[k]; }
-  function paintLike(btn,k){ btn.dataset.k=k; var on=!!liked[k]; btn.setAttribute("aria-pressed",on?"true":"false"); btn.textContent=on?"❤️ אהבת את הברכה":"🤍 אהבתי"; }
+  function cnt(k){ return C[who(k)]||0; }
+  function paintLike(btn,k){ btn.dataset.k=k; var on=!!liked[k], n=cnt(k); btn.setAttribute("aria-pressed",on?"true":"false"); btn.textContent=(on?"❤️ אהבת את הברכה":"🤍 אהבתי")+(n?" · "+n:""); }
+  function paintChips(){ [].forEach.call(document.querySelectorAll(".ak-n"),function(b){ var n=cnt(b.dataset.k), s=b.querySelector("i"); if(!s){ s=document.createElement("i"); b.appendChild(s); } s.textContent=n?"❤️ "+n:""; }); }
   [$("ak-like-mine"),$("ak-like-show")].forEach(function(btn){ btn.addEventListener("click",function(){
     var k=btn.dataset.k; if(!k) return;
-    if(liked[k]){ delete liked[k]; T("ביטל לייק לברכה",who(k)); } else { liked[k]=1; T("לייק לברכה",who(k)); }
+    if(liked[k]){ delete liked[k]; T("ביטל לייק לברכה",who(k)); C[who(k)]=Math.max(0,cnt(k)-1); } else { liked[k]=1; T("לייק לברכה",who(k)); C[who(k)]=cnt(k)+1; }
+    paintChips();
     try{ localStorage.setItem("igeret-ak-likes",JSON.stringify(liked)); }catch(e){}
     paintLike($("ak-like-mine"),$("ak-like-mine").dataset.k||""); paintLike($("ak-like-show"),$("ak-like-show").dataset.k||"");
     if(!$("ak-like-mine").dataset.k) $("ak-like-mine").textContent="🤍 אהבתי";
@@ -1562,6 +1567,10 @@ try{var me=JSON.parse(localStorage.getItem("igeret-me")||"{}"),inst=(me.i||"").r
     $("ak-mine").hidden=false; $("ak-all-h").textContent="ולכל מנהל, ברכה משלו";
     T("ראה ברכה אישית",CITY[k]);
   }
+  if(LIKES_URL) fetch(LIKES_URL).then(function(r){return r.json()}).then(function(d){
+    C=d||{}; // the server already counts this reader's own like once it reached the sheet
+    paintChips(); ["ak-like-mine","ak-like-show"].forEach(function(id){ var b=$(id); if(b.dataset.k) paintLike(b,b.dataset.k); });
+  }).catch(function(){});
   mine(); document.addEventListener("DOMContentLoaded",mine); addEventListener("igme",mine);
 })();
 
