@@ -345,6 +345,7 @@ html.sheet-on{overflow:hidden}
 .ys-ops{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .ys-ops li{padding:6px 12px;border-radius:999px;border:1.5px solid var(--teal);background:var(--surface)}
 #p-gift{min-height:170px;line-height:1.6}@media(min-width:700px){#p-gift{min-height:220px}}
+.kn-box{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:8px}.kn-box select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 10px;width:100%}.kn-acts{display:flex;flex-wrap:wrap;gap:8px}.kn-acts a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}.kn-off{opacity:.45;cursor:not-allowed}
 .pending{background:#fff2b3;color:#5a4500;border:2px dashed #b9861f;border-radius:10px;padding:8px 12px;font-weight:700}
 """
 body = body.replace("__LOGO__", logo)
