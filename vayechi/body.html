@@ -1,0 +1,882 @@
+<div class="climb" aria-hidden="true"><span id="climb"></span></div>
+<div class="bgl" id="bgl" aria-hidden="true"></div>
+<div class="wrap" dir="rtl" lang="he">
+
+  <section class="hero" data-track="פתיחה">
+    <div class="rings" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <span class="bh">ב"ה</span>
+    <img class="logo" alt="רשת חינוך חב&quot;ד" src="__LOGO__">
+    <span class="dept">האגף לחינוך יסודי - בנים</span>
+    <span class="word">בהרחבה</span>
+    <p class="sub">איגרת למנהל - פרשת ויחי<br><span style="font-weight:500;font-size:.95rem;color:#d9d1f2">י"א טבת ה'תשפ"ז</span></p>
+    <p class="greet" id="greet" hidden></p>
+    <h1>אִישׁ <em>כְּבִרְכָתוֹ</em></h1>
+    <p class="rtime" id="rtime">🤝 גרסה קצרה: כ-<b id="rmin">3</b> דקות. ובסוף, כרטיסים למי שרוצה עוד.</p>
+  </section>
+
+  <section class="panel mf" id="mifgash" data-track="מפגש ארצי">
+    <p class="mf-eye">יום חמישי · י"ד טבת (24.12) · 14:00</p>
+    <h2 class="mf-h">מפגש המנהלים הארצי ✈️</h2>
+    <p class="mf-where">📍 <strong>בשדה התעופה בחיפה</strong>, בתוכנית ייחודית.</p>
+    <div class="mf-train">
+      <p class="mf-th">🚆 מגיעים ברכבת? אנחנו אוספים אתכם</p>
+      <p>כדי לחסוך לכם זמן, מציעים להגיע ברכבת. <strong>אנחנו נדאג לאסוף אתכם מתחנת חיפה מרכז המפרץ (לב המפרץ)</strong> ולהביא אתכם ישר למפגש. כל מה שצריך: לכתוב באיזו שעה אתם מגיעים לתחנה.</p>
+    </div>
+    <div class="mf-form" id="mf-form">
+      <fieldset class="mf-way"><legend class="q">איך אתם מגיעים?</legend>
+        <label><input type="radio" name="mf-way" value="רכבת + איסוף"><span>🚆 ברכבת, אשמח לאיסוף</span></label>
+        <label><input type="radio" name="mf-way" value="רכב"><span>🚗 ברכב, אגיע ישירות</span></label>
+      </fieldset>
+      <div class="mf-row" id="mf-train-row">
+        <div><label class="q" for="mf-time">באיזו שעה תגיעו לתחנה?</label><input id="mf-time" type="time" min="11:00" max="14:00" step="300"></div>
+        <div><label class="q" for="mf-n">כמה אתם?</label><select id="mf-n"><option value="1">רק אני</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></div>
+      </div>
+      <div><button type="button" class="sendnow" id="mf-send">שמרו לי מקום בהסעה</button></div>
+      <p class="status" id="mf-status" role="status"></p>
+    </div>
+  </section>
+
+  <section id="vayechi" data-track="פרשת השבוע">
+    <span class="tag"><b>"שרי אלפים"</b><span><i>הרחבה</i> בהנהגה</span></span>
+    <p class="verse">"וַיְבָרֶךְ אוֹתָם, אִישׁ אֲשֶׁר כְּבִרְכָתוֹ בֵּרַךְ אֹתָם"<small>בראשית מט, כח</small></p>
+    <p>יעקב לא בירך את כל השבטים באותה ברכה. <strong>לכל בן, ברכה משלו</strong>: לפי הכוח המיוחד שלו, לפי מה שרק הוא יכול להביא.</p>
+    <p>כזה הוא המנהל. הוא לא מחפש צוות של העתקים, אלא רואה בכל שליח חינוך את הכוח שלו, ומברך אותו בדיוק שם. ובשבת הקרובה מסיימים את ספר בראשית, ואומרים יחד: <strong>חזק חזק ונתחזק.</strong> כל אחד מתחזק, וכולנו יחד.</p>
+  </section>
+
+  <section class="panel heard" id="heard" data-track="שמענו אתכם">
+    <p class="eyebrow" style="margin:0">שמענו אתכם · קראנו כל מילה</p>
+    <h2 style="margin:0">מה כתבתם לנו באיגרת האחרונה</h2>
+    <details class="mini-fold surprise" data-unit="תשובות" open>
+      <summary>🧭 הדילמה: מוציאים את מנחם מהכיתה?</summary>
+      <p class="wb"><strong>כולכם עניתם: לא.</strong> אבל הנימוקים היו שונים מאוד, וכל אחד מהם מלמד משהו.</p>
+      <p class="wb">"השליח הגיע לקצה, זה מובן. להבנתי הוא לא מכיר לעומק את הילד." ו"השליח זקוק לחזון חינוכי בהקשר לילד" <span class="muted">(הרב ערן דישון, עתלית - חוף הכרמל)</span></p>
+      <p class="wb">"נראה שהמלמד לא ירד לנפש הילד. אפילו לא ניסה. קודם כל צריך את זה." <span class="muted">(הרב מנחם מענדל דונין, מגדל העמק)</span></p>
+      <p class="wb">"הילד שייך לכיתה כל עוד עומד בכללים" <span class="muted">(הרב עמרי בן עקיבא, טבריה)</span></p>
+      <p class="wb">"כן או לא אינן אופציות במקרה הזה. התשובה היחידה היא 'תלוי'." <span class="muted">(בעילום שם)</span></p>
+      <p class="wb">"הוצאה מהכיתה לתקופה משמעותה- הכיתה אינה משפחה" <span class="muted">(בעילום שם)</span></p>
+      <p class="wb">"ננסה ככל שניתן לתת מענה במרחב הכיתתי, כדי לא להעצים את 'החריגות' של מנחם. מצד שני, נחוץ מאוד לתת כלים ומחמאות לשליח החינוך" <span class="muted">(בעילום שם)</span></p>
+      <p class="wb">"הוא מבחינתו יקבל את זה כפרס כי הרי זה מה שהוא רוצה לא להיות בכיתה" <span class="muted">(בעילום שם)</span></p>
+      <p class="wb">"המחנך צריך אוזן קשבת לקושי וההתמודדות שלו" <span class="muted">(בעילום שם)</span></p>
+      <p class="wb">"שליח החינוך יבין שהוא לא נדרש לפרפקט אלא לעשות את שלו בתהליך" <span class="muted">(בעילום שם)</span></p>
+      <p class="wb">"מה התהליכים שקדמו להוצאת הילד מהכיתה? חסר פה הרבה רקע" <span class="muted">(בעילום שם)</span></p>
+      <p class="wb"><strong>והקול השונה:</strong> "בטווח המיידי, בשעה ששליח החינוך זקוק לגב וגיבוי - צריך להוציא את התלמיד מהכיתה... לטווח הרחוק: זה הזמן של המנהל לנהל שיח יסודי ומחזק עם המחנך" <span class="muted">(בעילום שם)</span></p>
+    </details>
+    <details class="mini-fold surprise" data-unit="משובים">
+      <summary>📖 דידן נצח: איך היה אצלכם</summary>
+      <p class="wb">"היה מצוין. זה הופעל בכיתות. קיבלנו תגובות מצויינות" <span class="muted">(הרב מנחם מענדל דונין, מגדל העמק)</span></p>
+      <p class="wb">"המשדר היה ממש מצויין, ברוב הכיתות" <span class="muted">(הרב ראובן זאיאנץ, חריש)</span></p>
+      <p class="wb">"יעיל ופשוט להפעלה... תוכן מעולה ומותאם" <span class="muted">(הרב אביב נאון, אשדוד)</span></p>
+      <p class="wb">"הקרנו בכיתות מאוד מותאם גיל" <span class="muted">(הרב ערן דישון, עתלית - חוף הכרמל)</span></p>
+      <p class="wb">ו"מצוין" גם מהרב אושרי בוגלר (נתיבות), הרב מנחם מענדל כהן (נוף הגליל) והרב יוסף יצחק עמוס (גני איילון).</p>
+      <p class="wb"><strong>ומה ביקשתם לשפר?</strong> תוכנית יומית מסודרת, וגרסה מעמיקה יותר לתלמידים הבוגרים. רשמנו, ונבנה את זה לפעם הבאה. ומי שביקש עוד בסגנון הזה: "בתאריכים חסידיים", זה בדיוק הכיוון.</p>
+    </details>
+    <details class="mini-fold surprise" data-unit="ברכות">
+      <summary>🤝 דיבוק חברים: מי בירך את מי</summary>
+      <p class="wb"><strong>לרב יוסף יצחק ונקרט, על סמל המוסד ברעננה,</strong> בירכו הרב ראובן זאיאנץ, הרב שלום זלמנוביץ והרב יהושע שמעוני: "לפום צערא אגרא! ומן המיצר אל המרחב" <span class="muted">(הרב יהושע שמעוני)</span></p>
+      <p class="wb"><strong>לרב פנחס מנדלזון</strong> בירכו הרב אמיר הרץ, הרב יהושע שמעוני והרב אלון סמולר: "הצלחה מופלגה בשליחות, מתוך התקשרות בריאות ועשירות!" <span class="muted">(הרב אלון סמולר)</span></p>
+      <p class="wb"><strong>לרב שלום זלמנוביץ</strong> בירכו הרב אמיר הרץ והרב יהושע שמעוני: "שיהיה מתוך הרחבת הדעת והרחבה כפשוטה" <span class="muted">(הרב אמיר הרץ)</span></p>
+      <p class="wb"><strong>ותודה למי שהעביר לרכזים:</strong> את מבצעי יו"ד שבט ואת הכשרת הרכזים העבירו מהאיגרת הרב ניר צוקרמן, הרב אמיר הרץ, הרב מנחם אדלר, הרב ערן דישון, הרב עמרי בן עקיבא, הרב מרדכי ידגר, הרב יהושע שמעוני, הרב אלון סמולר, הרב מנחם מענדל דונין והרב ראובן זאיאנץ.</p>
+      <p class="wb"><strong>ברוך הבא ליד ימין:</strong> הוד מנחם אהרן, סגן המנהל בת"ת "בני מנחם" חדרה, מקבל מעכשיו את האיגרת במקביל למנהל.</p>
+    </details>
+  </section>
+
+  <section class="panel ask-all" id="bikashtem" data-track="ומה ביקשתם">
+    <p class="eyebrow" style="margin:0">ומה ביקשתם מאיתנו?</p>
+    <h2 style="margin:0">כל הבקשות שלכם, במקום אחד</h2>
+    <p>אספנו את כל מה שביקשתם מאיתנו באיגרות האחרונות. <strong>אנחנו עובדים על זה.</strong></p>
+    <div class="ba">
+      <p class="ba-h">🧭 ליווי והדרכה</p>
+      <ul>
+        <li>ליווי מסודר למנהל חדש: מקום לשתף, להתייעץ ולקבל הכוונה</li>
+        <li>הדרכה למנהל ולצוות הניהול</li>
+        <li>ליווי לצוות, כדי שההדרכות ייושמו בשטח בכל שכבות הגיל</li>
+        <li>הדרכה מקצועית</li>
+        <li>אילו הדרכות של המחוז מתאימות למוסד שלכם</li>
+      </ul>
+      <p class="ba-h">👥 רכזים ומשפיעים</p>
+      <ul>
+        <li>לחשוב יחד על מינוי רכז חברתי-חסידי</li>
+        <li>תוכנית עבודה שנתית לרכז הקודש</li>
+        <li>משפיעים שיגיעו גם לתלמידים שעוד לא הצלחנו איתם</li>
+      </ul>
+      <p class="ba-h">📚 תוכניות ותכנים</p>
+      <ul>
+        <li>מערכי "כישורי חיים" חסידיים לשיעור שבועי קבוע, וגרסה מותאמת למתיבתא</li>
+        <li>עוד תוכניות בסגנון "דידן נצח", לתאריכים החסידיים</li>
+        <li>גרסה מעמיקה יותר לבוגרים, ותוכנית יומית מסודרת</li>
+        <li>מידע ברור על התוכניות בהלכה, בשפה ובגמרא</li>
+      </ul>
+      <p class="ba-h">🏗️ משאבים</p>
+      <ul>
+        <li>תוכנית שיווק למוסד</li>
+        <li>סעיפי תקציב לבנייה ולמרחבי למידה בחוץ</li>
+        <li>מסך גדול ואינטראקטיבי</li>
+      </ul>
+      <p class="ba-done">✅ <strong>כבר בוצע:</strong> חלון כתיבה גדול יותר בדילמה. ביקשתם, הגדלנו (תראו כאן למטה).</p>
+    </div>
+    <p class="muted kn" style="margin:0">בחלק מהבקשות כבר התחלנו. בבקשות של תקציב ומשאבים, אנחנו בודקים יחד איתכם אפשרויות. ולכל מי שביקש, נחזור באופן אישי.</p>
+  </section>
+
+  <section class="panel dl" id="dilema" data-track="דילמה ניהולית">
+    <p class="eyebrow">דילמה ניהולית · סיפור מתגלגל · פרק 2</p>
+    <h2 class="dl-h">ואם מתברר שבבית של מנחם עובר עכשיו משבר?</h2>
+    <p class="dl-how">בפרק הקודם החלטתם כולכם: מנחם נשאר בכיתה. השבוע נוסף פרט אחד לסיפור. הסיפור מבוסס על מצבים אמיתיים מהשטח, בשינוי פרטים.</p>
+    <div class="dl-story">
+      <p>ר' יוסף החליט: מנחם נשאר בכיתה, ושליח החינוך מקבל ליווי. לפני שהוא נפגש איתו, הוא מתקשר לאמא של מנחם.</p>
+      <p>השיחה קשה. האמא מספרת, בקול שקט, שהבית עובר עכשיו תקופה קשה מאוד, ושהיא לא רוצה ש"כל המוסד יֵדע". <em>"רק תהיו טובים אליו, בבקשה."</em></p>
+      <p>ר' יוסף מבין פתאום הרבה. וגם יודע ששליח החינוך, המותש, עדיין רואה מולו "ילד שהורס את השיעור".</p>
+    </div>
+    <fieldset class="dl-opts">
+      <legend class="q">מה ר' יוסף מספר לשליח החינוך?</legend>
+      <label class="dl-o"><input type="radio" name="dl" value="את הכל"><span><b>את הכל</b>, כדי שיבין את הילד</span></label>
+      <label class="dl-o"><input type="radio" name="dl" value="רק שיש קושי בבית"><span><b>רק שיש קושי בבית</b>, בלי פרטים</span></label>
+      <label class="dl-o"><input type="radio" name="dl" value="כלום"><span><b>כלום</b>. כך ביקשה האמא</span></label>
+    </fieldset>
+    <div><label class="q" for="p-gift">ולמה? מה הכי מכריע אצלך?</label>
+      <textarea id="p-gift" maxlength="1000" rows="6"></textarea></div>
+    <label class="dl-me"><input type="checkbox" id="dl-name"> אפשר לצטט אותי בשמי (בלי סימון, הציטוט יופיע בעילום שם)</label>
+    <div><button type="button" class="sendnow" id="p-send">ההחלטה שלי</button></div>
+    <p class="status" id="p-status"></p>
+  </section>
+
+  <section class="panel ys" id="yudshvat" data-track="יו״ד שבט">
+    <p class="eyebrow">יו"ד שבט · נכנסנו לשלושים הימים</p>
+    <h2 class="ys-h">הכינוס של המוסד שלכם כבר מחכה</h2>
+    <p>כינוסי "כבוד ותפארת" לכיתות ג'–ו' יתקיימו בד'–ו' בשבט, בכפר חב"ד, תחת הנושא "מלאה הארץ דעה את ה'". עד אז, אפשר כבר להכניס את התלמידים לאווירה.</p>
+    <div class="kn-box" id="kn-box">
+      <p class="kn-h">🎬 <strong>כבר עכשיו: דף הכינוס של המוסד שלכם</strong></p>
+      <p>לכל מוסד דף כינוס אישי: משמעות הכינוס, רגעים מכינוסים קודמים, הג'ינגל והצצה אל מאחורי הקלעים. פותחים על המסך המרכזי ומקרינים לתלמידים בהפסקות.</p>
+      <label for="kn-sel">בחרו את המוסד שלכם:</label>
+      <select id="kn-sel">
+        <option value="">בחרו מוסד…</option>
+        <option value="0">אופקים · אור מנחם</option>
+        <option value="1">אלעד · פאר מנחם</option>
+        <option value="2">אשדוד</option>
+        <option value="3">אשקלון · אור מנחם</option>
+        <option value="4">בית שמש · תפארת שמואל</option>
+        <option value="5">ביתר עילית · אוהלי מנחם</option>
+        <option value="6">ביתר עילית · תפארת מנחם</option>
+        <option value="7">בני ברק · בני מנחם</option>
+        <option value="8">גני איילון</option>
+        <option value="9">חדרה · בני מנחם</option>
+        <option value="10">חולון · בני מנחם</option>
+        <option value="11">חוף הכרמל · אהלי יוסף יצחק</option>
+        <option value="12">חיפה · צבאות מנחם</option>
+        <option value="13">חריש</option>
+        <option value="14">טבריה</option>
+        <option value="15">ירושלים · נער ישראל</option>
+        <option value="16">כפר חב״ד · אהלי תורה</option>
+        <option value="17">כפר חב״ד · אור שמחה</option>
+        <option value="18">כפר סבא</option>
+        <option value="19">מגדל העמק</option>
+        <option value="20">נוף הגליל</option>
+        <option value="21">נס ציונה</option>
+        <option value="22">נתיבות · בית ישראל</option>
+        <option value="23">נתניה · דברי מנחם</option>
+        <option value="24">עמנואל · אור מנחם</option>
+        <option value="25">עפולה</option>
+        <option value="26">ערד · אור מנחם</option>
+        <option value="27">צפת · אור מנחם</option>
+        <option value="28">קרית גת · אהלי מנחם</option>
+        <option value="29">קרית מלאכי</option>
+        <option value="30">קרית מלאכי · בני מנחם</option>
+        <option value="31">רחובות · לוי יצחק</option>
+        <option value="32">רעננה</option>
+        <option value="33">תל אביב · אהלי מנחם</option>
+        <option value="34">תל ציון · תורת מנחם</option>
+      </select>
+      <div class="kn-acts">
+        <a id="kn-open" class="dd-btn kn-off" href="#" target="_blank" rel="noopener" aria-disabled="true">לפתוח את דף הכינוס ←</a>
+        <a id="kn-wa" class="cpbtn kn-off" href="#" target="_blank" rel="noopener" aria-disabled="true">📲 לשלוח לצוות בוואטסאפ</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="daka" data-track="השבוע בדקה" style="gap:10px">
+    <p class="eyebrow" style="margin:0">השבוע בדקה · מה לפנינו</p>
+    <div class="dk dk-hot"><span class="dk-d">י"ב טבת<small>מחר, יום שלישי</small></span><div><p><strong>המפגש הראשון של הכשרת הרכזים</strong>, בקמפוס שלוחי החינוך בשאנן. <strong>בשנת הלימודים הבאה לא יאושר מינוי רכז שלא עבר הכשרה ייעודית.</strong> ודאו שהרכז יודע, ושיש עבורו מילוי מקום.</p>
+      <p><a class="cpbtn" href="https://wa.me/?text=%D7%9C%D7%A8%D7%9B%D7%96%20%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9A%20%D7%94%D7%97%D7%91%D7%A8%D7%AA%D7%99-%D7%97%D7%A1%D7%99%D7%93%D7%99%2C%20%D7%A9%D7%9C%D7%95%D7%9D%20%D7%95%D7%91%D7%A8%D7%9B%D7%94%21%0A%D7%9E%D7%97%D7%A8%2C%20%D7%99%D7%95%D7%9D%20%D7%A9%D7%9C%D7%99%D7%A9%D7%99%2C%20%D7%99%22%D7%91%20%D7%98%D7%91%D7%AA%20%2822.12%29%2C%20%D7%99%D7%99%D7%A2%D7%A8%D7%9A%20%D7%94%D7%9E%D7%A4%D7%92%D7%A9%20%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%9F%20%D7%A9%D7%9C%20%D7%94%D7%9B%D7%A9%D7%A8%D7%AA%20%D7%94%D7%A8%D7%9B%D7%96%D7%99%D7%9D%2C%20%D7%91%D7%A7%D7%9E%D7%A4%D7%95%D7%A1%20%D7%A9%D7%9C%D7%95%D7%97%D7%99%20%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9A%20%D7%91%D7%A9%D7%90%D7%A0%D7%9F.%0A%0A%D7%97%D7%A9%D7%95%D7%91%20%D7%9C%D7%93%D7%A2%D7%AA%3A%20%D7%91%D7%A9%D7%A0%D7%AA%20%D7%94%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D%20%D7%94%D7%91%D7%90%D7%94%20%D7%9C%D7%90%20%D7%99%D7%90%D7%95%D7%A9%D7%A8%20%D7%9E%D7%99%D7%A0%D7%95%D7%99%20%D7%A8%D7%9B%D7%96%20%D7%A9%D7%9C%D7%90%20%D7%A2%D7%91%D7%A8%20%D7%94%D7%9B%D7%A9%D7%A8%D7%94%20%D7%99%D7%99%D7%A2%D7%95%D7%93%D7%99%D7%AA.%0A%D7%93%D7%90%D7%92%D7%A0%D7%95%20%D7%9C%D7%9A%20%D7%9C%D7%9E%D7%99%D7%9C%D7%95%D7%99%20%D7%9E%D7%A7%D7%95%D7%9D%2C%20%D7%95%D7%A9%D7%A2%D7%95%D7%AA%20%D7%94%D7%94%D7%99%D7%A2%D7%93%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%D7%9A%20%D7%9E%D7%A1%D7%95%D7%9E%D7%A0%D7%95%D7%AA%20%D7%9B%D7%94%D7%A9%D7%AA%D7%9C%D7%9E%D7%95%D7%AA%20%D7%91%D7%AA%D7%A9%D7%9C%D7%95%D7%9D.%0A%0A%D7%91%D7%94%D7%A6%D7%9C%D7%97%D7%94%20%D7%A8%D7%91%D7%94%21" target="_blank" rel="noopener" data-link="הכשרת רכזים: העביר לרכז (וואטסאפ)">📲 להעביר לרכז בוואטסאפ</a></p></div></div>
+    <div class="dk dk-hot"><span class="dk-d">י"ד טבת<small>יום חמישי</small></span><p><strong>מפגש המנהלים הארצי</strong>, בשדה התעופה בחיפה. מגיעים ברכבת? כתבו שעת הגעה <a href="#mifgash">למעלה</a>, ואנחנו אוספים.</p></div>
+    <div class="dk"><span class="dk-d">ט"ז טבת<small>שבת קודש</small></span><p><strong>סיום ספר בראשית.</strong> חזק חזק ונתחזק.</p></div>
+    <div class="dk"><span class="dk-d">י"ז–כ"א טבת<small>ראשון עד חמישי</small></span><p><strong>שבוע השפה העברית.</strong> פרטים בכרטיס "מהמחוז".</p></div>
+    <div class="dk"><span class="dk-d">⏸️<small>עד להודעה</small></span><p><strong>מבחני המחוננים:</strong> כל עוד אין מתווה מסודר ומותאם עבורנו, עדיין לא פועלים בנושא. הנחיה תגיע מאיתנו.</p></div>
+  </section>
+
+  <section id="od" data-track="כרטיסים">
+    <h2 style="margin:0">רוצים עוד? בוחרים כרטיס</h2>
+    <p class="muted" style="margin:0">כל כרטיס נפתח בחלון משלו. קוראים רק את מה שמעניין.</p>
+    <div class="cards" role="list">
+      <button type="button" class="card-o" data-sheet="sh-mahoz" role="listitem"><span class="ci">🧭</span><b>מהמחוז</b><span>שבוע השפה, השתלמות מנהלים, ועוד</span></button>
+      <button type="button" class="card-o" data-sheet="sh-shetach" role="listitem"><span class="ci">📸</span><b>מהשטח</b><span>דידן נצח ברחובות, פורום גוש דן, ועוד</span></button>
+      <button type="button" class="card-o" data-sheet="sh-rishum" role="listitem"><span class="ci">📣</span><b>יד ימין וקמפיין הרישום</b><span>איש קשר נוסף, והצטרפות לקמפיין</span></button>
+      <button type="button" class="card-o" data-sheet="sh-hida" role="listitem"><span class="ci">🧩</span><b>החידה</b><span>חידת מוסדות חדשה</span></button>
+      <button type="button" class="card-o" data-sheet="sh-ask" role="listitem"><span class="ci">💬</span><b>שאלו אותנו</b><span>שאלה, רעיון או בקשה להדרכה</span></button>
+    </div>
+  </section>
+
+  <section class="sign" data-track="סיום">
+    <div class="thanks" id="thanks">
+      <p class="tk-h">💪 חזק חזק ונתחזק</p>
+      <div class="gifts-row" id="gifts-row" aria-hidden="true"></div>
+      <p id="tk-t">הזמן שאתה מקדיש לקריאה הוא מתנה גמורה למוסד שלך.</p>
+    </div>
+    <p>בברכה ובהצלחה רבה, ולהתראות ביום חמישי בחיפה,<br><strong>כל אחד כברכתו</strong></p>
+    <span class="n">האגף לחינוך יסודי - בנים</span>
+    <span class="muted">רשת אהלי יוסף יצחק ליובאוויטש בארץ הקודש</span>
+  </section>
+
+  <footer>
+    <span>איגרת "בהרחבה" יוצאת בכל שבוע לכל מנהלי תלמודי התורה ברשת</span>
+    <span><b style="color:var(--orange)">בהרחבה</b> · רשת אחת איתנה, מאוחדת ומרחיבה</span>
+  </footer>
+</div>
+
+<!-- Sheets: open from the cards -->
+<div class="sheet-bg" id="sheet-bg" hidden></div>
+<section class="sheet" id="sh-mahoz" hidden data-track="כרטיס: מהמחוז" aria-label="מהמחוז"><button type="button" class="sh-x" aria-label="סגירה">✕</button>
+  <div class="sh-in">
+    <p class="eyebrow" style="margin:0">סיננו בשבילך: מה שחשוב לדעת מהמחוז החרדי ומהמחוזות השונים</p>
+    <h3 style="margin:0">מהמחוז</h3>
+    <p style="margin:0">בכל שבוע אנחנו קוראים את <strong>"ממ"חשבה תחילה"</strong>, המידעון של המחוז החרדי, ומוציאים ממנו רק את מה שרלוונטי עבורכם, כדי לחסוך לכם זמן.</p>
+    <div class="mz"><b>שבוע השפה העברית: י"ז–כ"א טבת.</b> שבוע שלם סביב השפה. כדאי להעביר לרכז העברית כבר עכשיו, כדי שיתכנן.</div>
+    <div class="mz"><b>השתלמות מנהלים "להוביל, להשפיע, לצמוח ולהצמיח":</b> המפגש הראשון ביום ראשון, י"ז טבת, ב"אבני ראשה". למשתתפים: לא לשכוח להשלים את כרטיס המנהל.</div>
+    <div class="mz"><b>תקופת המבחנים:</b> פורסמה ערכה מסודרת לקראת תקופת המבחנים.</div>
+    <div class="mz"><b>הדרכה בעברית</b> לשלוחי חינוך מוכש"רים שמלמדים עברית.</div>
+    <div class="mz"><b>קול קורא ליוזמות</b> של מוסדות, ותחרות במתמטיקה לתלמידים.</div>
+  </div>
+</section>
+
+<section class="sheet" id="sh-shetach" hidden data-track="כרטיס: מהשטח" aria-label="מהשטח"><button type="button" class="sh-x" aria-label="סגירה">✕</button>
+  <div class="sh-in">
+    <h3 style="margin:0">מהשטח</h3>
+    <div class="mz"><b>📚 רחובות: דידן נצח עם יריד ספרים</b><p style="margin:6px 0 0">ב-40 שנה לדידן נצח, חגגו בת"ת רחובות עם יריד ספרים: ביום של ניצחון הספרים, הספרים במרכז.</p></div>
+    <div class="mz"><b>🤝 פורום מנהלי גוש דן</b><p style="margin:6px 0 0">המפגש בשבוע שעבר הצליח מאוד. ההוכחה הכי טובה: כולם נשארו עד הסוף.</p></div>
+    <div class="mz"><b>🎓 מחנכי כיתות ח': פלטפורמה חדשה</b><p style="margin:6px 0 0">עלתה לאוויר פלטפורמת "תומכי תמימים" למחנכי כיתות ח'. כדאי לוודא שהמחנכים שלכם מכירים.</p></div>
+    <p class="muted" style="margin:0">יש לכם חדשה מהמוסד? שלחו לנו, ונשמח לשתף כאן.</p>
+  </div>
+</section>
+
+<section class="sheet" id="sh-rishum" hidden data-track="כרטיס: יד ימין וקמפיין" aria-label="יד ימין וקמפיין הרישום"><button type="button" class="sh-x" aria-label="סגירה">✕</button>
+  <div class="sh-in">
+    <div class="panel" id="rishum" data-track="קמפיין רישום" style="gap:10px;background:linear-gradient(150deg,#594e93,#2a1d63);border:none;color:#fff">
+      <p style="font-family:var(--display);font-weight:900;font-size:1.3rem;color:#ff8f4f;margin:0">📣 קמפיין רישום: האגף בונה אותו איתכם</p>
+      <p style="margin:0">אגף הבנים של החינוך היסודי יוצא בקמפיין רישום, על <strong>פלטפורמה מיוחדת ומזמינה</strong>. מוסדות כבר פנו אלינו, והעבודה המשותפת התחילה. עוד לא הצטרפתם? זה הזמן, בדיוק לפני שמתחיל תכנון הרישום לשנה הבאה.</p>
+      <p style="margin:0"><strong>אנחנו מבטיחים</strong> ללוות, לתמוך ולהביא את כל המעטפת. <strong>אתם מביאים</strong> את הפרטים של המוסד, משתפים איתנו ומדייקים יחד את המסרים. ובעזרת ה', נגביר את הרישום, ובגדול.</p>
+      <div class="panel" style="gap:8px;color:var(--ink)">
+        <p class="eyebrow">פנייה לקמפיין הרישום</p>
+        <div class="formrow">
+          <div><label class="q" for="rs-inst">מוסד</label><select id="rs-inst"><option value="">בחרו מוסד…</option></select></div>
+          <div><label class="q" for="rs-name">שם הפונה</label><input id="rs-name" maxlength="60"></div>
+          <div><label class="q" for="rs-phone">טלפון</label><input id="rs-phone" inputmode="tel" maxlength="20"></div>
+        </div>
+        <div><label class="q" for="rs-note">מה חשוב לכם להדגיש? (לא חובה)</label><textarea id="rs-note" maxlength="500" rows="2" placeholder="למשל: הכיתות החדשות, תוכנית הלימוד, האווירה"></textarea></div>
+        <div><button type="button" class="sendnow" id="rs-send">אני רוצה להצטרף לקמפיין</button></div>
+        <p class="status" id="rs-status"></p>
+        <div id="rs-done" hidden style="display:grid;gap:8px">
+          <p style="margin:0;font-weight:700;color:var(--brand)">תודה רבה! אנחנו מעריכים מאוד את הרצון להגביר את הרישום ולהרחיב את המוסד.</p>
+          <p style="margin:0">הפנייה שלכם התקבלה אצלנו, ונחזור אליכם בהקדם כדי להתחיל לבנות יחד את הקמפיין.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin:8px 0 0">מי יד ימינך במוסד?</h3>
+  <div id="yad" data-track="יד ימין" style="display:grid;gap:12px">
+    <h2>מי יד ימינך במוסד?</h2>
+    <p>מנהלים רבים כבר הוסיפו איש קשר נוסף מטעם המוסד, שמקבל במקביל למנהל כל חומר וכל ידיעה חשובה. כך המוסד לא מפסיד אף הזדמנות, ואתה לא צריך להעביר הלאה כל הודעה.</p>
+    <div class="formrow">
+      <div><label class="q" for="y-inst">המוסד</label><select id="y-inst"><option value="">בחרו מוסד…</option></select></div>
+      <div><label class="q" for="y-name">שם איש הקשר</label><input id="y-name" maxlength="60"></div>
+      <div><label class="q" for="y-role">תפקיד</label><select id="y-role"><option>סגן מנהל</option><option>יד ימין / עוזר מנהל</option><option>מזכיר/ת המוסד</option><option>רכז</option><option>אחר</option></select></div>
+      <div><label class="q" for="y-phone">נייד</label><input id="y-phone" inputmode="tel" maxlength="20"></div>
+      <div><label class="q" for="y-mail">מייל</label><input id="y-mail" inputmode="email" maxlength="80"></div>
+    </div>
+    <label class="okline"><input type="checkbox" id="y-ok"> הוא יודע ומסכים לקבל הודעות מהרשת</label>
+    <div><button type="button" class="sendnow" id="y-send">הוספת איש הקשר</button></div>
+    <p class="status" id="y-status"></p>
+  </div>
+  </div>
+</section>
+
+<section class="sheet" id="sh-hida" hidden data-track="כרטיס: חידה" aria-label="החידה"><button type="button" class="sh-x" aria-label="סגירה">✕</button>
+  <div class="sh-in panel riddle" id="riddle">
+    <p class="eyebrow">חידת מוסדות הרשת · "דיבוק חברים"</p>
+    <p class="pending">⏳ ממתין: החידה החדשה (איזה מוסד, והרמזים)</p>
+    <div hidden>
+      <select id="r-who"><option value=""></option></select><textarea id="r-secret"></textarea><textarea id="r-bless"></textarea><button type="button" id="r-send"></button><p id="r-status"></p>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" id="sh-ask" hidden data-track="כרטיס: שאלו אותנו" aria-label="שאלו אותנו"><button type="button" class="sh-x" aria-label="סגירה">✕</button>
+  <div class="sh-in" id="more">
+    <h3 style="margin:0" id="ask-h">השער פתוח: תמיד אפשר לשאול</h3>
+      <div class="react" id="react">
+        <a href="#more" role="button" data-k="read" aria-pressed="false"><span class="e">✓</span>קראתי</a>
+        <a href="#more" role="button" data-k="strong" aria-pressed="false"><span class="e">💪</span>מחזק</a>
+        <a href="#more" role="button" data-k="idea" aria-pressed="false"><span class="e">💡</span>יש לי רעיון</a>
+        <a href="#more" role="button" data-k="training" aria-pressed="false"><span class="e">🎓</span>אשמח להדרכה</a>
+      </div>
+      <div><label class="q" for="ask-text">השאלה, הרעיון או הבקשה שלי</label><textarea id="ask-text" maxlength="800"></textarea></div>
+      <div><button type="button" class="sendnow" id="ask-send">שליחה</button></div>
+      <p class="status" id="ask-status"></p>
+  </div>
+</section>
+
+<script>
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var T=function(what,d){ if(window.__track) window.__track(what,d||""); };
+  ["אור מנחם צפת","ת\"ת טבריה","ת\"ת מגדל העמק","ת\"ת נוף הגליל","ת\"ת עפולה","צבאות מנחם חיפה והקריות","אהלי יוסף יצחק עתלית","בני מנחם חדרה","ת\"ת חריש","דברי מנחם נתניה","בית חינוך כפר סבא","בית חינוך רעננה","אור מנחם עמנואל","אהלי מנחם תל אביב","בני מנחם חולון","בני מנחם בני ברק","ת\"ת כפר חב\"ד","אור שמחה כפר חב\"ד","בית חינוך גני איילון","ת\"ת חב\"ד ליובאוויטש לוד","נער ישראל ירושלים","אהלי מנחם ביתר עילית","תפארת מנחם ביתר עילית","תפארת שמואל בית שמש","פאר מנחם אלעד","תורת מנחם תל ציון","ת\"ת רחובות","בית חינוך נס ציונה","בית חינוך אשדוד","ת\"ת קרית מלאכי","בני מנחם קרית מלאכי","אהלי מנחם קרית גת","אור מנחם אשקלון","בית ישראל נתיבות","אור מנחם אופקים","אור מנחם ערד"].forEach(function(i){ $("r-who").add(new Option(i,i)); $("y-inst").add(new Option(i,i)); if($("rs-inst")) $("rs-inst").add(new Option(i,i)); if(i!=="אור מנחם ערד" && $("rk-inst")) $("rk-inst").add(new Option(i,i)); });
+  function say(id,t){ var e=$(id); if(e) e.textContent=t; }
+  function wire(btn,check,ok){
+    $(btn).addEventListener("click",function(){
+      var r=check(); if(!r) return;
+      T(r.what,r.d); this.textContent="נשלח ✓"; this.disabled=true; if(ok) say(ok[0],ok[1]);
+    });
+  }
+  if($("rk-inst")){
+  // A personal thank-you to the coordinator, with the coordinator's name when we have it
+  var RAKAZIM={"אור מנחם צפת": ["ישראל נח פרידמן"], "ת\"ת טבריה": ["דוד קירשינזפט"], "ת\"ת מגדל העמק": ["שמואל קרץ", "שניאור ביטון"], "ת\"ת נוף הגליל": ["מנדי שמולביץ"], "ת\"ת עפולה": ["יוסי ברוד"], "צבאות מנחם חיפה והקריות": ["אליהו קניג", "אביחי יצחק"], "אהלי יוסף יצחק עתלית": ["אלירן שמר"], "בני מנחם חדרה": ["יוסי שחר"], "ת\"ת חריש": ["מנשה שוורץ"], "דברי מנחם נתניה": ["נחום גולדשמיד"], "בית חינוך כפר סבא": "@self", "בית חינוך רעננה": "@self", "אור מנחם עמנואל": ["דניאל קופרשמידט"], "אהלי מנחם תל אביב": ["סעדיה ליברוב"], "בני מנחם חולון": ["מנחם גלרנטר"], "בני מנחם בני ברק": ["שניאור כהנא"], "ת\"ת כפר חב\"ד": ["שרגא קפלן"], "אור שמחה כפר חב\"ד": ["אושי שאער"], "בית חינוך גני איילון": ["שלום בער כהן"], "ת\"ת חב\"ד ליובאוויטש לוד": ["מנחם קרישבסקי"], "נער ישראל ירושלים": ["עומרי כורך"], "אהלי מנחם ביתר עילית": ["שמואל מנדלזון"], "תפארת מנחם ביתר עילית": ["לוי טננבוים"], "תפארת שמואל בית שמש": ["משה אמוזיג"], "פאר מנחם אלעד": ["שניאור זלמן חביב", "יוסף מפעי"], "תורת מנחם תל ציון": "@self", "ת\"ת רחובות": ["מני שחר"], "בית חינוך נס ציונה": ["מנדי מיידניצ'יק"], "בית חינוך אשדוד": ["שניאור קאיקוב"], "ת\"ת קרית מלאכי": ["יוסף יצחק חרמץ", "יעקב יעיש"], "בני מנחם קרית מלאכי": ["מנחם מעטוף"], "אהלי מנחם קרית גת": ["צבי כץ", "דוד שטרן"], "אור מנחם אשקלון": ["יהודה גודשמיט"], "בית ישראל נתיבות": ["דודי סויסה"], "אור מנחם אופקים": "@self"};
+  Object.keys(RAKAZIM).forEach(function(k){ if(![].some.call($("rk-inst").options,function(o){return o.value===k})) $("rk-inst").add(new Option(k,k)); });
+  function rkText(){ var n=RAKAZIM[$("rk-inst").value]||[];
+    if(n==="@self") n=["שותף היקר בשבוע החסידות"];
+    var many=n.length>1;
+    var rav=function(full){ var w=full.split(" "); return w.length>1? "ר' "+w.slice(0,-1).join(" ")+" שיחי' "+w[w.length-1] : "ר' "+full+" שיחי'"; };
+    var head;
+    if(n.length&&n[0].indexOf("שותף")===0) head="ל"+n[0]+",";
+    else if(many) head="לשלוחי הרבי בחינוך\nמחנכים בלגיונו של מלך\nהרכזים החברתיים-חסידיים\n"+n.map(rav).join(" ו");
+    else head="לשליח הרבי בחינוך\nמחנך בלגיונו של מלך\nהרכז החברתי-חסידי"+(n.length?"\n"+rav(n[0]):"");
+    return head+"\nשלום וברכה!\n\n"+
+      "רציתי לומר "+(many?"לכם":"לך")+" תודה אישית על כל מה ש"+(many?"השקעתם":"השקעת")+" מאחורי הקלעים בשבוע החסידות \"אורייתא\": ההכנה, ההפקה וההפעלה. ראיתי, והערכתי.\nיישר כוח גדול, ולשנה טובה בלימוד החסידות ובדרכי החסידות!"; }
+  var rkTouched=false;
+  $("rk-text").value=rkText();
+  $("rk-text").addEventListener("input",function(){ rkTouched=true; rkHref(); });
+  $("rk-inst").addEventListener("change",function(){ if(!rkTouched) $("rk-text").value=rkText(); rkHref();
+    $("rk-self").hidden=RAKAZIM[$("rk-inst").value]!=="@self"; });
+  $("rk-think").addEventListener("click",function(){
+    T("שאלה","אשמח לחשוב יחד עם הרשת על מינוי רכז חברתי-חסידי למוסד ("+$("rk-inst").value+")");
+    this.textContent="נשלח ✓ ניצור קשר בקרוב"; this.disabled=true; });
+  function rkHref(){ $("rk-wa").href="https://wa.me/?text="+encodeURIComponent($("rk-text").value); }
+  rkHref();
+  $("rk-wa").addEventListener("click",function(){ rkHref(); T("העביר הודעה","תודה לרכז "+($("rk-inst").value||"")+" (וואטסאפ)"); });
+  $("rk-copy").addEventListener("click",function(){ var b=this, v=$("rk-text").value;
+    (navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(function(){b.textContent="הועתק ✓"},function(){$("rk-text").select();b.textContent="מסומן. אפשר להעתיק"});
+    T("העביר הודעה","תודה לרכז "+($("rk-inst").value||"")+" (העתקה)"); });
+  }
+  // Copy buttons
+  document.querySelectorAll("[data-copy]").forEach(function(b){ b.addEventListener("click",function(){
+    var src=$(b.dataset.copy), text=src.innerText;
+    (navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(function(){b.textContent="הועתק ✓"},function(){
+      var r=document.createRange();r.selectNodeContents(src);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="מסומן. אפשר להעתיק"});
+  })});
+  // Outbound links
+  document.querySelectorAll("a[data-link]").forEach(function(a){ a.addEventListener("click",function(){ T("לחץ על קישור",a.dataset.link); }) });
+  // Reactions: quiet toggles (track.js logs them)
+  document.querySelectorAll("#react a").forEach(function(b){ b.addEventListener("click",function(e){ e.preventDefault();
+    b.setAttribute("aria-pressed", b.getAttribute("aria-pressed")==="true"?"false":"true"); }) });
+  wire("p-send",function(){ var c=document.querySelector('input[name="dl"]:checked'), a=$("p-gift").value.trim();
+    if(!c){ say("p-status","בחרו תשובה."); return null; }
+    if(!a){ say("p-status","כתבו בקצרה למה. הנימוק הוא העיקר."); return null; }
+    return {what:"דילמה ניהולית", d:"פרק 2 | בחירה: "+c.value+" | למה: "+(a||"-")+" | "+($("dl-name").checked?"בשמי":"בעילום שם")}; },["p-status","ההחלטה נקלטה. באיגרת הבאה: איך התחלקו התשובות, ופרט חדש בסיפור."]);
+  // Blessing: opens the reader's WhatsApp with the text ready; they pick the person. Logged too.
+  if($("b-text")){
+  function blessText(){ var to=$("b-to").value, t=$("b-text").value.trim();
+    return "מזל טוב "+to.replace(/^הרב /,"לרב ")+"!\n"+t+"\n\n(ברכה מאיגרת \"בהרחבה\")"; }
+  function blessHref(){ $("b-wa").href="https://wa.me/?text="+encodeURIComponent(blessText()); }
+  $("b-text").addEventListener("input",blessHref); $("b-to").addEventListener("change",blessHref); blessHref();
+  $("b-wa").addEventListener("click",function(e){ var t=$("b-text").value.trim();
+    if(!t){ e.preventDefault(); say("b-status","כתבו ברכה לפני השליחה."); return; }
+    blessHref(); T("ברכה",$("b-to").value+": "+t); say("b-status","יישר כוח! הברכה בדרך."); });
+  }
+  wire("r-send",function(){ var w=$("r-who").value.trim(), s=$("r-secret").value.trim(), b=$("r-bless").value.trim();
+    if(!w||!s||!b){ say("r-status","כדי להיכנס להגרלה צריך לענות על שלוש השאלות."); return null; }
+    return {what:"תשובה לחידה", d:"מוסד: "+w+" | הסוד: "+s+" | ברכה: "+b}; },["r-status","התשובה נקלטה ונכנסה להגרלה. הפתרון יפורסם באיגרת הבאה."]);
+  wire("y-send",function(){ var n=$("y-name").value.trim(), p=$("y-phone").value.trim(), m=$("y-mail").value.trim(), i=$("y-inst").value.trim();
+    if(!i||!n||(!p&&!m)){ say("y-status","צריך למלא מוסד, שם, ולפחות נייד או מייל."); return null; }
+    if(!$("y-ok").checked){ say("y-status","סמנו שאיש הקשר יודע ומסכים לקבל הודעות."); return null; }
+    return {what:"איש קשר נוסף", d:"מוסד: "+i+" | שם: "+n+" | תפקיד: "+$("y-role").value+" | נייד: "+p+" | מייל: "+m}; },["y-status","תודה! איש הקשר נוסף, ומעכשיו הוא יקבל במקביל אליך."]);
+  if($("m-send")) wire("m-send",function(){ var c=$("m-count").value.trim(), st=$("m-status").value, h=$("m-help").value;
+    if(!c&&!st){ say("m-status-line","מלאו לפחות את מספר התלמידים או את מצב ההגשה."); return null; }
+    var d="תלמידים שזקוקים: "+(c||"-")+" | הוגש: "+(st||"-")+" | עזרה בהגשה: "+(h||"-");
+    if(h==="כן") T("אשמח להדרכה","סייעת רפואית – "+d);
+    return {what:"סייעת רפואית", d:d}; },["m-status-line","תודה! "+"קיבלנו, ונחזור אליך אם ביקשת עזרה."]);
+  wire("ask-send",function(){ var t=$("ask-text").value.trim(); if(!t){ say("ask-status","כתבו את השאלה לפני השליחה."); return null; }
+    return {what:"שאלה", d:t}; },["ask-status","השאלה נשלחה, ונחזור אליך באופן אישי."]);
+})();
+
+/* Kits: add-to-calendar and ready messages for staff, coordinator and right hand */
+(function(){
+  var T=function(w,d){ if(window.__track) window.__track(w,d||""); };
+  var D=function(y,m,d,h1,h2,title,loc,det,heb){ return {y:y,m:m,d:d,h1:h1,h2:h2,t:title,loc:loc||"",det:det||"",heb:heb||""}; };
+  var RAKAZ="השתלמות והכשרה לתפקיד רכז החינוך החברתי-חסידי";
+  var KITS={
+    chanukah:{events:[],
+      msgs:[{to:"לקבוצת הצוות",text:'צוות יקר, שלום וברכה!\nלקראת חנוכה ושבת מברכים טבת, ריכזנו לכם במקום אחד את כל מה שצריך:\n🎤 ערכות "מגבירים את האור!" לחלוקה לתלמידים\n💡 "מוסיפים אור": דפי משימות ומעקב לתלמידים\n🚪 שבת מברכים: תלית דלת ואמירת תהלים\n📚 תכנים לחנוכה לפי כיתה, ו"התניא היומי" בכיתה\n\nהכל כאן: https://igeret-behrava.vercel.app/chanukah\n\nחנוכה שמח! מוסיף והולך ואור.'},
+            {to:"לרכז החינוך החברתי-חסידי",text:'לשליח הרבי בחינוך, הרכז החברתי-חסידי, שלום וברכה!\nלקראת חנוכה ושבת מברכים טבת, כל החומרים מרוכזים בעמוד אחד: https://igeret-behrava.vercel.app/chanukah\n\nמה חשוב השבוע:\n1. לוודא שכל ערכות "מגבירים את האור!" הגיעו, ולחלק לכל הכיתות עד יום חמישי, כ"ג כסלו (3.12).\n2. להעביר למחנכים את דפי "מוסיפים אור".\n3. לחלק את תלית הדלת לשבת מברכים, ולשלוח להורים את הפרסום.\n4. לצלם רגע אחד מהחלוקה או מההדלקה במוסד, בשביל "מהשטח".\n\nתודה רבה, וחנוכה מאיר!'}]}
+  };
+  var p2=function(n){return (n<10?"0":"")+n};
+  function hm(h){ var H=Math.floor(h),M=Math.round((h-H)*60); return p2(H)+p2(M)+"00"; }
+  function ymd(e,add){ var dt=new Date(e.y,e.m-1,e.d+(add||0)); return dt.getFullYear()+p2(dt.getMonth()+1)+p2(dt.getDate()); }
+  function gcal(e){
+    var dates=e.h1==null? ymd(e)+"/"+ymd(e,1) : ymd(e)+"T"+hm(e.h1)+"/"+ymd(e)+"T"+hm(e.h2);
+    return "https://calendar.google.com/calendar/render?action=TEMPLATE&ctz=Asia/Jerusalem&text="+encodeURIComponent(ttl(e))+"&dates="+dates+
+      "&location="+encodeURIComponent(e.loc)+"&details="+encodeURIComponent((e.det?e.det+"\n":"")+'מתוך איגרת "בהרחבה" של האגף לחינוך יסודי - בנים');
+  }
+  function ics(evs){
+    var esc=function(t){return String(t).replace(/\\/g,"\\\\").replace(/\n/g,"\\n").replace(/,/g,"\\,").replace(/;/g,"\;")};
+    var L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//behrava//he","CALSCALE:GREGORIAN",
+      "BEGIN:VTIMEZONE","TZID:Asia/Jerusalem","BEGIN:STANDARD","DTSTART:19701025T020000","RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU","TZOFFSETFROM:+0300","TZOFFSETTO:+0200","TZNAME:IST","END:STANDARD",
+      "BEGIN:DAYLIGHT","DTSTART:19700327T020000","RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=FR;BYMONTHDAY=23,24,25,26,27,28,29","TZOFFSETFROM:+0200","TZOFFSETTO:+0300","TZNAME:IDT","END:DAYLIGHT","END:VTIMEZONE"];
+    evs.forEach(function(e,i){
+      L.push("BEGIN:VEVENT","UID:behrava-"+ymd(e)+"-"+i+"@igeret-behrava","DTSTAMP:20261120T000000Z");
+      if(e.h1==null){ L.push("DTSTART;VALUE=DATE:"+ymd(e),"DTEND;VALUE=DATE:"+ymd(e,1)); }
+      else { L.push("DTSTART;TZID=Asia/Jerusalem:"+ymd(e)+"T"+hm(e.h1),"DTEND;TZID=Asia/Jerusalem:"+ymd(e)+"T"+hm(e.h2)); }
+      L.push("SUMMARY:"+esc(ttl(e))); if(e.loc) L.push("LOCATION:"+esc(e.loc)); if(e.det) L.push("DESCRIPTION:"+esc(e.det));
+      L.push("END:VEVENT");
+    });
+    L.push("END:VCALENDAR"); return L.join("\r\n");
+  }
+  function fmt(e){ return (e.heb? e.heb+" ("+e.d+"."+e.m+")" : e.d+"."+e.m)+(e.loc?" · "+e.loc:""); }
+  function ttl(e){ return e.t+(e.heb?" · "+e.heb:""); }
+  document.querySelectorAll(".kit").forEach(function(box){
+    var k=KITS[box.dataset.kit]; if(!k) return;
+    var h="", groups=k.groups||(k.events.length?[{label:"ליומן",events:k.events}]:[]);
+    groups.forEach(function(g,gi){
+      h+='<div class="kitrow"><span class="kt">📅 '+g.label+'</span><button type="button" class="ghost mini" data-ics="'+gi+'">'+(g.events.length>1?"כל "+(g.events.length===3?"שלושת":g.events.length)+" המועדים":"להוסיף")+' (אייפון / אאוטלוק)</button></div>';
+      h+='<div class="glinks">'+g.events.map(function(e,i){return '<a href="'+gcal(e)+'" target="_blank" rel="noopener" data-g="'+gi+'-'+i+'">'+(k.groups?fmt({heb:e.heb,d:e.d,m:e.m}):fmt(e))+' ביומן גוגל</a>'}).join("")+'</div>';
+    });
+    if(groups.length) h+='<p class="muted kn">'+(k.groups?'בגוגל מוסיפים כל מועד בנפרד, את שלושתם. ':'')+'ביומן גוגל אפשר להוסיף מוזמנים: מורים, הרכז, יד ימין. את קובץ היומן אפשר גם להעביר להם.</p>';
+    k.msgs.forEach(function(m,i){
+      h+='<div class="kitrow"><span class="kt">✉️ '+m.to+'</span><button type="button" class="cpbtn" data-cp="'+i+'">להעתיק</button><a class="wabtn" href="https://wa.me/?text='+encodeURIComponent(m.text)+'" target="_blank" rel="noopener" data-wa="'+i+'">בוואטסאפ</a></div>';
+    });
+    box.innerHTML=h;
+    box.querySelectorAll("[data-ics]").forEach(function(ib){ ib.addEventListener("click",function(){
+      var g=groups[+ib.dataset.ics];
+      var blob=new Blob([ics(g.events)],{type:"text/calendar;charset=utf-8"}), a=document.createElement("a");
+      a.href=URL.createObjectURL(blob); a.download="behrava-"+box.dataset.kit+(groups.length>1?"-"+ib.dataset.ics:"")+".ics"; document.body.appendChild(a); a.click(); a.remove();
+      T("הוסיף ליומן", box.dataset.kit+" "+g.label+" (קובץ)"); ib.textContent="ירד ✓";
+    }); });
+    box.querySelectorAll("[data-g]").forEach(function(a){ a.addEventListener("click",function(){ T("הוסיף ליומן", box.dataset.kit+" (גוגל) "+a.textContent); }) });
+    box.querySelectorAll("[data-cp]").forEach(function(b){ b.addEventListener("click",function(){ var m=k.msgs[b.dataset.cp];
+      (navigator.clipboard?navigator.clipboard.writeText(m.text):Promise.reject()).then(function(){b.textContent="הועתק ✓"},function(){b.textContent="לא הועתק"});
+      T("העביר הודעה", box.dataset.kit+" "+m.to); }) });
+    box.querySelectorAll("[data-wa]").forEach(function(a){ a.addEventListener("click",function(){ T("העביר הודעה", box.dataset.kit+" "+k.msgs[a.dataset.wa].to+" (וואטסאפ)"); }) });
+  });
+})();
+
+/* Blessings wall: only principals who came in through their personal email link see it and post on it */
+(function(){ var started=false;
+function initWall(){
+  var $=function(id){return document.getElementById(id)};
+  var me=window.__who?window.__who():{};
+  if(!$("b-wall")) return;
+  if(started || !(me.id||me.n) || !window.__wallUrl) return; started=true;
+  var walls=document.querySelectorAll(".wall");
+  walls.forEach(function(w){ w.hidden=false; w.innerHTML='<p class="wl">💬 קיר הברכות</p><div class="wi"><p class="wb muted we">עוד אין ברכות. היו הראשונים!</p></div>'; });
+  $("b-wall").hidden=false;
+  var lb=document.querySelector('label[for="b-to"]'); if(lb) lb.textContent="כתבו ברכה: היא תופיע על קיר הברכות, ואפשר גם לשלוח אותה בווצאפ";
+  $("b-help").textContent="את קיר הברכות רואים רק מנהלי האגף.";
+  var seenB={};
+  function add(to,text,name){
+    var key=[to,String(name||"").replace(/^הרב\s+/,""),String(text||"")].join("|").replace(/\s+/g," ").replace(/[\u200e\u200f]/g,"").trim();
+    if(seenB[key]) return; seenB[key]=1;
+    walls.forEach(function(w){ if(w.dataset.to!==to) return;
+      var p=document.createElement("p"); p.className="wb"; p.textContent='"'+text+'"';
+      var s=document.createElement("span"); s.className="muted"; s.textContent=" (הרב "+String(name||"").replace(/^הרב\s+/,"")+")"; p.appendChild(s);
+      var e=w.querySelector(".we"); if(e) e.remove(); w.querySelector(".wi").appendChild(p); });
+  }
+  fetch(window.__wallUrl).then(function(r){return r.json()}).then(function(list){
+    (list||[]).forEach(function(b){ add(b.to,b.text,b.name); });
+  }).catch(function(){});
+  $("b-wall").addEventListener("click",function(){
+    var t=$("b-text").value.trim(); if(!t){ $("b-status").textContent="כתבו ברכה לפני הפרסום."; return; }
+    if(window.__track) window.__track("ברכה",$("b-to").value+": "+t);
+    add($("b-to").value,t,me.n); $("b-text").value=""; $("b-status").textContent="הברכה פורסמה על הקיר. יישר כוח!";
+  });
+}
+document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",initWall);
+})();
+
+/* Reading time, a climb bar, and a thank-you that counts the minutes */
+(function(){
+  var t0=Date.now();
+  try{
+    // Count what a reader actually reads: open text, not forms, ready messages or the folded "more" part
+    var w=0;
+    document.querySelectorAll(".wrap section p, .wrap section h1, .wrap section h2, .wrap section h3, .wrap .stations li, .wrap .qk p").forEach(function(el){
+      if(el.closest(".kit,.fwd,#more,.poll,#yad form,.thanks,details:not([open])")) return;
+      w+=(el.innerText||"").split(/\s+/).filter(Boolean).length;
+    });
+    var m=Math.max(3,Math.round(w/200*1.25*2)/2);
+    document.getElementById("rmin").textContent=String(m);
+  }catch(e){}
+  var bar=document.getElementById("climb");
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?Math.min(100,h.scrollTop/max*100):0)+"%";
+  }
+  addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  var shown=false;
+  try{ new IntersectionObserver(function(es){ es.forEach(function(en){
+    if(!en.isIntersecting||shown) return; shown=true;
+    var min=Math.round((Date.now()-t0)/60000);
+    var me=window.__who?window.__who():{};
+    var who=me&&me.n?"הרב "+me.n+", ":"";
+    document.getElementById("tk-t").textContent=who+(min>=1?"תודה על "+(min===1?"הדקה":min+" הדקות")+" שהקדשת. ":"")+"הזמן שאתה מקדיש לקריאה הוא מתנה גמורה למוסד שלך. אתה משקיע בדבר הנכון.";
+    if(window.__track) window.__track("הגיע לסוף", min+" דקות");
+    dispatchEvent(new CustomEvent("igtop"));
+  }); },{threshold:.3}).observe(document.getElementById("thanks")); }catch(e){}
+})();
+
+/* Step by step: one part on screen at a time; "continue" closes the part before */
+(function(){
+  var wrap=document.querySelector(".wrap");
+  var kids=[].slice.call(wrap.children);
+  var intro=[], groups=[], cur=intro, bridges=[];
+  kids.forEach(function(el){
+    if(el.classList&&el.classList.contains("bridge")){ bridges.push(el); cur=[]; groups.push(cur); return; }
+    cur.push(el);
+  });
+  if(!bridges.length) return;
+  var T=function(w,d){ if(window.__track) window.__track(w,d||""); };
+  var c=-1, all=false;
+  bridges.forEach(function(br,i){
+    var label=br.lastChild.textContent.replace(/^\s*↓\s*/,"");
+    br.lastChild.textContent="";
+    var t=document.createElement("span"); t.className="bt"; t.textContent=label; br.appendChild(t);
+    var b=document.createElement("button"); b.type="button"; b.className="next";
+    b.innerHTML="להמשיך ↓<small></small>"; b.querySelector("small").textContent=label;
+    br.appendChild(b);
+    b.addEventListener("click",function(){ show(i,"up"); T("המשיך לשלב", String(i+1)); });
+    var back=document.createElement("button"); back.type="button"; back.className="back"; back.textContent="↑ לשלב הקודם";
+    br.insertBefore(back,br.firstChild);
+    back.addEventListener("click",function(){ show(i-1,"down"); });
+  });
+  function vis(list,v){ list.forEach(function(el){ el.classList.toggle("gated",!v); }); }
+  var busy=false, reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function visibleNow(){ return (c===-1?intro:groups[c].concat([bridges[c]])).concat(bridges[c+1]?[bridges[c+1]]:[]); }
+  function show(n,how){
+    if(all||busy) return;
+    if((how==="up"||how==="down"||how==="ladder")&&!reduce&&n!==c){
+      busy=true;
+      dispatchEvent(new CustomEvent("igclimb",{detail:{from:c,to:n}}));
+      visibleNow().forEach(function(el){ if(el) el.classList.add("leaving"); });
+      setTimeout(function(){
+        visibleNow().forEach(function(el){ if(el) el.classList.remove("leaving"); });
+        busy=false; doShow(n,how);
+      },700);
+      return;
+    }
+    doShow(n,how);
+  }
+  function doShow(n,how){
+    c=n;
+    vis(intro,c===-1);
+    groups.forEach(function(g,k){ vis(g,k===c); });
+    bridges.forEach(function(br,k){
+      br.classList.toggle("gated",!(k===c||k===c+1));
+      br.classList.toggle("head",k===c);
+      br.classList.toggle("on",k<=c);
+    });
+    dispatchEvent(new CustomEvent("igstep",{detail:{n:c,how:how||""}}));
+    animate(c===-1?intro:groups[c].concat([bridges[c]]));
+    var top=c===-1?0:bridges[c].getBoundingClientRect().top+scrollY-24;
+    scrollTo({top:top,behavior:"smooth"});
+    dispatchEvent(new Event("scroll"));
+  }
+  // Entrance animation: the part rises in, its pieces one after another
+  function animate(list){
+    list.forEach(function(el){
+      if(!el||!el.classList) return;
+      el.classList.remove("enter"); void el.offsetWidth; el.classList.add("enter");
+      [].slice.call(el.children).slice(0,10).forEach(function(ch,i){
+        ch.classList.remove("rise"); void ch.offsetWidth; ch.style.animationDelay=(120+i*80)+"ms"; ch.classList.add("rise");
+      });
+    });
+  }
+  function groupOf(el){ for(var i=0;i<groups.length;i++){ if(groups[i].some(function(g){ return g===el||g.contains(el); })) return i; } return -1; }
+  document.querySelectorAll('.toc a[href^="#"]').forEach(function(a){
+    a.addEventListener("click",function(e){
+      if(all) return;
+      var t=document.querySelector(a.getAttribute("href")); if(!t) return;
+      var g=groupOf(t); if(g<0) return;
+      e.preventDefault(); show(g);
+    });
+  });
+  var sa=document.getElementById("showall");
+  if(sa) sa.addEventListener("click",function(e){
+    e.preventDefault(); all=true;
+    vis(intro,true); groups.forEach(function(g){ vis(g,true); });
+    bridges.forEach(function(br){ br.classList.remove("gated","head"); br.classList.add("free"); });
+    T("פתח הכול",""); sa.remove();
+  });
+  window.__showStep=function(n,how){ show(n,how); };
+  window.__isAll=function(){ return all; };
+  show(-1);
+})();
+
+
+/* Tomchei Temimim: the principal picks his grade-8 educator; the thank-you message is ready */
+(function(){
+  var n=document.getElementById("tt-name"); if(!n) return;
+  var wa=document.getElementById("tt-wa"), cp=document.getElementById("tt-copy"), pv=document.getElementById("tt-preview");
+  var URL="https://igeret-behrava.vercel.app/tomech-toda";
+  // educator name -> institution (filled from the meeting's participants list)
+  var EDU=[["משה וואגעל", "ת\"ת חב\"ד בית שמש"], ["חיים שניאור זלמן אופן", "ת\"ת \"תפארת מנחם\", ביתר עילית"], ["מנחם נמני", "ת\"ת \"תפארת מנחם\", ביתר עילית"], ["מרדכי יעקב עזריאל לויוב", "\"אהלי מנחם\", ביתר עילית"], ["דוד וייס", "ת\"ת חב\"ד חדרה"], ["חיים טברדוביץ", "ת\"ת \"צבאות מנחם\", חיפה והקריות"], ["אביתר דדון", "ת\"ת חב\"ד טבריה"], ["אשר זעליג שאער", "ת\"ת \"אור שמחה\", כפר חב\"ד"], ["אושריאל דהן", "ת\"ת חב\"ד לוד"], ["אלי ישראלי", "ת\"ת חב\"ד לוד"], ["יעקב גולדברג", "ת\"ת חב\"ד לוד"], ["ישראל גול", "ת\"ת חב\"ד מגדל העמק"], ["מנחם מן", "ת\"ת חב\"ד מגדל העמק"], ["יונה נבון", "ת\"ת חב\"ד נוף הגליל"], ["שמוליק מלוב", "ת\"ת חב\"ד נתיבות"], ["בנימין כהן", "ת\"ת חב\"ד נתניה"], ["אפרים מלוב", "ת\"ת \"אור מנחם\", עמנואל"], ["יהונתן גרינברג", "ת\"ת \"אור מנחם\", עמנואל"], ["אליהו", "ערד"], ["יוסף יצחק דרוק", "\"אור מנחם\", ערד"], ["בנימין סוחייק כהן", "ת\"ת \"אור מנחם\", צפת"], ["מוישי פרבר", "ת\"ת \"אור מנחם\", צפת"], ["יהודה הוניג", "ת\"ת \"אהלי מנחם\", קרית גת"], ["גבריאל כהן", "ת\"ת \"נחלה\", קרית מלאכי"], ["יעקב אלעזר יעיש", "ת\"ת חב\"ד קרית מלאכי"], ["נווה דהרי", "ת\"ת \"נחלה\", קרית מלאכי"], ["אליצור אפרתי", "ת\"ת חב\"ד רחובות"], ["בנימין קטורזה", "ת\"ת חב\"ד רחובות"]];
+  EDU.forEach(function(e){ var o=document.createElement("option"); o.value=e[0]; o.textContent=e[0]+(e[1]?" ("+e[1]+")":""); n.appendChild(o); });
+  function text(){
+    var name=n.value;
+    return (name?"לכבוד ר' "+name+",\n":"")+"שלום וברכה!\n\n"+
+      "רציתי לומר לך תודה מכל הלב. טרחת, הגעת למפגש \"תומך תמימים\", והיית שותף פעיל ומלא בבניית התוכנית.\n"+
+      "זה לא מובן מאליו, ואני גאה שאתה חלק ממנה.\n\n"+
+      "הרשת הכינה עבורך סרטון תודה קצר: "+URL+"\n\n"+
+      "\"תומך תמימים\" יוצא לדרך, בזכותך. יישר כוח!";
+  }
+  function upd(){ var t=text(); pv.textContent=t; wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
+  n.addEventListener("change",upd); upd();
+  wa.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח'", n.value||"(לא נבחר)"); });
+  cp.addEventListener("click",function(){ if(window.__track) window.__track("תודה למחנך ח': העתקה", n.value||"(לא נבחר)"); });
+})();
+
+/* Life-threatening allergy: a printable class sign, and a message to the inclusion coordinator */
+(function(){
+  var w=document.getElementById("al-what"); if(!w) return;
+  var b=document.getElementById("al-ban"), pl=document.getElementById("al-place"),
+      kc=document.getElementById("al-class"), mg=document.getElementById("al-mgr"), ai=document.getElementById("al-inst"), tc=document.getElementById("al-teach"), lt=document.getElementById("al-letter"),
+      pr=document.getElementById("al-print"), wa=document.getElementById("al-wa"), cp=document.getElementById("al-copy");
+  function link(abs){
+    var q=new URLSearchParams(); if(w.value.trim()) q.set("a",w.value.trim()); if(b.value.trim()) q.set("b",b.value.trim()); if(pl.value.trim()) q.set("p",pl.value.trim());
+    var s=q.toString(); return (abs?"https://igeret-behrava.vercel.app":"")+"/shelet-alergia"+(s?"?"+s:"");
+  }
+  var PRIN={"אור מנחם צפת": "מרדכי ידגר", "ת\"ת טבריה": "עמרי בן עקיבא", "ת\"ת מגדל העמק": "מנחם מענדל דונין", "ת\"ת נוף הגליל": "מנחם מענדל כהן", "ת\"ת עפולה": "מנחם אדלר", "צבאות מנחם חיפה והקריות": "משה אסולין", "אהלי יוסף יצחק עתלית": "ערן דישון", "בני מנחם חדרה": "מנחם מענדל סטזגובסקי", "ת\"ת חריש": "ראובן זאיאנץ", "דברי מנחם נתניה": "אייל עזרתי", "בית חינוך כפר סבא": "יהודה בלוי", "בית חינוך רעננה": "יוסף יצחק ונקרט", "אור מנחם עמנואל": "לוי כהן", "אהלי מנחם תל אביב": "שניאור זלמן אהרון", "בני מנחם חולון": "יהושע שמעוני", "בני מנחם בני ברק": "שלום זלמנוביץ", "ת\"ת כפר חב\"ד": "זאב רויטמן", "אור שמחה כפר חב\"ד": "שמעון ידגר", "בית חינוך גני איילון": "יוסף יצחק עמוס", "ת\"ת חב\"ד ליובאוויטש לוד": "מנחם ישעיהו", "נער ישראל ירושלים": "אלון יהודה סמולר", "אהלי מנחם ביתר עילית": "דב סגל", "תפארת מנחם ביתר עילית": "שלמה חנניה ממן", "תפארת שמואל בית שמש": "יחיאל יהודה קופצ'יק", "פאר מנחם אלעד": "ניר צוקרמן", "תורת מנחם תל ציון": "ישעיהו אלפרוביץ", "ת\"ת רחובות": "אמיר הרץ", "בית חינוך נס ציונה": "ראובן שכטר", "בית חינוך אשדוד": "פנחס מנדלזון", "ת\"ת קרית מלאכי": "אהרן מנגמי", "בני מנחם קרית מלאכי": "שניאור ניסים", "אהלי מנחם קרית גת": "טוביה חבקין", "אור מנחם אשקלון": "שניאור זלמן ועקנין", "בית ישראל נתיבות": "אושרי בוגלר", "אור מנחם אופקים": "לוי אוריאן", "אור מנחם ערד": "דוד יצחק טירנואר"};
+  Object.keys(PRIN).forEach(function(i){ ai.add(new Option(i,i)); });
+  ai.addEventListener("change",function(){ var n=PRIN[ai.value]; mg.value=n?"הרב "+n:""; upd(); });
+  function sig(){ var r=document.querySelector('input[name="al-sig"]:checked'); return r?r.value:"m"; }
+  [].slice.call(document.querySelectorAll('input[name="al-sig"]')).forEach(function(r){ r.addEventListener("change",function(){ upd(); }); });
+  function letter(abs){
+    var q=new URLSearchParams(); if(w.value.trim()) q.set("a",w.value.trim()); if(b.value.trim()) q.set("b",b.value.trim());
+    if(kc.value.trim()) q.set("k",kc.value.trim()); if(mg.value.trim()) q.set("m",mg.value.trim()); if(tc.value.trim()) q.set("t",tc.value.trim()); q.set("s",sig()); if(ai.value) q.set("i",ai.value);
+    var s=q.toString(); return (abs?"https://igeret-behrava.vercel.app":"")+"/michtav-alergia"+(s?"?"+s:"");
+  }
+  function text(){
+    var a=w.value.trim();
+    return "שלום וברכה,\n"+
+      "לטיפולך, להמשך טיפול: תלמיד במוסד עם אלרגיה מסכנת חיים"+(a?" ל"+a:"")+".\n\n"+
+      "בין אם יש לו סייעת צמודה ובין אם לא, נא לוודא:\n"+
+      "1. בכיתה יש מזרק אפיפן בתוקף, במקום ידוע לכל אנשי הצוות"+(pl.value.trim()?" ("+pl.value.trim()+")":"")+".\n"+
+      "2. כל אנשי הצוות שבאים במגע עם התלמיד יודעים להשתמש בו.\n"+
+      "3. תלוי בכיתה שלט שמכריז על האלרגיה ועל מה שאסור להכניס לכיתה.\n\n"+
+      "השלט מוכן להדפסה כאן: "+link(true)+"\n"+
+      "ומכתב להורי הכיתה: "+letter(true)+"\n\n"+
+      "אשמח לעדכון כשהכל מוסדר. תודה!";
+  }
+  function upd(){ pr.href=link(false); lt.href=letter(false); var t=text(); wa.href="https://wa.me/?text="+encodeURIComponent(t); cp.setAttribute("data-copytext",t); }
+  [w,b,pl,kc,mg,tc].forEach(function(e){ e.addEventListener("input",upd); }); upd();
+  lt.addEventListener("click",function(){ if(window.__track) window.__track("אלרגיה: מכתב להורים", (ai.value||"")+" | "+(kc.value.trim()||"")+" | "+(w.value.trim()||"")); });
+  function T(k){ if(window.__track) window.__track(k, (w.value.trim()||"")+(b.value.trim()?" | "+b.value.trim():"")); }
+  pr.addEventListener("click",function(){ T("אלרגיה: שלט"); });
+  wa.addEventListener("click",function(){ T("אלרגיה: לרכז ההכלה"); });
+})();
+
+/* Registration campaign: the principal asks to join; the request stays in our system (the tracking sheet) */
+(function(){
+  var btn=document.getElementById("rs-send"); if(!btn) return;
+  function v(id){ return document.getElementById(id).value.trim(); }
+  btn.addEventListener("click",function(){
+    var inst=v("rs-inst"), name=v("rs-name"), ph=v("rs-phone"), note=v("rs-note");
+    var st=document.getElementById("rs-status");
+    if(!inst||!name){ st.textContent="נא לבחור מוסד ולכתוב שם."; return; }
+    if(window.__track) window.__track("קמפיין רישום", inst+" | "+name+" | "+ph+(note?" | "+note:""));
+    st.textContent="";
+    btn.disabled=true; btn.textContent="✓ הפנייה התקבלה";
+    var d=document.getElementById("rs-done"); d.hidden=false; d.style.display="grid";
+  });
+})();
+
+/* Surprise folds: a peek, a count, "גם אתה כאן" for the reader, and a candle lit for each one opened */
+(function(){
+  var folds=[].slice.call(document.querySelectorAll("details.surprise")); if(!folds.length) return;
+  var N=folds.length, lit={};
+  folds.forEach(function(d,i){
+    var sm=d.querySelector("summary"), title=sm.textContent.replace("⌄","").trim();
+    var items=d.querySelectorAll(".wb"), n=items.length;
+    var first=items[0]?items[0].textContent.replace(/\s+/g," ").trim():"";
+    sm.innerHTML='<span class="sp-t"></span><span class="sp-peek"></span><span class="sp-go">לגלות 🎁</span>';
+    sm.querySelector(".sp-t").textContent=title;
+    if(n>1){ var b=document.createElement("span"); b.className="sp-n"; b.textContent=n+" "+(d.dataset.unit||"פריטים"); sm.querySelector(".sp-t").appendChild(b); }
+    sm.querySelector(".sp-peek").textContent=first;
+    d.dataset.i=i;
+    if(d.open){ lit[i]=1; sm.querySelector(".sp-go").textContent="🤝 נפתח"; }
+    d.addEventListener("toggle",function(){
+      if(!d.open) return;
+      sm.querySelector(".sp-go").textContent="🤝 נפתח";
+      if(lit[i]) return; lit[i]=1;
+      burst(sm); toast();
+      if(window.__track) window.__track("פתח הפתעה", title);
+    });
+  });
+  function burst(el){
+    var marks=["✨","✦","🤝","⭐","✨","✦"];
+    marks.forEach(function(m,k){
+      var s=document.createElement("span"); s.className="sp-burst"; s.textContent=m;
+      var a=(k/marks.length)*Math.PI*2; s.style.setProperty("--dx",Math.round(Math.cos(a)*70)+"px"); s.style.setProperty("--dy",Math.round(Math.sin(a)*40-10)+"px");
+      s.style.left="50%"; s.style.top="40%"; el.appendChild(s); setTimeout(function(){ s.remove(); },950);
+    });
+  }
+  var tb=null, tt=null;
+  function toast(){
+    var c=Object.keys(lit).length;
+    if(!tb){ tb=document.createElement("div"); tb.className="sp-toast"; tb.setAttribute("role","status"); document.body.appendChild(tb); }
+    var cs=""; for(var k=0;k<N;k++) cs+=(k<c?"🤝":"·");
+    tb.innerHTML=""; var a=document.createElement("span"); a.className="cs"; a.textContent=cs; var b=document.createElement("span");
+    b.textContent=c>=N?"גילית את כל ההפתעות! יישר כוח":"גילית "+c+" מתוך "+N+" הפתעות";
+    tb.appendChild(a); tb.appendChild(b);
+    tb.classList.add("on"); clearTimeout(tt); tt=setTimeout(function(){ tb.classList.remove("on"); },2600);
+  }
+  // "גם אתה כאן": the identified reader is mentioned inside
+  function mark(){
+    var who={}; try{ who=typeof window.__who==="function"?window.__who():(window.__who||{}); }catch(e){}
+    var n=String(who.n||who.name||"").replace(/^הרב\s+/,"").replace(/[׳']/g,"'").trim(); var t=n.split(/\s+/); if(t.length<2) return;
+    var short=t[0]+" "+t[t.length-1];
+    folds.forEach(function(d){
+      if(d.querySelector(".sp-me")) return;
+      var tx=d.textContent.replace(/[׳']/g,"'");
+      if(tx.indexOf(n)>-1 || tx.indexOf(short)>-1){
+        var b=document.createElement("span"); b.className="sp-me"; b.textContent="✨ גם אתה כאן";
+        d.querySelector(".sp-t").appendChild(b);
+      }
+    });
+  }
+  mark(); addEventListener("igme",mark); addEventListener("load",mark); setTimeout(mark,1200);
+})();
+
+/* Checklist (Miketz): fixed items + the principal's own items (stored only in this browser) */
+(function(){
+  var box=document.getElementById("checklist"); if(!box) return;
+  var KEY="ig-miketz-cl", st={}; try{ st=JSON.parse(localStorage.getItem(KEY)||"{}"); }catch(e){}
+  if(!st.__mine) st.__mine=[];
+  var out=document.getElementById("cl-status"), mine=document.getElementById("cl-mine"), inp=document.getElementById("cl-new");
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} }
+  function upd(){ var all=box.querySelectorAll("input[type=checkbox]"), n=0; all.forEach(function(b){ if(b.checked) n++; });
+    out.textContent=n?("✓ "+n+" מתוך "+all.length+(n===all.length?": התוכנית מוכנה! 🌾":"")):""; }
+  box.querySelectorAll("input[data-cl]").forEach(function(b){
+    var k=b.getAttribute("data-cl"); if(st[k]) b.checked=true;
+    b.addEventListener("change",function(){ st[k]=b.checked; save(); if(b.checked && window.__track) window.__track("צ'ק ליסט", k); upd(); });
+  });
+  function draw(){ mine.innerHTML="";
+    st.__mine.forEach(function(it,i){
+      var l=document.createElement("label"); l.className="cl-i mine";
+      var c=document.createElement("input"); c.type="checkbox"; c.checked=!!it.d;
+      c.addEventListener("change",function(){ it.d=c.checked; save(); upd(); });
+      var sp=document.createElement("span"); sp.textContent=it.t;
+      var x=document.createElement("button"); x.type="button"; x.className="cl-x"; x.setAttribute("aria-label","מחיקת הנושא"); x.textContent="✕";
+      x.addEventListener("click",function(e){ e.preventDefault(); st.__mine.splice(i,1); save(); draw(); });
+      l.appendChild(c); l.appendChild(sp); l.appendChild(x); mine.appendChild(l);
+    }); upd(); }
+  function add(){ var v=(inp.value||"").trim(); if(!v) { inp.focus(); return; }
+    st.__mine.push({t:v,d:false}); inp.value=""; save(); draw();
+    if(window.__track) window.__track("צ'ק ליסט: הוסיף נושא", ""); }
+  document.getElementById("cl-addbtn").addEventListener("click",add);
+  inp.addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); add(); } });
+  draw();
+})();
+
+/* Vayechi: short letter + cards that open sheets ("איש כברכתו") */
+(function(){
+  var bg=document.getElementById("sheet-bg"), open=null, last=null;
+  var T=function(w,d){ if(window.__track) window.__track(w,d||""); };
+  function show(id,btn){
+    var s=document.getElementById(id); if(!s) return;
+    if(open) hide(true);
+    last=btn||null; open=s;
+    bg.hidden=false; s.hidden=false;
+    document.documentElement.classList.add("sheet-on");
+    requestAnimationFrame(function(){ bg.classList.add("on"); s.classList.add("on"); });
+    s.scrollTop=0;
+    var x=s.querySelector(".sh-x"); if(x) x.focus({preventScroll:true});
+    var t=btn?btn.querySelector("b").textContent:id;
+    T("פתח כרטיס", t);
+    if(btn) btn.classList.add("seen");
+  }
+  function hide(quick){
+    if(!open) return; var s=open; open=null;
+    s.classList.remove("on"); bg.classList.remove("on");
+    document.documentElement.classList.remove("sheet-on");
+    var done=function(){ s.hidden=true; if(!open) bg.hidden=true; };
+    if(quick) done(); else setTimeout(done,260);
+    if(last&&!quick) last.focus({preventScroll:true});
+  }
+  document.querySelectorAll(".card-o").forEach(function(b){
+    b.addEventListener("click",function(){ show(b.getAttribute("data-sheet"),b); });
+  });
+  document.querySelectorAll(".sheet .sh-x").forEach(function(x){ x.addEventListener("click",function(){ hide(); }); });
+  bg.addEventListener("click",function(){ hide(); });
+  addEventListener("keydown",function(e){ if(e.key==="Escape") hide(); });
+  // the react buttons link to #more: keep the sheet open, no jump
+  document.querySelectorAll('#react a[href="#more"]').forEach(function(a){ a.addEventListener("click",function(e){ e.preventDefault(); }); });
+  var row=document.getElementById("gifts-row");
+  if(row){ row.textContent=""; ["✈️","🤝","🧭","📸","📣","💬"].forEach(function(m,i){ var s=document.createElement("span"); s.textContent=m; s.style.animationDelay=(i*.15)+"s"; row.appendChild(s); }); }
+})();
+(function(){var t=document.getElementById("p-gift");if(!t)return;t.addEventListener("input",function(){t.style.height="auto";t.style.height=Math.min(t.scrollHeight+2,440)+"px";});})();
+
+(function(){var K=[{"n": "ת״ת חב״ד אופקים · אור מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt1"}, {"n": "ת״ת חב״ד אלעד · פאר מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt2"}, {"n": "ת״ת חב״ד אשדוד", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt3"}, {"n": "ת״ת חב״ד אשקלון · אור מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt4"}, {"n": "ת״ת חב״ד בית שמש · תפארת שמואל", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt5"}, {"n": "ת״ת חב״ד ביתר עילית · אוהלי מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt6"}, {"n": "ת״ת חב״ד ביתר עילית · תפארת מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt7"}, {"n": "ת״ת חב״ד בני ברק · בני מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt8"}, {"n": "ת״ת חב״ד גני איילון", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt9"}, {"n": "ת״ת חב״ד חדרה · בני מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt10"}, {"n": "ת״ת חב״ד חולון · בני מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt11"}, {"n": "ת״ת חב״ד חוף הכרמל · אהלי יוסף יצחק", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt12"}, {"n": "ת״ת חב״ד חיפה · צבאות מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt13"}, {"n": "ת״ת חב״ד חריש", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt14"}, {"n": "ת״ת חב״ד טבריה", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt15"}, {"n": "ת״ת חב״ד ירושלים · נער ישראל", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt16"}, {"n": "ת״ת חב״ד כפר חב״ד · אהלי תורה", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt17"}, {"n": "ת״ת חב״ד כפר חב״ד · אור שמחה", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt18"}, {"n": "ת״ת חב״ד כפר סבא", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt19"}, {"n": "ת״ת חב״ד מגדל העמק", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt20"}, {"n": "ת״ת חב״ד נוף הגליל", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt21"}, {"n": "ת״ת חב״ד נס ציונה", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt22"}, {"n": "ת״ת חב״ד נתיבות · בית ישראל", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt23"}, {"n": "ת״ת חב״ד נתניה · דברי מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt24"}, {"n": "ת״ת חב״ד עמנואל · אור מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt25"}, {"n": "ת״ת חב״ד עפולה", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt26"}, {"n": "ת״ת חב״ד ערד · אור מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt27"}, {"n": "ת״ת חב״ד צפת · אור מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt28"}, {"n": "ת״ת חב״ד קרית גת · אהלי מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt29"}, {"n": "ת״ת חב״ד קרית מלאכי", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt30"}, {"n": "ת״ת חב״ד קרית מלאכי · בני מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt31"}, {"n": "ת״ת חב״ד רחובות · לוי יצחק", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt32"}, {"n": "ת״ת חב״ד רעננה", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt33"}, {"n": "ת״ת חב״ד תל אביב · אהלי מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt34"}, {"n": "ת״ת חב״ד תל ציון · תורת מנחם", "u": "https://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt35"}],M=["*לצוות ת״ת חב״ד אופקים · אור מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt1", "*לצוות ת״ת חב״ד אלעד · פאר מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt2", "*לצוות ת״ת חב״ד אשדוד, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt3", "*לצוות ת״ת חב״ד אשקלון · אור מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt4", "*לצוות ת״ת חב״ד בית שמש · תפארת שמואל, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt5", "*לצוות ת״ת חב״ד ביתר עילית · אוהלי מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt6", "*לצוות ת״ת חב״ד ביתר עילית · תפארת מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt7", "*לצוות ת״ת חב״ד בני ברק · בני מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt8", "*לצוות ת״ת חב״ד גני איילון, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt9", "*לצוות ת״ת חב״ד חדרה · בני מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt10", "*לצוות ת״ת חב״ד חולון · בני מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt11", "*לצוות ת״ת חב״ד חוף הכרמל · אהלי יוסף יצחק, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt12", "*לצוות ת״ת חב״ד חיפה · צבאות מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt13", "*לצוות ת״ת חב״ד חריש, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt14", "*לצוות ת״ת חב״ד טבריה, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt15", "*לצוות ת״ת חב״ד ירושלים · נער ישראל, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt16", "*לצוות ת״ת חב״ד כפר חב״ד · אהלי תורה, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt17", "*לצוות ת״ת חב״ד כפר חב״ד · אור שמחה, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt18", "*לצוות ת״ת חב״ד כפר סבא, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt19", "*לצוות ת״ת חב״ד מגדל העמק, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt20", "*לצוות ת״ת חב״ד נוף הגליל, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt21", "*לצוות ת״ת חב״ד נס ציונה, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt22", "*לצוות ת״ת חב״ד נתיבות · בית ישראל, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt23", "*לצוות ת״ת חב״ד נתניה · דברי מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt24", "*לצוות ת״ת חב״ד עמנואל · אור מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt25", "*לצוות ת״ת חב״ד עפולה, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt26", "*לצוות ת״ת חב״ד ערד · אור מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt27", "*לצוות ת״ת חב״ד צפת · אור מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt28", "*לצוות ת״ת חב״ד קרית גת · אהלי מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt29", "*לצוות ת״ת חב״ד קרית מלאכי, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt30", "*לצוות ת״ת חב״ד קרית מלאכי · בני מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt31", "*לצוות ת״ת חב״ד רחובות · לוי יצחק, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt32", "*לצוות ת״ת חב״ד רעננה, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt33", "*לצוות ת״ת חב״ד תל אביב · אהלי מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt34", "*לצוות ת״ת חב״ד תל ציון · תורת מנחם, שלום רב!*\n\n⏳ *30 יום קודם החג*\n\n*כינוס התלמידים לרגל י' שבט*\nבסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\"\n\n*גם אצלכם כבר שואלים על הכינוס?* 🤔\nהתשובות מחכות בדף הבית של הכינוס!\n\n*נכנסים כבר עכשיו לאווירה של הכנס!*🔥\nמשמעות הכינוס ומטרותיו, רגעים מיוחדים מכינוסים קודמים, הג'ינגל, הצצות אל מאחורי הקלעים ועוד.\n\n🎬 צפו בסרטון, בחרו את המוסד שלכם והקרינו לתלמידים על המסך המרכזי בהפסקות.\n\n💦 *מוכנים לצלול פנימה?* 💦\n\n*פתחו את דף הכנס האישי של המוסד שלכם על גבי המסך* 👇\nhttps://gleaming-valkyrie-1e632d.netlify.app/display.html?s=tt35"],s=document.getElementById("kn-sel");if(!s)return;
+var o=document.getElementById("kn-open"),w=document.getElementById("kn-wa");
+function set(i){var on=i!=="";[o,w].forEach(function(a){a.classList.toggle("kn-off",!on);a.setAttribute("aria-disabled",on?"false":"true");});
+ if(!on){o.href=w.href="#";o.removeAttribute("data-link");w.removeAttribute("data-link");return;}
+ var k=K[+i];o.href=k.u;w.href="https://wa.me/?text="+encodeURIComponent(M[+i]);
+ o.setAttribute("data-link","יו״ד שבט: דף הכינוס · "+k.n);w.setAttribute("data-link","יו״ד שבט: דף הכינוס לצוות (וואטסאפ) · "+k.n);}
+[o,w].forEach(function(a){a.addEventListener("click",function(e){if(a.classList.contains("kn-off")){e.preventDefault();s.focus();}});});
+s.addEventListener("change",function(){set(s.value);});
+try{var me=JSON.parse(localStorage.getItem("igeret-me")||"{}"),inst=(me.i||"").replace(/["'׳״]/g,"");
+ if(inst){var hit=[];K.forEach(function(k,i){var p=k.n.replace("ת״ת חב״ד ","").replace(/["'׳״]/g,"").split(" · "),city=p[0],sub=p[1]||"";
+   if(inst.indexOf(city)>-1)hit.push({i:i,sub:sub&&inst.indexOf(sub)>-1});});
+  var best=hit.filter(function(h){return h.sub;});if(best.length===1)hit=best;
+  if(hit.length===1){s.value=String(hit[0].i);set(s.value);}}}catch(e){}
+})();
+
+/* National principals' meeting: how they arrive, and the time at the station for the pickup */
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var row=$("mf-train-row"), btn=$("mf-send"); if(!btn) return;
+  function way(){ var c=document.querySelector('input[name="mf-way"]:checked'); return c?c.value:""; }
+  document.querySelectorAll('input[name="mf-way"]').forEach(function(r){ r.addEventListener("change",function(){
+    var car=way()==="רכב"; row.hidden=car; btn.textContent=car?"אני מגיע, שמרו לי מקום":"שמרו לי מקום בהסעה"; $("mf-status").textContent=""; }); });
+  btn.addEventListener("click",function(){
+    var w=way(), t=$("mf-time").value, n=$("mf-n").value, st=$("mf-status");
+    if(!w){ st.textContent="בחרו איך אתם מגיעים."; return; }
+    if(w!=="רכב"&&!t){ st.textContent="כתבו באיזו שעה תגיעו לתחנה, כדי שנדע מתי לאסוף."; $("mf-time").focus(); return; }
+    var d=w==="רכב"? "ברכב, ישירות" : "רכבת + איסוף | שעת הגעה לתחנה: "+t+" | אנשים: "+n;
+    if(window.__track) window.__track("מפגש ארצי: הגעה", d);
+    btn.textContent="נשמר ✓"; btn.disabled=true;
+    st.textContent= w==="רכב" ? "תודה! מחכים לך ביום חמישי." : "מעולה! נחכה לך בתחנה חיפה מרכז המפרץ בשעה "+t+". נשלח לך פרטים לפני.";
+  });
+})();
+
+/* WhatsApp buttons: on a computer go straight to WhatsApp Web (no "open the app?" page),
+   always in the same tab; on a phone keep wa.me, which opens the WhatsApp app directly. */
+(function(){
+  var mobile=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+  function toWeb(href){
+    var m=String(href).match(/^https:\/\/wa\.me\/(\d*)\/?\?text=(.*)$/);
+    if(!m) return null;
+    return "https://web.whatsapp.com/send?"+(m[1]?"phone="+m[1]+"&":"")+"text="+m[2];
+  }
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');
+    if(!a||mobile) return;
+    var w=toWeb(a.getAttribute("href")); if(!w) return;
+    a.setAttribute("href",w); a.setAttribute("target","wa-web");
+  });  // bubble phase: runs after the button's own handler has set the final message
+  // "copy the message" buttons
+  document.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest("button[data-copytext]"); if(!b) return;
+    var t=b.getAttribute("data-copytext");
+    function fallback(){ var ta=document.createElement("textarea"); ta.value=t; ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select();
+      var ok=false; try{ ok=document.execCommand("copy"); }catch(_){} ta.remove(); b.textContent=ok?"הועתק ✓":"לא הועתק"; }
+    if(navigator.clipboard&&window.isSecureContext) navigator.clipboard.writeText(t).then(function(){b.textContent="הועתק ✓"},fallback); else fallback();
+    if(window.__track) window.__track("העביר הודעה",(b.getAttribute("data-what")||"")+" (העתקה)");
+  });
+})();
+
+</script>
