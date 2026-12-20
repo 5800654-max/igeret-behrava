@@ -764,7 +764,6 @@ html.sheet-on{overflow:hidden}
       <button type="button" class="card-o" data-sheet="sh-mahoz" role="listitem"><span class="ci">🧭</span><b>מהמחוז</b><span>שבוע השפה, השתלמות מנהלים, ועוד</span></button>
       <button type="button" class="card-o" data-sheet="sh-shetach" role="listitem"><span class="ci">📸</span><b>מהשטח</b><span>דידן נצח ברחובות, פורום גוש דן, ועוד</span></button>
       <button type="button" class="card-o" data-sheet="sh-rishum" role="listitem"><span class="ci">📣</span><b>יד ימין וקמפיין הרישום</b><span>איש קשר נוסף, והצטרפות לקמפיין</span></button>
-      <button type="button" class="card-o" data-sheet="sh-hida" role="listitem"><span class="ci">🧩</span><b>החידה</b><span>חידת מוסדות חדשה</span></button>
       <button type="button" class="card-o" data-sheet="sh-ask" role="listitem"><span class="ci">💬</span><b>שאלו אותנו</b><span>שאלה, רעיון או בקשה להדרכה</span></button>
     </div>
   </section>
@@ -852,16 +851,6 @@ html.sheet-on{overflow:hidden}
   </div>
 </section>
 
-<section class="sheet" id="sh-hida" hidden data-track="כרטיס: חידה" aria-label="החידה"><button type="button" class="sh-x" aria-label="סגירה">✕</button>
-  <div class="sh-in panel riddle" id="riddle">
-    <p class="eyebrow">חידת מוסדות הרשת · "דיבוק חברים"</p>
-    <p class="pending">⏳ ממתין: החידה החדשה (איזה מוסד, והרמזים)</p>
-    <div hidden>
-      <select id="r-who"><option value=""></option></select><textarea id="r-secret"></textarea><textarea id="r-bless"></textarea><button type="button" id="r-send"></button><p id="r-status"></p>
-    </div>
-  </div>
-</section>
-
 <section class="sheet" id="sh-ask" hidden data-track="כרטיס: שאלו אותנו" aria-label="שאלו אותנו"><button type="button" class="sh-x" aria-label="סגירה">✕</button>
   <div class="sh-in" id="more">
     <h3 style="margin:0" id="ask-h">השער פתוח: תמיד אפשר לשאול</h3>
@@ -882,7 +871,7 @@ html.sheet-on{overflow:hidden}
 (function(){
   var $=function(id){return document.getElementById(id)};
   var T=function(what,d){ if(window.__track) window.__track(what,d||""); };
-  ["אור מנחם צפת","ת\"ת טבריה","ת\"ת מגדל העמק","ת\"ת נוף הגליל","ת\"ת עפולה","צבאות מנחם חיפה והקריות","אהלי יוסף יצחק עתלית","בני מנחם חדרה","ת\"ת חריש","דברי מנחם נתניה","בית חינוך כפר סבא","בית חינוך רעננה","אור מנחם עמנואל","אהלי מנחם תל אביב","בני מנחם חולון","בני מנחם בני ברק","ת\"ת כפר חב\"ד","אור שמחה כפר חב\"ד","בית חינוך גני איילון","ת\"ת חב\"ד ליובאוויטש לוד","נער ישראל ירושלים","אהלי מנחם ביתר עילית","תפארת מנחם ביתר עילית","תפארת שמואל בית שמש","פאר מנחם אלעד","תורת מנחם תל ציון","ת\"ת רחובות","בית חינוך נס ציונה","בית חינוך אשדוד","ת\"ת קרית מלאכי","בני מנחם קרית מלאכי","אהלי מנחם קרית גת","אור מנחם אשקלון","בית ישראל נתיבות","אור מנחם אופקים","אור מנחם ערד"].forEach(function(i){ $("r-who").add(new Option(i,i)); $("y-inst").add(new Option(i,i)); if($("rs-inst")) $("rs-inst").add(new Option(i,i)); if(i!=="אור מנחם ערד" && $("rk-inst")) $("rk-inst").add(new Option(i,i)); });
+  ["אור מנחם צפת","ת\"ת טבריה","ת\"ת מגדל העמק","ת\"ת נוף הגליל","ת\"ת עפולה","צבאות מנחם חיפה והקריות","אהלי יוסף יצחק עתלית","בני מנחם חדרה","ת\"ת חריש","דברי מנחם נתניה","בית חינוך כפר סבא","בית חינוך רעננה","אור מנחם עמנואל","אהלי מנחם תל אביב","בני מנחם חולון","בני מנחם בני ברק","ת\"ת כפר חב\"ד","אור שמחה כפר חב\"ד","בית חינוך גני איילון","ת\"ת חב\"ד ליובאוויטש לוד","נער ישראל ירושלים","אהלי מנחם ביתר עילית","תפארת מנחם ביתר עילית","תפארת שמואל בית שמש","פאר מנחם אלעד","תורת מנחם תל ציון","ת\"ת רחובות","בית חינוך נס ציונה","בית חינוך אשדוד","ת\"ת קרית מלאכי","בני מנחם קרית מלאכי","אהלי מנחם קרית גת","אור מנחם אשקלון","בית ישראל נתיבות","אור מנחם אופקים","אור מנחם ערד"].forEach(function(i){ if($("r-who")) $("r-who").add(new Option(i,i)); $("y-inst").add(new Option(i,i)); if($("rs-inst")) $("rs-inst").add(new Option(i,i)); if(i!=="אור מנחם ערד" && $("rk-inst")) $("rk-inst").add(new Option(i,i)); });
   function say(id,t){ var e=$(id); if(e) e.textContent=t; }
   function wire(btn,check,ok){
     $(btn).addEventListener("click",function(){
@@ -944,7 +933,7 @@ html.sheet-on{overflow:hidden}
     if(!t){ e.preventDefault(); say("b-status","כתבו ברכה לפני השליחה."); return; }
     blessHref(); T("ברכה",$("b-to").value+": "+t); say("b-status","יישר כוח! הברכה בדרך."); });
   }
-  wire("r-send",function(){ var w=$("r-who").value.trim(), s=$("r-secret").value.trim(), b=$("r-bless").value.trim();
+  if($("r-send")) wire("r-send",function(){ var w=$("r-who").value.trim(), s=$("r-secret").value.trim(), b=$("r-bless").value.trim();
     if(!w||!s||!b){ say("r-status","כדי להיכנס להגרלה צריך לענות על שלוש השאלות."); return null; }
     return {what:"תשובה לחידה", d:"מוסד: "+w+" | הסוד: "+s+" | ברכה: "+b}; },["r-status","התשובה נקלטה ונכנסה להגרלה. הפתרון יפורסם באיגרת הבאה."]);
   wire("y-send",function(){ var n=$("y-name").value.trim(), p=$("y-phone").value.trim(), m=$("y-mail").value.trim(), i=$("y-inst").value.trim();
