@@ -56,6 +56,13 @@ try{var me=JSON.parse(localStorage.getItem("igeret-me")||"{}"),inst=(me.i||"").r
   var $=function(id){return document.getElementById(id)};
   var row=$("mf-train-row"), btn=$("mf-send"); if(!btn) return;
   function way(){ var c=document.querySelector('input[name="mf-way"]:checked'); return c?c.value:""; }
+  function okId(v){ v=String(v).replace(/\D/g,""); if(v.length<5||v.length>9) return false; v=("00000000"+v).slice(-9);
+    var t=0; for(var i=0;i<9;i++){ var x=(+v[i])*((i%2)+1); t+= x>9?x-9:x; } return t%10===0; }
+  function ids(){ var n=+$("mf-n").value, box=$("mf-ids"), cur=[].map.call(box.querySelectorAll("input"),function(x){return x.value;}), h="";
+    for(var i=0;i<n;i++){ var lb=n===1?"מספר זהות":(i===0?"מספר זהות שלך":"מספר זהות, משתתף "+(i+1));
+      h+='<div><label class="q" for="mf-id'+i+'">'+lb+'</label><input id="mf-id'+i+'" inputmode="numeric" autocomplete="off" maxlength="9" dir="ltr"></div>'; }
+    box.innerHTML=h; cur.forEach(function(v,i){ var x=$("mf-id"+i); if(x) x.value=v; }); }
+  $("mf-n").addEventListener("change",ids); ids();
   document.querySelectorAll('input[name="mf-way"]').forEach(function(r){ r.addEventListener("change",function(){
     var car=way()==="רכב"; row.hidden=car; btn.textContent=car?"אני מגיע, שמרו לי מקום":"שמרו לי מקום בהסעה"; $("mf-status").textContent=""; }); });
   btn.addEventListener("click",function(){
@@ -63,10 +70,15 @@ try{var me=JSON.parse(localStorage.getItem("igeret-me")||"{}"),inst=(me.i||"").r
     if(!w){ st.textContent="בחרו איך אתם מגיעים."; return; }
     if(w!=="רכב"&&!t){ st.textContent="כתבו באיזו שעה תגיעו לתחנה, כדי שנדע מתי לאסוף."; $("mf-time").focus(); return; }
     if(w!=="רכב"&&t>"13:45"){ st.textContent="האיסוף האחרון יוצא מהתחנה ב-13:45. בחרו שעה עד 13:45 (מומלץ עד 13:30)."; $("mf-time").focus(); return; }
-    var d=w==="רכב"? "ברכב, ישירות" : "רכבת + איסוף | שעת הגעה לתחנה: "+t+" | אנשים: "+n;
+    var L=[]; for(var i=0;i<+n;i++){ var x=$("mf-id"+i), v=x.value.replace(/\D/g,"");
+      if(!v){ st.textContent="מלאו מספר זהות"+(+n>1?" לכל משתתף":"")+". בלעדיו אי אפשר להיכנס לשדה."; x.focus(); return; }
+      if(!okId(v)){ st.textContent="מספר הזהות "+v+" לא נראה תקין. בדקו שוב (9 ספרות, כולל ספרת ביקורת)."; x.focus(); return; }
+      L.push(("00000000"+v).slice(-9)); }
+    if(!$("mf-ok").checked){ st.textContent="סמנו את אישור ההשתתפות וההגעה ללא נשק."; $("mf-ok").focus(); return; }
+    var d=(w==="רכב"? "ברכב, ישירות | אנשים: "+n : "רכבת + איסוף | שעת הגעה לתחנה: "+t+" | אנשים: "+n)+" | ת\"ז: "+L.join(", ")+" | אישר השתתפות וללא נשק";
     if(window.__track) window.__track("מפגש ארצי: הגעה", d);
     btn.textContent="נשמר ✓"; btn.disabled=true;
-    st.textContent= w==="רכב" ? "תודה! מחכים לך ביום חמישי." : "מעולה! נחכה לך בתחנה חוצות המפרץ בשעה "+t+". נשלח לך פרטים לפני.";
+    st.textContent= w==="רכב" ? "תודה! ההשתתפות אושרה. מחכים לך ביום חמישי." : "מעולה! ההשתתפות אושרה. נחכה לך בתחנה חוצות המפרץ בשעה "+t+". נשלח לך פרטים לפני.";
   });
 })();
 

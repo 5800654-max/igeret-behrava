@@ -561,6 +561,18 @@ html.sheet-on{overflow:hidden}
 @media(max-width:420px){.mf-row{grid-template-columns:1fr}}
 .mf-row select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;width:100%}
 .mf-row input{min-height:44px}
+.mf-ids{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:420px){.mf-ids{grid-template-columns:1fr}}
+.mf-ids input{min-height:44px;font-size:16px;text-align:left}
+.mf-ids:empty{display:none}
+.mf-note{margin:0;font-size:.88rem;color:var(--muted)}
+.mf-ok{display:flex;align-items:flex-start;gap:8px;cursor:pointer;line-height:1.5}
+.mf-ok input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--brand)}
+.mf .mf-form strong{color:var(--ink)}
+#mazal .light .place{color:#8a5a00}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #mazal .light .place{color:var(--gold)}}
+:root[data-theme="dark"] #mazal .light .place{color:var(--gold)}
+.mf-must{margin:0;background:rgba(255,255,255,.14);border-radius:10px;padding:8px 12px}
 .mf-tm{margin-top:6px!important}
 .hg{gap:10px}.hg-h{margin:0}.hg-v{width:100%;max-width:320px;height:auto;aspect-ratio:9/16;border-radius:14px;background:#000;display:block;margin:0 auto}
 .hg-acts{display:flex;flex-wrap:wrap;gap:8px}.hg-acts a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
@@ -609,6 +621,7 @@ html.sheet-on{overflow:hidden}
     <p class="mf-eye">יום חמישי · י"ד טבת (24.12) · 14:00</p>
     <h2 class="mf-h">מפגש המנהלים הארצי ✈️</h2>
     <p class="mf-where">📍 <strong>בשדה התעופה בחיפה</strong>, בתוכנית ייחודית.</p>
+    <p class="mf-must">📝 <strong>חשוב:</strong> הכניסה לשדה התעופה מחייבת <strong>רישום מראש עם מספר זהות</strong> ואישור השתתפות. <strong>מגיעים ללא נשק.</strong></p>
     <div class="mf-train">
       <p class="mf-th">🚆 מגיעים ברכבת? אנחנו אוספים אתכם</p>
       <p>כדי לחסוך לכם זמן, מציעים להגיע ברכבת. <strong>אנחנו נדאג לאסוף אתכם מתחנת חוצות המפרץ</strong> ולהביא אתכם ישר למפגש. כל מה שצריך: לכתוב באיזו שעה אתם מגיעים לתחנה.</p>
@@ -619,10 +632,13 @@ html.sheet-on{overflow:hidden}
         <label><input type="radio" name="mf-way" value="רכבת + איסוף"><span>🚆 ברכבת, אשמח לאיסוף</span></label>
         <label><input type="radio" name="mf-way" value="רכב"><span>🚗 ברכב, אגיע ישירות</span></label>
       </fieldset>
-      <div class="mf-row" id="mf-train-row">
-        <div><label class="q" for="mf-time">באיזו שעה תגיעו לתחנה?</label><input id="mf-time" type="time" min="11:00" max="13:45" step="300"></div>
+      <div class="mf-row">
+        <div id="mf-train-row"><label class="q" for="mf-time">באיזו שעה תגיעו לתחנה?</label><input id="mf-time" type="time" min="11:00" max="13:45" step="300"></div>
         <div><label class="q" for="mf-n">כמה אתם?</label><select id="mf-n"><option value="1">רק אני</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></div>
       </div>
+      <div class="mf-ids" id="mf-ids"></div>
+      <p class="mf-note">🪪 מספר הזהות נדרש לאישור הכניסה לשדה התעופה, ומשמש רק לשם כך.</p>
+      <label class="mf-ok"><input type="checkbox" id="mf-ok"><span>אני מאשר/ת את השתתפותי במפגש, ויודע/ת ש<strong>מגיעים ללא נשק</strong>.</span></label>
       <div><button type="button" class="sendnow" id="mf-send">שמרו לי מקום בהסעה</button></div>
       <p class="status" id="mf-status" role="status"></p>
     </div>
@@ -652,6 +668,23 @@ html.sheet-on{overflow:hidden}
       <p class="ak-c" id="ak-sh-c"></p>
       <p class="ak-t" id="ak-sh-t"></p>
       <button type="button" class="ak-like" data-k="" id="ak-like-show" aria-pressed="false">🤍 אהבתי</button>
+    </div>
+  </section>
+
+  <section id="mazal" data-track="מזל טוב">
+    <span class="tag"><b>"דיבוק חברים"</b><span><i>הרחבה</i> בקהילה</span></span>
+    <h2>מזל טוב!</h2>
+    <div class="lights">
+      <div class="light"><span class="place">🎂 יום הולדת</span><div><h3>לרב שניאור זלמן ניסים</h3><p>מנהל ת"ת חב"ד "בני מנחם", קרית מלאכי. שנה של הצלחה רבה, בגשמיות וברוחניות, ונחת מכל התלמידים.</p></div></div>
+      <div class="light"><span class="place">💍 נישואין</span><div><h3>לרב יהושע שמעוני</h3><p>מנהל ת"ת חב"ד "בני מנחם", חולון, לרגל נישואי בנו. שיזכו החתן והכלה לבנות בית נאמן בישראל, בנין עדי עד, ותרוו מהם ומכל יוצאי חלציכם רוב נחת יהודי חסידי.</p></div></div>
+    </div>
+    <div class="panel" style="gap:8px">
+      <label class="q" for="b-to">רוצים לברך? כתבו ברכה, והיא תישלח מהווצאפ שלכם</label>
+      <select id="b-to"><option value="הרב שניאור זלמן ניסים">לרב שניאור זלמן ניסים</option><option value="הרב יהושע שמעוני">לרב יהושע שמעוני</option></select>
+      <textarea id="b-text" maxlength="400" rows="2"></textarea>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="wabtn" id="b-wa" href="https://wa.me/" target="_blank" rel="noopener">שליחה בווצאפ לבעל השמחה</a></div>
+      <p class="muted" style="font-size:.9rem" id="b-help">הווצאפ שלכם ייפתח עם הברכה מוכנה. בוחרים את בעל השמחה מאנשי הקשר, ושולחים.</p>
+      <p class="status" id="b-status"></p>
     </div>
   </section>
 
@@ -1502,6 +1535,13 @@ try{var me=JSON.parse(localStorage.getItem("igeret-me")||"{}"),inst=(me.i||"").r
   var $=function(id){return document.getElementById(id)};
   var row=$("mf-train-row"), btn=$("mf-send"); if(!btn) return;
   function way(){ var c=document.querySelector('input[name="mf-way"]:checked'); return c?c.value:""; }
+  function okId(v){ v=String(v).replace(/\D/g,""); if(v.length<5||v.length>9) return false; v=("00000000"+v).slice(-9);
+    var t=0; for(var i=0;i<9;i++){ var x=(+v[i])*((i%2)+1); t+= x>9?x-9:x; } return t%10===0; }
+  function ids(){ var n=+$("mf-n").value, box=$("mf-ids"), cur=[].map.call(box.querySelectorAll("input"),function(x){return x.value;}), h="";
+    for(var i=0;i<n;i++){ var lb=n===1?"מספר זהות":(i===0?"מספר זהות שלך":"מספר זהות, משתתף "+(i+1));
+      h+='<div><label class="q" for="mf-id'+i+'">'+lb+'</label><input id="mf-id'+i+'" inputmode="numeric" autocomplete="off" maxlength="9" dir="ltr"></div>'; }
+    box.innerHTML=h; cur.forEach(function(v,i){ var x=$("mf-id"+i); if(x) x.value=v; }); }
+  $("mf-n").addEventListener("change",ids); ids();
   document.querySelectorAll('input[name="mf-way"]').forEach(function(r){ r.addEventListener("change",function(){
     var car=way()==="רכב"; row.hidden=car; btn.textContent=car?"אני מגיע, שמרו לי מקום":"שמרו לי מקום בהסעה"; $("mf-status").textContent=""; }); });
   btn.addEventListener("click",function(){
@@ -1509,10 +1549,15 @@ try{var me=JSON.parse(localStorage.getItem("igeret-me")||"{}"),inst=(me.i||"").r
     if(!w){ st.textContent="בחרו איך אתם מגיעים."; return; }
     if(w!=="רכב"&&!t){ st.textContent="כתבו באיזו שעה תגיעו לתחנה, כדי שנדע מתי לאסוף."; $("mf-time").focus(); return; }
     if(w!=="רכב"&&t>"13:45"){ st.textContent="האיסוף האחרון יוצא מהתחנה ב-13:45. בחרו שעה עד 13:45 (מומלץ עד 13:30)."; $("mf-time").focus(); return; }
-    var d=w==="רכב"? "ברכב, ישירות" : "רכבת + איסוף | שעת הגעה לתחנה: "+t+" | אנשים: "+n;
+    var L=[]; for(var i=0;i<+n;i++){ var x=$("mf-id"+i), v=x.value.replace(/\D/g,"");
+      if(!v){ st.textContent="מלאו מספר זהות"+(+n>1?" לכל משתתף":"")+". בלעדיו אי אפשר להיכנס לשדה."; x.focus(); return; }
+      if(!okId(v)){ st.textContent="מספר הזהות "+v+" לא נראה תקין. בדקו שוב (9 ספרות, כולל ספרת ביקורת)."; x.focus(); return; }
+      L.push(("00000000"+v).slice(-9)); }
+    if(!$("mf-ok").checked){ st.textContent="סמנו את אישור ההשתתפות וההגעה ללא נשק."; $("mf-ok").focus(); return; }
+    var d=(w==="רכב"? "ברכב, ישירות | אנשים: "+n : "רכבת + איסוף | שעת הגעה לתחנה: "+t+" | אנשים: "+n)+" | ת\"ז: "+L.join(", ")+" | אישר השתתפות וללא נשק";
     if(window.__track) window.__track("מפגש ארצי: הגעה", d);
     btn.textContent="נשמר ✓"; btn.disabled=true;
-    st.textContent= w==="רכב" ? "תודה! מחכים לך ביום חמישי." : "מעולה! נחכה לך בתחנה חוצות המפרץ בשעה "+t+". נשלח לך פרטים לפני.";
+    st.textContent= w==="רכב" ? "תודה! ההשתתפות אושרה. מחכים לך ביום חמישי." : "מעולה! ההשתתפות אושרה. נחכה לך בתחנה חוצות המפרץ בשעה "+t+". נשלח לך פרטים לפני.";
   });
 })();
 

@@ -364,6 +364,18 @@ html.sheet-on{overflow:hidden}
 @media(max-width:420px){.mf-row{grid-template-columns:1fr}}
 .mf-row select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;width:100%}
 .mf-row input{min-height:44px}
+.mf-ids{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:420px){.mf-ids{grid-template-columns:1fr}}
+.mf-ids input{min-height:44px;font-size:16px;text-align:left}
+.mf-ids:empty{display:none}
+.mf-note{margin:0;font-size:.88rem;color:var(--muted)}
+.mf-ok{display:flex;align-items:flex-start;gap:8px;cursor:pointer;line-height:1.5}
+.mf-ok input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--brand)}
+.mf .mf-form strong{color:var(--ink)}
+#mazal .light .place{color:#8a5a00}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #mazal .light .place{color:var(--gold)}}
+:root[data-theme="dark"] #mazal .light .place{color:var(--gold)}
+.mf-must{margin:0;background:rgba(255,255,255,.14);border-radius:10px;padding:8px 12px}
 .mf-tm{margin-top:6px!important}
 .hg{gap:10px}.hg-h{margin:0}.hg-v{width:100%;max-width:320px;height:auto;aspect-ratio:9/16;border-radius:14px;background:#000;display:block;margin:0 auto}
 .hg-acts{display:flex;flex-wrap:wrap;gap:8px}.hg-acts a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
