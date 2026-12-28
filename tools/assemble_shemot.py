@@ -10,6 +10,8 @@ body = (open(os.path.join(P, "top.html"), encoding="utf8").read() + "\n<script>\
         open(os.path.join(ROOT, "tools", "wa-smart.js"), encoding="utf8").read() + "\n</script>\n")
 open(os.path.join(ROOT, "shemot", "body.html"), "w", encoding="utf8").write(body)
 extra = """
+.dl-tap{margin-inline-start:auto;font-size:.8rem;font-weight:700;color:var(--muted);white-space:nowrap}
+details[open]>summary .dl-tap{display:none}
 .ys-gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .ys-gal figure{margin:0;display:grid;gap:4px}
 .ys-gal figure:nth-child(-n+2){grid-column:1/-1}
