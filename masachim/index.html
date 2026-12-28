@@ -38,6 +38,7 @@ pre{white-space:pre-wrap;font:inherit;font-size:.92rem;background:var(--soft);bo
 .ok{color:var(--wa);font-weight:700;margin:6px 0 0}
 a.copy{text-decoration:none;display:inline-flex;align-items:center}
 @media(max-width:480px){.frm{grid-template-columns:1fr}}
+.dl{color:var(--brand);font-weight:700}
 footer{text-align:center;color:var(--muted);padding:6px 16px 30px}
 footer b{color:var(--brand)}
 @media (prefers-color-scheme:dark){
@@ -132,7 +133,9 @@ footer b{color:var(--brand)}
   </section>
   <section class="box aud" data-a="h">
     <p class="who">👨‍👩‍👦 לקבוצות ההורים</p>
-    <p class="what">שגם בבית ירגישו שהכינוס מתקרב.</p>
+    <p class="what">שגם בבית ירגישו את ההתרגשות: הזמנה לסטטוס של הכנס, ודף הכינוס של המוסד. מומלץ לשלוח יחד עם הסרטון.</p>
+    <video controls playsinline preload="none" poster="/masachim/media/kenes-status.jpg" width="540" height="960"><source src="/masachim/media/kenes-status.mp4" type="video/mp4"></video>
+    <p class="hint"><a class="dl" href="/masachim/media/kenes-status.mp4" download="כנס יוד שבט - סטטוס.mp4">⬇️ להוריד את הסרטון</a>, ולצרף אותו להודעה בקבוצה.</p>
     <pre></pre>
     <div class="acts"><a class="send off" href="#" target="_blank" rel="noopener">📲 לשלוח להורים</a><button class="copy off" type="button">להעתיק</button></div>
   </section>
@@ -150,7 +153,7 @@ function msg(a,k){
  var n=k.n,u=k.u;
  if(a==="r") return "*לרכז החינוך החברתי-חסידי ב"+n+", שלום רב!*\n\n📺 *תזכורת: מסך הכינוס של המוסד*\n\nכינוס התלמידים לרגל יו\"ד שבט מתקרב: ד'–ו' שבט, בכפר חב\"ד, בסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\".\n\nדף הכינוס האישי של המוסד מחכה להקרנה: משמעות הכינוס, רגעים מכינוסים קודמים, הג'ינגל והצצה אל מאחורי הקלעים.\n\n✅ *מה מבקשים ממך:*\n• לוודא שהדף רץ על המסך המרכזי בכל הפסקה\n• לעדכן את המחנכים של ג'–ו' שיפתחו אותו גם בכיתה\n• אם הדף לא נפתח במוסד (למשל בגלל הסינון), לעדכן מיד\n\n👇 *הקישור של המוסד:*\n"+u+"\n\nתודה ובהצלחה! 🙏";
  if(a==="m") return "*למחנכי כיתות ג'–ו' ב"+n+", שלום רב!*\n\n⏳ בקרוב, בעז\"ה: כינוס התלמידים לרגל יו\"ד שבט, ד'–ו' שבט, בכפר חב\"ד.\n\n🎬 *חמש דקות בכיתה שמכניסות לאווירה:*\nפותחים את דף הכינוס של המוסד על המסך בכיתה, צופים יחד בסרטון ובג'ינגל, ושואלים את התלמידים: *מה אתם הכי מחכים לראות בכינוס?*\n\n👇 *הקישור של המוסד:*\n"+u+"\n\nבהצלחה רבה! 💪";
- return "*הורים יקרים, שלום רב!*\n\n⏳ בקרוב, בעז\"ה: כינוסי התלמידים לכיתות ג'–ו' לרגל יו\"ד שבט, ד'–ו' שבט, בכפר חב\"ד, בסימן \"ומלאה הארץ דעה את ה', כמים לים מכסים\".\n\nהתלמידים כבר מתכוננים במוסד, ואתם מוזמנים להצטרף לאווירה גם בבית:\n🎬 צפו יחד עם הילדים בדף הכינוס של המוסד: הג'ינגל, רגעים מכינוסים קודמים והצצה אל מאחורי הקלעים.\n\n👇\n"+u+"\n\nבברכה,\nהנהלת "+n;
+ return "*רוצים לדעת ממה הילדים שלכם כל כך מתרגשים?* ✨\n\nכבר 77 שנה: כנס י' שבט, כנס התלמידים והתלמידות הגדול בעולם, שנערך בהוראתו הישירה של הרבי.\n\n📲 חשיפות היסטוריות, הצצה אל מאחורי הקלעים ותכנים שלא תראו בשום מקום אחר, עכשיו בסטטוס של הכנס.\n\n*התחברו עכשיו* 👇\nhttps://katzr.net/f2f32e\n\n🎬 *ודף הכינוס של המוסד שלנו:*\n"+u+"\n\nבברכה,\nהנהלת "+n;
 }
 var L={r:"רכז",m:"מחנכים",h:"הורים"};
 var s=document.getElementById("sel"),o=document.getElementById("open"),A=[].slice.call(document.querySelectorAll(".aud"));
