@@ -52,3 +52,33 @@
   }});},{rootMargin:"-45% 0px -50% 0px"});
   links.forEach(function(a){ var t=document.getElementById(a.getAttribute("href").slice(1)); if(t) io.observe(t); });
 })();
+
+(function(){
+  var T=function(w,d){ if(window.__track) window.__track(w,d||""); };
+  var secs=[].slice.call(document.querySelectorAll("section[data-fold]"));
+  function name(sec){ var h=sec.querySelector("h2"); return h?h.textContent.replace(/^[^\u0590-\u05FF"]+/,"").trim():sec.id; }
+  function setOpen(sec,open,why){
+    var was=!sec.classList.contains("folded"); sec.classList.toggle("folded",!open);
+    var b=sec.querySelector(".fold-btn"); if(b){ b.textContent=open?"סגירה ▴":"לפתיחה ▾"; b.setAttribute("aria-expanded",open?"true":"false"); }
+    if(open&&!was&&why) T("פתח נושא",name(sec)+" | "+why);
+    allBtn();
+  }
+  secs.forEach(function(sec){
+    var h=sec.querySelector("h2"); if(!h) return;
+    var body=document.createElement("div"); body.className="fold-body"; body.id="fb-"+sec.id;
+    while(h.nextSibling) body.appendChild(h.nextSibling);
+    var t=document.createElement("p"); t.className="fold-tease"; t.textContent=sec.getAttribute("data-fold");
+    var b=document.createElement("button"); b.type="button"; b.className="fold-btn"; b.setAttribute("aria-controls",body.id);
+    h.after(t,b,body);
+    b.addEventListener("click",function(e){ e.stopPropagation(); var open=sec.classList.contains("folded"); setOpen(sec,open,"כפתור"); if(!open) sec.scrollIntoView({block:"start"}); });
+    sec.addEventListener("click",function(e){ if(sec.classList.contains("folded")&&!e.target.closest("a,button,input,label,select,textarea")) setOpen(sec,true,"כרטיס"); });
+    sec.classList.add("folded"); setOpen(sec,false);
+  });
+  window.__openFold=function(id,why){ var el=document.getElementById(id); if(!el) return; var sec=el.closest("section[data-fold]"); if(sec&&sec.classList.contains("folded")) setOpen(sec,true,why); };
+  document.addEventListener("click",function(e){ var a=e.target.closest('a[href^="#"]'); if(a&&a.getAttribute("href").length>1) window.__openFold(a.getAttribute("href").slice(1),a.closest("#jump")?"תפריט":"קישור"); },true);
+  if(location.hash.length>1) { window.__openFold(location.hash.slice(1),"קישור ישיר"); var t=document.getElementById(location.hash.slice(1)); if(t) setTimeout(function(){t.scrollIntoView({block:"start"});},50); }
+  var all=document.getElementById("jump-all");
+  function allBtn(){ if(!all) return; var any=secs.some(function(s){return s.classList.contains("folded");}); all.textContent=any?"📖 פתח הכל":"📕 סגור הכל"; }
+  if(all) all.addEventListener("click",function(){ var any=secs.some(function(s){return s.classList.contains("folded");}); secs.forEach(function(s){ setOpen(s,any); }); if(any) T("פתח הכל",""); allBtn(); });
+  allBtn();
+})();

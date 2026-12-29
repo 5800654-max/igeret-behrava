@@ -16,6 +16,15 @@ extra = """
 .jump a.on{background:var(--brand);border-color:var(--brand);color:var(--btn-ink)}
 .jump a:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
 [id="shemot"],.panel[id],#od{scroll-margin-top:60px}
+.jump .jump-all{flex:none;white-space:nowrap;font:inherit;font-weight:700;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px dashed var(--muted);border-radius:999px;padding:6px 12px;cursor:pointer}
+.jump .jump-all:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.fold-body{display:contents}
+.panel.folded .fold-body{display:none}
+.fold-tease{margin:0;color:var(--muted);font-size:1rem}
+.panel:not(.folded) .fold-tease{display:none}
+.fold-btn{justify-self:start;align-self:start;font:inherit;font-weight:700;font-size:.95rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer}
+.fold-btn:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.panel.folded{cursor:pointer}
 .dl-tap{margin-inline-start:auto;font-size:.8rem;font-weight:700;color:var(--muted);white-space:nowrap}
 details[open]>summary .dl-tap{display:none}
 .ys-gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
