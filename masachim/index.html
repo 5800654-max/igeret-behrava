@@ -180,7 +180,9 @@ document.getElementById("t-send").addEventListener("click",function(){
  var miss=[];if(s.value==="")miss.push("המוסד");if(!tf.value.trim())miss.push("שם פרטי");if(!tl.value.trim())miss.push("שם משפחה");if(!trl.value.trim())miss.push("תפקיד");
  var ph=tp.value.replace(/\D/g,"");if(ph.length<9||ph.length>12)miss.push("מספר טלפון");
  if(miss.length){te.textContent="חסר: "+miss.join(", ")+". "+(s.value===""?"בחרו מוסד בתיבה למעלה.":"");tok.textContent="";if(s.value==="")s.focus();return;}
- tr("נציג לתדריך",K[+s.value].n+" | "+tf.value.trim()+" "+tl.value.trim()+" | "+trl.value.trim()+" | "+tp.value.trim());
+ var sig=K[+s.value].n+" | "+tf.value.trim()+" "+tl.value.trim()+" | "+trl.value.trim()+" | "+tp.value.trim();
+ if(window.__tlast===sig){tok.textContent="✔️ כבר נרשם. "+tf.value.trim()+" "+tl.value.trim()+" ישתתף בתדריך מטעם המוסד. אין צורך לשלוח שוב.";return;}
+ window.__tlast=sig;tr("נציג לתדריך",sig);
  tok.textContent="✔️ נרשם! "+tf.value.trim()+" "+tl.value.trim()+" ישתתף בתדריך מטעם המוסד. תודה!";te.textContent="";});
 try{var mq=new URLSearchParams(location.search).get("m");if(mq!==null&&K[+mq]){s.value=String(+mq);set(s.value);}}catch(e){}
 tset();
