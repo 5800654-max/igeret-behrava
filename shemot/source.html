@@ -188,6 +188,12 @@ button:disabled{opacity:.5;cursor:not-allowed}
 footer{text-align:center;font-size:.85rem;color:var(--muted);display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--line);padding-top:24px}
 @media (max-width:460px){.qkinds{grid-template-columns:1fr}.react{grid-template-columns:repeat(2,1fr)}.stations li::after{display:none}}
 
+.jump{position:sticky;top:0;z-index:30;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 10px;margin:0 -4px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.jump::-webkit-scrollbar{display:none}
+.jump a{flex:none;white-space:nowrap;text-decoration:none;font-weight:700;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.jump a.on{background:var(--brand);border-color:var(--brand);color:var(--btn-ink)}
+.jump a:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+[id="shemot"],.panel[id],#od{scroll-margin-top:60px}
 .dl-tap{margin-inline-start:auto;font-size:.8rem;font-weight:700;color:var(--muted);white-space:nowrap}
 details[open]>summary .dl-tap{display:none}
 .ys-gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -604,6 +610,10 @@ html.sheet-on{overflow:hidden}
     <h1>וַתֵּרֶא אֹתוֹ <em>כִּי טוֹב הוּא</em></h1>
     <p class="rtime" id="rtime">👀 גרסה קצרה: כ-<b id="rmin">3</b> דקות. ובסוף, כרטיסים למי שרוצה עוד.</p>
   </section>
+
+  <nav class="jump" id="jump" aria-label="קפיצה לנושא">
+    <a href="#shemot">🌟 הפרשה</a><a href="#haifa">✈️ חיפה</a><a href="#dilema">🧭 דילמה</a><a href="#yudshvat">📋 יו"ד שבט</a><a href="#daka">🗓️ השבוע בדקה</a><a href="#od">🗂️ עוד</a>
+  </nav>
 
   <section id="shemot" data-track="פרשת השבוע">
     <span class="tag"><b>"עין טובה"</b><span><i>הרחבה</i> בחינוך</span></span>
@@ -1340,6 +1350,22 @@ document.addEventListener("DOMContentLoaded",initWall); addEventListener("igme",
 })();
 (function(){var t=document.getElementById("p-gift");if(!t)return;t.addEventListener("input",function(){t.style.height="auto";t.style.height=Math.min(t.scrollHeight+2,440)+"px";});})();
 (function(){document.querySelectorAll("video").forEach(function(v){var once=false;v.addEventListener("play",function(){if(once)return;once=true;if(window.__track)window.__track("צפה בסרטון",v.dataset.v||(v.closest("section")||{}).id||"");});});})();
+
+(function(){
+  var nav=document.getElementById("jump"); if(!nav) return;
+  var links=[].slice.call(nav.querySelectorAll("a"));
+  links.forEach(function(a){ a.addEventListener("click",function(e){
+    var t=document.getElementById(a.getAttribute("href").slice(1)); if(!t) return;
+    e.preventDefault(); t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+    if(window.__track) window.__track("קפץ לנושא",a.textContent.replace(/^\S+\s/,""));
+  });});
+  if(!("IntersectionObserver" in window)) return;
+  var cur=null;
+  var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ cur=en.target.id;
+    links.forEach(function(a){ var on=a.getAttribute("href")==="#"+cur; a.classList.toggle("on",on); if(on){ a.setAttribute("aria-current","true"); var l=a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2; nav.scrollTo({left:l,behavior:"auto"}); } else a.removeAttribute("aria-current"); });
+  }});},{rootMargin:"-45% 0px -50% 0px"});
+  links.forEach(function(a){ var t=document.getElementById(a.getAttribute("href").slice(1)); if(t) io.observe(t); });
+})();
 
 /* WhatsApp buttons: on a computer go straight to WhatsApp Web (no "open the app?" page),
    always in the same tab; on a phone keep wa.me, which opens the WhatsApp app directly. */

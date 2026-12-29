@@ -10,6 +10,12 @@ body = (open(os.path.join(P, "top.html"), encoding="utf8").read() + "\n<script>\
         open(os.path.join(ROOT, "tools", "wa-smart.js"), encoding="utf8").read() + "\n</script>\n")
 open(os.path.join(ROOT, "shemot", "body.html"), "w", encoding="utf8").write(body)
 extra = """
+.jump{position:sticky;top:0;z-index:30;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 10px;margin:0 -4px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.jump::-webkit-scrollbar{display:none}
+.jump a{flex:none;white-space:nowrap;text-decoration:none;font-weight:700;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.jump a.on{background:var(--brand);border-color:var(--brand);color:var(--btn-ink)}
+.jump a:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+[id="shemot"],.panel[id],#od{scroll-margin-top:60px}
 .dl-tap{margin-inline-start:auto;font-size:.8rem;font-weight:700;color:var(--muted);white-space:nowrap}
 details[open]>summary .dl-tap{display:none}
 .ys-gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
