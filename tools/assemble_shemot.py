@@ -20,6 +20,11 @@ extra = """
 .jump .jump-all:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
 .fold-body{display:contents}
 .al-q{margin:0;padding:8px 14px;border-inline-start:4px solid var(--gold);background:var(--gold-soft);border-radius:8px;font-weight:700;color:var(--ink)}
+.al-img{position:relative;border-radius:14px;overflow:hidden;max-width:460px;margin-inline:auto;width:100%}
+.al-img img{display:block;width:100%;height:auto}
+.al-hot{position:absolute;left:37%;width:26%;top:93.2%;height:5.6%;border-radius:999px}
+.al-hot:hover{box-shadow:0 0 0 3px rgba(255,255,255,.6)}
+.al-hot:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
 .al-go{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .al-buy{font-weight:700;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 20px}
 .al-buy:focus-visible,.al-go .cta:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
