@@ -19,6 +19,11 @@ extra = """
 .jump .jump-all{flex:none;white-space:nowrap;font:inherit;font-weight:700;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px dashed var(--muted);border-radius:999px;padding:6px 12px;cursor:pointer}
 .jump .jump-all:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
 .fold-body{display:contents}
+.al-q{margin:0;padding:8px 14px;border-inline-start:4px solid var(--gold);background:var(--gold-soft);border-radius:8px;font-weight:700;color:var(--ink)}
+.al-go{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.al-buy{font-weight:700;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 20px}
+.al-buy:focus-visible,.al-go .cta:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.al-note{margin:0;font-size:.9rem;color:var(--muted)}
 .panel.folded .fold-body{display:none}
 .fold-tease{margin:0;color:var(--muted);font-size:1rem}
 .panel:not(.folded) .fold-tease{display:none}
